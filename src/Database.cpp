@@ -22,24 +22,22 @@ void Database::run_migrations() const {
     }
 }
 
-std::optional<Player> Database::find_player(const std::string_view identifier) const {
+std::optional<Player> Database::find_player(const std::string_view name) const {
     try {
-        const auto player = storage.get_pointer<Player>(std::string(identifier));
-        if (!player)
+        const auto players =
+            storage.get_all<Player>(where(c(&Player::name) == std::string(name)));
+        if (players.empty())
             return std::nullopt;
-        return *player;
+        return players.front();
     } catch (const std::exception& e) {
         throw DatabaseError(e.what());
     }
 }
 
-Player Database::create_player(const std::string_view identifier, const std::string_view name) {
-    Player player{std::string(identifier), std::string(name)};
+Player Database::create_player(const std::string_view name) const {
+    Player player{0, std::string(name)};
     try {
-        storage.insert(into<Player>(), columns(&Player::identifier, &Player::name),
-                       values(std::make_tuple(player.identifier, player.name)),
-                       on_conflict(&Player::identifier)
-                           .do_update(set(c(&Player::name) = excluded(&Player::name))));
+        player.identifier = storage.insert(player);
     } catch (const std::exception& e) {
         throw DatabaseError(e.what());
     }

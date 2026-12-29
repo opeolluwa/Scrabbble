@@ -15,7 +15,7 @@
 namespace scrabble {
 
 struct Player {
-    std::string identifier;
+    int identifier;
     std::string name;
 };
 
@@ -24,7 +24,7 @@ inline auto make_database_storage(const std::string& path) {
     return sqlite_orm::make_storage(
         path, sqlite_orm::make_table(PLAYERS_TABLE_NAME,
                                      sqlite_orm::make_column("identifier", &Player::identifier,
-                                                             sqlite_orm::primary_key()),
+                                                             sqlite_orm::primary_key().autoincrement()),
                                      sqlite_orm::make_column("name", &Player::name)));
 }
 
@@ -38,9 +38,9 @@ class Database {
 public:
     void run_migrations() const;
 
-    [[nodiscard]] std::optional<Player> find_player(std::string_view identifier) const;
+    [[nodiscard]] std::optional<Player> find_player(std::string_view name) const;
 
-    Player create_player(std::string_view identifier, std::string_view name);
+    Player create_player(std::string_view name) const;
 
     explicit Database(const std::string_view& path = DATABASE_PATH);
 };

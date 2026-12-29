@@ -7,6 +7,7 @@
 #define DATA_SOURCE "data/words.json"
 #define DATABASE_PATH "scrabbble.db"
 #define PLAYERS_TABLE_NAME "players"
+#define APP_REPL_PROMPT ">"
 
 #define SCRABBLE_CONFIG_H
 
