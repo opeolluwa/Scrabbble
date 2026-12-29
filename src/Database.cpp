@@ -24,8 +24,7 @@ void Database::run_migrations() const {
 
 std::optional<Player> Database::find_player(const std::string_view name) const {
     try {
-        const auto players =
-            storage.get_all<Player>(where(c(&Player::name) == std::string(name)));
+        const auto players = storage.get_all<Player>(where(c(&Player::name) == std::string(name)));
         if (players.empty())
             return std::nullopt;
         return players.front();

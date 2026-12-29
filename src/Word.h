@@ -9,7 +9,7 @@
 #include <string_view>
 
 namespace scrabble {
-struct ScrambledWord {
+struct ScrabbledWord {
     std::string word;
     std::string definition;
     std::string scrambled;
@@ -25,7 +25,7 @@ class Word {
 public:
     const std::string& get_definition() const;
 
-    ScrambledWord load_scrambled() const;
+    ScrabbledWord load_scrambled() const;
 
     Word(std::string_view word, std::string_view definition);
 

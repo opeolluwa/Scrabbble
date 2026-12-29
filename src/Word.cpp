@@ -27,8 +27,8 @@ std::string Word::scramble_word() const {
     return scrambled;
 }
 
-ScrambledWord Word::load_scrambled() const {
-    return ScrambledWord{word, definition, scramble_word()};
+ScrabbledWord Word::load_scrambled() const {
+    return ScrabbledWord{word, definition, scramble_word()};
 }
 
 Word Word::empty() {

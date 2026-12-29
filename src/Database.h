@@ -22,10 +22,11 @@ struct Player {
 namespace detail {
 inline auto make_database_storage(const std::string& path) {
     return sqlite_orm::make_storage(
-        path, sqlite_orm::make_table(PLAYERS_TABLE_NAME,
-                                     sqlite_orm::make_column("identifier", &Player::identifier,
-                                                             sqlite_orm::primary_key().autoincrement()),
-                                     sqlite_orm::make_column("name", &Player::name)));
+        path,
+        sqlite_orm::make_table(PLAYERS_TABLE_NAME,
+                               sqlite_orm::make_column("identifier", &Player::identifier,
+                                                       sqlite_orm::primary_key().autoincrement()),
+                               sqlite_orm::make_column("name", &Player::name)));
 }
 
 using DatabaseStorage = decltype(make_database_storage(std::string{}));
