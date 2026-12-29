@@ -5,32 +5,32 @@
 #ifndef SCRABBLE_DATABASE_H
 #define SCRABBLE_DATABASE_H
 
+#include "Config.h"
+
 #include <optional>
-#include <sqlite3.h>
+#include <sqlite_orm/sqlite_orm.h>
 #include <string>
 #include <string_view>
 
-namespace scrabble::database {
+namespace scrabble {
+
 struct Player {
+    int identifier;
     std::string name;
 };
 
 class Database {
-    sqlite3* DB{};
+    std::string path = DATABASE_PATH;
 
 public:
-    void run_migrations() const;
+    void run_migrations();
 
-    void open_database();
-
-    Database& operator=(const Database&) = delete;
-
-    std::optional<Player> find_player(std::string_view identifier) const;
+    [[nodiscard]] std::optional<Player> find_player(std::string_view identifier) const;
 
     Player create_player(std::string_view identifier, std::string_view name);
 
-    explicit Database(const std::string_view& path);
+    explicit Database(const std::string_view& path = DATABASE_PATH);
 };
-} // namespace scrabble::database
+} // namespace scrabble
 
 #endif // SCRABBLE_DATABASE_H

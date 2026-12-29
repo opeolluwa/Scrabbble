@@ -9,7 +9,7 @@
 #include <string>
 #include <string_view>
 
-namespace scrabble::error {
+namespace scrabble {
 class ApplicationError : public std::runtime_error {
     std::string source;
     std::string message;
@@ -31,5 +31,5 @@ class DatabaseError : public ApplicationError {
 public:
     DatabaseError(std::string_view msg);
 };
-} // namespace scrabble::error
+} // namespace scrabble
 #endif // SCRABBLE_ERROR_H

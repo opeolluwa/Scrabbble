@@ -2,10 +2,9 @@
 // Created by URANIUM on 06/12/2026.
 //
 
-#include "../include/Word.h"
+#include "Word.h"
 
 #include <algorithm>
-
 
 namespace scrabble {
 Word::Word(const std::string_view word, const std::string_view definition)

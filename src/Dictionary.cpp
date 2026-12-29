@@ -2,24 +2,23 @@
 // Created by URANIUM on 06/12/2026.
 //
 
-#include "../include/Dictionary.h"
+#include "Dictionary.h"
 
-#include "../include/Word.h"
-#include "../include/scrabble.h"
+#include "Config.h"
+#include "Word.h"
 
 #include <exception>
-#include <expected>
 #include <fstream>
 #include <nlohmann/json.hpp>
 
 using nlohmann::json;
-using scrabble::error::WordExtractError;
+using scrabble::WordExtractError;
 
 namespace scrabble {
-std::expected<void, WordExtractError> Dictionary::load_words() {
+void Dictionary::load_words() {
     std::ifstream data_source(DATA_SOURCE);
     if (!data_source)
-        return std::unexpected(WordExtractError("Dictionary ", "cannot open " DATA_SOURCE));
+        throw WordExtractError("Dictionary", "cannot open " DATA_SOURCE);
 
     try {
         auto data = json::parse(data_source);
@@ -31,10 +30,9 @@ std::expected<void, WordExtractError> Dictionary::load_words() {
             words.emplace_back(title, definition);
         }
         this->dictionary = std::move(words);
-    } catch (std::exception& e) {
-        return std::unexpected(WordExtractError("Dictionary", e.what()));
+    } catch (const std::exception& e) {
+        throw WordExtractError("Dictionary", e.what());
     }
-    return {};
 }
 
 std::optional<Word> Dictionary::fetch_random_word() const {

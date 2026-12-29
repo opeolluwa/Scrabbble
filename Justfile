@@ -1,2 +1,2 @@
 fmt:
-    @clang-format -i src/*.cpp include/*.h
+    @clang-format -i src/*.cpp src/*.h
