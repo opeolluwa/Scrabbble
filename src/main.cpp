@@ -1,5 +1,3 @@
-
-
 #include "Dictionary.h"
 #include "State.h"
 
@@ -11,10 +9,11 @@ using scrabble::Word;
 
 int main() {
 
-    Dictionary dictionary{};
-    Database database{"application.db"};
+    const Dictionary dictionary{};
+    const Database database{"application.db"};
 
     try {
+
         dictionary.load_words();
         database.run_migrations();
 
@@ -23,6 +22,7 @@ int main() {
         // // Word word{next_word.has_value() ? next_word.value() : Word::empty()};
     } catch (std::exception& e) {
         std::cerr << e.what() << std::endl;
+        return EXIT_FAILURE;
     }
 
     return 0;

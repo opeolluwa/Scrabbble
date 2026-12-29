@@ -15,7 +15,7 @@ using nlohmann::json;
 using scrabble::WordExtractError;
 
 namespace scrabble {
-void Dictionary::load_words() {
+void Dictionary::load_words() const {
     std::ifstream data_source(DATA_SOURCE);
     if (!data_source)
         throw WordExtractError("Dictionary", "cannot open " DATA_SOURCE);

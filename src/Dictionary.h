@@ -14,13 +14,13 @@
 
 namespace scrabble {
 class Dictionary {
-    std::vector<Word> dictionary;
+    mutable std::vector<Word> dictionary;
     mutable std::mt19937 engine{std::random_device{}()};
 
 public:
     std::optional<Word> fetch_random_word() const;
 
-    void load_words();
+    void load_words() const;
 };
 } // namespace scrabble
 

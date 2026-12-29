@@ -29,8 +29,6 @@ add_executable(${PROJECT_NAME}
         src/Error.cpp
         src/State.cpp
         src/Database.cpp
-        src/migrations/Migration.cpp
-        src/migrations/v001CreateTables.cpp
 )
 
 target_include_directories(${PROJECT_NAME} PRIVATE

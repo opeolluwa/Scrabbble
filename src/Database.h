@@ -15,15 +15,28 @@
 namespace scrabble {
 
 struct Player {
-    int identifier;
+    std::string identifier;
     std::string name;
 };
 
+namespace detail {
+inline auto make_database_storage(const std::string& path) {
+    return sqlite_orm::make_storage(
+        path, sqlite_orm::make_table(PLAYERS_TABLE_NAME,
+                                     sqlite_orm::make_column("identifier", &Player::identifier,
+                                                             sqlite_orm::primary_key()),
+                                     sqlite_orm::make_column("name", &Player::name)));
+}
+
+using DatabaseStorage = decltype(make_database_storage(std::string{}));
+} // namespace detail
+
 class Database {
-    std::string path = DATABASE_PATH;
+    std::string path;
+    mutable detail::DatabaseStorage storage;
 
 public:
-    void run_migrations();
+    void run_migrations() const;
 
     [[nodiscard]] std::optional<Player> find_player(std::string_view identifier) const;
 
