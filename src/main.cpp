@@ -25,15 +25,14 @@ int main() {
         std::string player_name;
 
         scrabble::prompt("Enter player name: ");
-        if (!(std::cin >> player_name))
+        if (!std::getline(std::cin, player_name))
             throw std::runtime_error{"Failed to read player name"};
 
-        if (player_name.empty()) {
-            std::cout << player_name << " is not a valid player name." << std::endl;
-            return EXIT_FAILURE;
-        }
+        player_name = scrabble::to_lower(scrabble::trim_whitespace(player_name));
 
-        player_name = scrabble::to_lower(player_name);
+        if (player_name.empty()) {
+            throw std::runtime_error{"Player name cannot be empty"};
+        }
 
         if (auto player = database.find_player(player_name); !player.has_value()) {
             player = database.create_player(player_name);
@@ -50,28 +49,32 @@ int main() {
             scrabbled_word = word.value().load_scrambled();
             std::cout << scrabbled_word.definition << std::endl;
             std::cout << scrabbled_word.scrambled << std::endl;
-            std::cout << scrabbled_word.word << std::endl;
         }
 
-        while (!endgame) {
-            std::string answer;
-
+        short retries{3};
+        while (!endgame && retries > 0) {
             scrabble::prompt("Enter the real word, you have three attempts");
-            std::cin >> answer;
-
-            while (!answer.empty()|| scrabble::to_lower(scrabble::trim_whitespace(answer)) != scrabbled_word.word) {
-                short retries{3};
-                scrabble::prompt("invalid answer, retry");
-                std::cin >> answer;
-
-                if (retries-- <0) {
-                    throw std::runtime_error{"Invalid answer"};
-                    break;
-                }
-
-                retries--;
+            std::string answer;
+            if (!std::getline(std::cin, answer)) {
+                throw std::runtime_error{"Failed to read answer"};
             }
 
+            answer = scrabble::to_lower(scrabble::trim_whitespace(answer));
+            if (answer == scrabbled_word.word) {
+                std::cout << "Correct" << std::endl;
+                endgame = true;
+                break;
+            }
+
+            --retries;
+            if (retries > 0) {
+                std::cout << std::format("Wrong answer, {} attempt(s) left", retries) << std::endl;
+            }
+        }
+
+        if (retries == 0) {
+            std::cout << std::format("Out of attempts! The word was {}", scrabbled_word.word)
+                      << std::endl;
         }
     } catch (std::exception& e) {
         endgame = true;
