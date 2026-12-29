@@ -1,0 +1,802 @@
+[
+  {
+    "word": "momentum",
+    "definition": "Product of mass and velocity, conserved in isolated physical systems."
+  },
+  {
+    "word": "inertia",
+    "definition": "Tendency of a body to resist changes in its state of motion."
+  },
+  {
+    "word": "velocity",
+    "definition": "Rate of change of an object's displacement with respect to time."
+  },
+  {
+    "word": "acceleration",
+    "definition": "Rate of change of velocity with respect to time."
+  },
+  {
+    "word": "friction",
+    "definition": "Force opposing relative motion between two contacting surfaces."
+  },
+  {
+    "word": "torque",
+    "definition": "Rotational force that tends to cause angular acceleration."
+  },
+  {
+    "word": "diffraction",
+    "definition": "Spreading and bending of waves as they pass edges or apertures."
+  },
+  {
+    "word": "refraction",
+    "definition": "Change in wave direction when passing between different media."
+  },
+  {
+    "word": "reflection",
+    "definition": "Return of waves from a surface without being absorbed."
+  },
+  {
+    "word": "interference",
+    "definition": "Superposition of waves producing reinforcement or cancellation."
+  },
+  {
+    "word": "polarization",
+    "definition": "Restriction of transverse wave oscillations to a single plane."
+  },
+  {
+    "word": "wavelength",
+    "definition": "Distance between successive crests or troughs of a periodic wave."
+  },
+  {
+    "word": "frequency",
+    "definition": "Number of complete oscillations or wave cycles per unit time."
+  },
+  {
+    "word": "photon",
+    "definition": "Elementary quantum of electromagnetic radiation carrying discrete energy."
+  },
+  {
+    "word": "laser",
+    "definition": "Device emitting coherent, nearly monochromatic, highly directional light."
+  },
+  {
+    "word": "capacitance",
+    "definition": "Ability of a conductor pair to store electric charge per unit voltage."
+  },
+  {
+    "word": "voltage",
+    "definition": "Electric potential difference driving charge flow between two points."
+  },
+  {
+    "word": "conductor",
+    "definition": "Material permitting electric charge or heat to flow with little resistance."
+  },
+  {
+    "word": "insulator",
+    "definition": "Material strongly resisting the flow of electric current or heat."
+  },
+  {
+    "word": "magnetism",
+    "definition": "Phenomenon of attraction and repulsion arising from moving electric charges."
+  },
+  {
+    "word": "induction",
+    "definition": "Production of an electromotive force by a changing magnetic field."
+  },
+  {
+    "word": "inductance",
+    "definition": "Property of a circuit opposing changes in the current through it."
+  },
+  {
+    "word": "electrode",
+    "definition": "Conductor through which electric current enters or leaves a medium."
+  },
+  {
+    "word": "electron",
+    "definition": "Negatively charged elementary particle occurring in all atoms."
+  },
+  {
+    "word": "proton",
+    "definition": "Positively charged subatomic particle residing in an atomic nucleus."
+  },
+  {
+    "word": "neutron",
+    "definition": "Electrically neutral subatomic particle found in atomic nuclei."
+  },
+  {
+    "word": "entropy",
+    "definition": "Thermodynamic measure of disorder or unavailable energy in a system."
+  },
+  {
+    "word": "enthalpy",
+    "definition": "Thermodynamic quantity equal to internal energy plus pressure times volume."
+  },
+  {
+    "word": "adiabatic",
+    "definition": "Process occurring without heat transfer into or out of the system."
+  },
+  {
+    "word": "isothermal",
+    "definition": "Process occurring at a constant temperature throughout."
+  },
+  {
+    "word": "convection",
+    "definition": "Heat transfer through bulk motion of a liquid or gas."
+  },
+  {
+    "word": "radiation",
+    "definition": "Energy transfer via electromagnetic waves or energetic particles."
+  },
+  {
+    "word": "quantum",
+    "definition": "Discrete smallest unit of energy or another physical quantity."
+  },
+  {
+    "word": "relativity",
+    "definition": "Theory describing space and time for observers in relative motion."
+  },
+  {
+    "word": "spacetime",
+    "definition": "Four dimensional continuum uniting three spatial dimensions with time."
+  },
+  {
+    "word": "quark",
+    "definition": "Fundamental particle combining with others to form protons and neutrons."
+  },
+  {
+    "word": "lepton",
+    "definition": "Fundamental particle such as an electron or neutrino."
+  },
+  {
+    "word": "neutrino",
+    "definition": "Nearly massless neutral particle that rarely interacts with ordinary matter."
+  },
+  {
+    "word": "fission",
+    "definition": "Splitting of a heavy atomic nucleus into two lighter nuclei."
+  },
+  {
+    "word": "fusion",
+    "definition": "Joining of light atomic nuclei into a heavier nucleus releasing energy."
+  },
+  {
+    "word": "molecule",
+    "definition": "Group of atoms held together by chemical bonds retaining compound properties."
+  },
+  {
+    "word": "element",
+    "definition": "Pure substance whose atoms all share the same atomic number."
+  },
+  {
+    "word": "compound",
+    "definition": "Substance formed by chemical combination of two or more different elements."
+  },
+  {
+    "word": "covalent",
+    "definition": "Chemical bond formed by sharing pairs of electrons between atoms."
+  },
+  {
+    "word": "ionic",
+    "definition": "Bond arising from electrostatic attraction between oppositely charged ions."
+  },
+  {
+    "word": "valence",
+    "definition": "Combining capacity of an atom governed by its outer shell electrons."
+  },
+  {
+    "word": "oxidation",
+    "definition": "Loss of electrons or increase in oxidation state during a reaction."
+  },
+  {
+    "word": "reduction",
+    "definition": "Gain of electrons or decrease in oxidation state during a reaction."
+  },
+  {
+    "word": "catalyst",
+    "definition": "Substance accelerating a chemical reaction without itself being consumed."
+  },
+  {
+    "word": "equilibrium",
+    "definition": "State in which forward and reverse reaction rates become equal."
+  },
+  {
+    "word": "exothermic",
+    "definition": "Reaction releasing heat energy to its surrounding environment."
+  },
+  {
+    "word": "endothermic",
+    "definition": "Reaction absorbing heat energy from its surrounding environment."
+  },
+  {
+    "word": "stoichiometry",
+    "definition": "Quantitative calculation of reactant and product amounts in reactions."
+  },
+  {
+    "word": "molarity",
+    "definition": "Concentration expressed as moles of solute per liter of solution."
+  },
+  {
+    "word": "solute",
+    "definition": "Substance dissolved within a solvent to form a solution."
+  },
+  {
+    "word": "solvent",
+    "definition": "Substance that dissolves a solute to produce a homogeneous solution."
+  },
+  {
+    "word": "solution",
+    "definition": "Homogeneous mixture of one or more solutes dispersed in a solvent."
+  },
+  {
+    "word": "precipitate",
+    "definition": "Insoluble solid separating from a solution during a chemical reaction."
+  },
+  {
+    "word": "acidity",
+    "definition": "Measure of hydrogen ion concentration determining how acidic a solution is."
+  },
+  {
+    "word": "alkaline",
+    "definition": "Property of a solution having a pH above seven."
+  },
+  {
+    "word": "buffer",
+    "definition": "Solution resisting pH changes when small amounts of acid or base are added."
+  },
+  {
+    "word": "titration",
+    "definition": "Gradual addition of a standard solution to determine an unknown concentration."
+  },
+  {
+    "word": "spectroscopy",
+    "definition": "Analysis of matter through its interaction with electromagnetic radiation."
+  },
+  {
+    "word": "chromatography",
+    "definition": "Separation of mixture components by their differential distribution between phases."
+  },
+  {
+    "word": "distillation",
+    "definition": "Separation of liquid mixtures based on differences in boiling points."
+  },
+  {
+    "word": "isomer",
+    "definition": "Compound sharing a molecular formula but differing in atomic arrangement."
+  },
+  {
+    "word": "alkane",
+    "definition": "Saturated hydrocarbon containing only single bonds between carbon atoms."
+  },
+  {
+    "word": "alkene",
+    "definition": "Hydrocarbon containing at least one double bond between carbon atoms."
+  },
+  {
+    "word": "alkyne",
+    "definition": "Hydrocarbon containing at least one triple bond between carbon atoms."
+  },
+  {
+    "word": "aromatic",
+    "definition": "Describing stable ring compounds with delocalized pi electrons."
+  },
+  {
+    "word": "ester",
+    "definition": "Organic compound formed by reaction of a carboxylic acid with an alcohol."
+  },
+  {
+    "word": "ketone",
+    "definition": "Organic compound having a carbonyl group bonded to two carbon atoms."
+  },
+  {
+    "word": "aldehyde",
+    "definition": "Organic compound with a terminal carbonyl group bonded to hydrogen."
+  },
+  {
+    "word": "carboxyl",
+    "definition": "Functional group containing a carbonyl and a hydroxyl on one carbon."
+  },
+  {
+    "word": "amine",
+    "definition": "Organic compound derived from ammonia with nitrogen bonded to carbon groups."
+  },
+  {
+    "word": "amide",
+    "definition": "Organic compound containing a nitrogen atom bonded to a carbonyl group."
+  },
+  {
+    "word": "ether",
+    "definition": "Organic compound with an oxygen atom bridging two hydrocarbon groups."
+  },
+  {
+    "word": "alcohol",
+    "definition": "Organic compound characterized by a hydroxyl functional group."
+  },
+  {
+    "word": "polymer",
+    "definition": "Large molecule assembled from many repeating monomer subunits."
+  },
+  {
+    "word": "halogen",
+    "definition": "Element in group seventeen such as fluorine, chlorine, or iodine."
+  },
+  {
+    "word": "organelle",
+    "definition": "Specialized subcellular structure performing a distinct cellular function."
+  },
+  {
+    "word": "nucleus",
+    "definition": "Organelle housing most of the genetic material in a eukaryotic cell."
+  },
+  {
+    "word": "mitochondrion",
+    "definition": "Organelle generating cellular energy through aerobic respiration."
+  },
+  {
+    "word": "ribosome",
+    "definition": "Molecular machine synthesizing proteins by translating messenger RNA."
+  },
+  {
+    "word": "lysosome",
+    "definition": "Organelle containing enzymes that digest macromolecules and worn organelles."
+  },
+  {
+    "word": "vacuole",
+    "definition": "Fluid filled sac within a cell storing water, nutrients, or waste."
+  },
+  {
+    "word": "chloroplast",
+    "definition": "Plant organelle converting sunlight into chemical energy by photosynthesis."
+  },
+  {
+    "word": "cytoplasm",
+    "definition": "Interior material of a cell surrounding the membrane bound organelles."
+  },
+  {
+    "word": "membrane",
+    "definition": "Selective lipid bilayer enclosing a cell or an internal compartment."
+  },
+  {
+    "word": "meiosis",
+    "definition": "Cell division yielding four genetically varied haploid daughter cells."
+  },
+  {
+    "word": "gamete",
+    "definition": "Haploid reproductive cell that fuses during sexual reproduction."
+  },
+  {
+    "word": "zygote",
+    "definition": "Single cell formed when two gametes unite during fertilization."
+  },
+  {
+    "word": "embryo",
+    "definition": "Early multicellular developmental stage following fertilization."
+  },
+  {
+    "word": "chromosome",
+    "definition": "Packaged DNA molecule carrying many genes within a cell nucleus."
+  },
+  {
+    "word": "genome",
+    "definition": "Complete set of genetic material present in an organism."
+  },
+  {
+    "word": "allele",
+    "definition": "One of the alternative forms of a gene at a given location."
+  },
+  {
+    "word": "genotype",
+    "definition": "Genetic constitution of an organism at one or more loci."
+  },
+  {
+    "word": "phenotype",
+    "definition": "Observable characteristics produced by genotype interacting with environment."
+  },
+  {
+    "word": "mutation",
+    "definition": "Heritable alteration in the nucleotide sequence of genetic material."
+  },
+  {
+    "word": "transcription",
+    "definition": "Enzymatic synthesis of RNA using a DNA template."
+  },
+  {
+    "word": "translation",
+    "definition": "Cellular synthesis of a polypeptide from messenger RNA."
+  },
+  {
+    "word": "replication",
+    "definition": "Faithful copying of DNA prior to cell division."
+  },
+  {
+    "word": "codon",
+    "definition": "Triplet of nucleotides specifying an amino acid or stop signal."
+  },
+  {
+    "word": "evolution",
+    "definition": "Change in inherited characteristics of populations across generations."
+  },
+  {
+    "word": "speciation",
+    "definition": "Evolutionary process by which new distinct species arise."
+  },
+  {
+    "word": "adaptation",
+    "definition": "Inherited trait enhancing survival and reproduction in a particular environment."
+  },
+  {
+    "word": "phylogeny",
+    "definition": "Evolutionary history and relationships among groups of organisms."
+  },
+  {
+    "word": "taxonomy",
+    "definition": "Science of naming, describing, and classifying living organisms."
+  },
+  {
+    "word": "species",
+    "definition": "Group of organisms capable of interbreeding and producing fertile offspring."
+  },
+  {
+    "word": "genus",
+    "definition": "Taxonomic rank grouping closely related species above the species level."
+  },
+  {
+    "word": "phylum",
+    "definition": "Broad taxonomic category ranking between kingdom and class."
+  },
+  {
+    "word": "ecology",
+    "definition": "Study of interactions between organisms and their surrounding environment."
+  },
+  {
+    "word": "symbiosis",
+    "definition": "Close prolonged association between individuals of different species."
+  },
+  {
+    "word": "photosynthesis",
+    "definition": "Conversion of light energy into chemical energy stored in sugars."
+  },
+  {
+    "word": "chlorophyll",
+    "definition": "Green pigment in plants that absorbs light for photosynthesis."
+  },
+  {
+    "word": "xylem",
+    "definition": "Plant vascular tissue conducting water and minerals upward from roots."
+  },
+  {
+    "word": "phloem",
+    "definition": "Plant vascular tissue transporting sugars from leaves to other parts."
+  },
+  {
+    "word": "arthropod",
+    "definition": "Invertebrate animal with jointed appendages and a hard exoskeleton."
+  },
+  {
+    "word": "mollusk",
+    "definition": "Soft bodied invertebrate such as a snail, clam, or octopus."
+  },
+  {
+    "word": "vertebrate",
+    "definition": "Animal possessing a vertebral column or backbone."
+  },
+  {
+    "word": "galaxy",
+    "definition": "Vast gravitationally bound system of stars, gas, dust, and dark matter."
+  },
+  {
+    "word": "nebula",
+    "definition": "Interstellar cloud of gas and dust where stars may condense."
+  },
+  {
+    "word": "quasar",
+    "definition": "Extremely luminous galactic core powered by a supermassive black hole."
+  },
+  {
+    "word": "pulsar",
+    "definition": "Rapidly spinning neutron star emitting beams of regular radiation pulses."
+  },
+  {
+    "word": "supernova",
+    "definition": "Cataclysmic explosion marking the death of a massive star."
+  },
+  {
+    "word": "planet",
+    "definition": "Large body orbiting a star that has cleared its orbital neighborhood."
+  },
+  {
+    "word": "asteroid",
+    "definition": "Small rocky body orbiting the Sun, mainly between Mars and Jupiter."
+  },
+  {
+    "word": "comet",
+    "definition": "Icy small solar system body developing a bright tail near the Sun."
+  },
+  {
+    "word": "meteor",
+    "definition": "Luminous streak produced as a small space rock burns in an atmosphere."
+  },
+  {
+    "word": "meteorite",
+    "definition": "Fragment of extraterrestrial rock or metal surviving impact with Earth."
+  },
+  {
+    "word": "satellite",
+    "definition": "Natural or artificial body revolving around a planet or larger object."
+  },
+  {
+    "word": "orbit",
+    "definition": "Curved trajectory followed by a body under gravitational attraction."
+  },
+  {
+    "word": "eclipse",
+    "definition": "Event in which one celestial body blocks light from another."
+  },
+  {
+    "word": "solstice",
+    "definition": "Moment when Earth's axis tilts most toward or away from the Sun."
+  },
+  {
+    "word": "equinox",
+    "definition": "Moment when sunlight strikes Earth's equator evenly, equalizing day and night."
+  },
+  {
+    "word": "perihelion",
+    "definition": "Point in a celestial orbit nearest to the Sun."
+  },
+  {
+    "word": "aphelion",
+    "definition": "Point in a celestial orbit farthest from the Sun."
+  },
+  {
+    "word": "parallax",
+    "definition": "Apparent shift in a nearby object's position viewed from different locations."
+  },
+  {
+    "word": "redshift",
+    "definition": "Shift of spectral lines toward longer wavelengths from receding sources."
+  },
+  {
+    "word": "magnitude",
+    "definition": "Numerical measure of the apparent or absolute brightness of a celestial body."
+  },
+  {
+    "word": "luminosity",
+    "definition": "Total energy radiated by a star or galaxy per unit time."
+  },
+  {
+    "word": "photosphere",
+    "definition": "Visible luminous surface layer of a star such as the Sun."
+  },
+  {
+    "word": "corona",
+    "definition": "Extremely hot outermost atmosphere surrounding the Sun."
+  },
+  {
+    "word": "sunspot",
+    "definition": "Cooler dark region of intense magnetic activity on the solar surface."
+  },
+  {
+    "word": "prominence",
+    "definition": "Huge arch of glowing plasma rising above the Sun's edge."
+  },
+  {
+    "word": "singularity",
+    "definition": "Point of theoretically infinite density within a black hole."
+  },
+  {
+    "word": "accretion",
+    "definition": "Gradual accumulation of matter onto a star or black hole by gravity."
+  },
+  {
+    "word": "cosmology",
+    "definition": "Scientific study of the origin and large scale evolution of the universe."
+  },
+  {
+    "word": "inflation",
+    "definition": "Hypothesized rapid exponential expansion of the very early universe."
+  },
+  {
+    "word": "protostar",
+    "definition": "Early contracting stage in the gravitational formation of a star."
+  },
+  {
+    "word": "nucleosynthesis",
+    "definition": "Formation of heavier atomic nuclei through reactions inside stars."
+  },
+  {
+    "word": "constellation",
+    "definition": "Recognizable pattern of stars delineating a region of the night sky."
+  },
+  {
+    "word": "meridian",
+    "definition": "Imaginary great circle crossing the celestial poles or Earth's poles."
+  },
+  {
+    "word": "zenith",
+    "definition": "Point on the celestial sphere directly overhead an observer."
+  },
+  {
+    "word": "azimuth",
+    "definition": "Horizontal compass angle measuring a celestial object's direction."
+  },
+  {
+    "word": "declination",
+    "definition": "Angular distance of a celestial body north or south of the celestial equator."
+  },
+  {
+    "word": "ephemeris",
+    "definition": "Table listing predicted positions of celestial bodies at specified times."
+  },
+  {
+    "word": "occultation",
+    "definition": "Hiding of one celestial body as another passes in front of it."
+  },
+  {
+    "word": "transit",
+    "definition": "Passage of a smaller celestial body across the face of a larger one."
+  },
+  {
+    "word": "perigee",
+    "definition": "Point in an Earth orbit where a body is nearest Earth."
+  },
+  {
+    "word": "mineral",
+    "definition": "Naturally occurring inorganic solid with an ordered crystal structure."
+  },
+  {
+    "word": "igneous",
+    "definition": "Rock formed by cooling and solidification of magma or lava."
+  },
+  {
+    "word": "sedimentary",
+    "definition": "Rock formed from compacted and cemented deposits of sediment."
+  },
+  {
+    "word": "metamorphic",
+    "definition": "Rock transformed by heat and pressure without fully melting."
+  },
+  {
+    "word": "magma",
+    "definition": "Molten rock material beneath Earth's surface."
+  },
+  {
+    "word": "basalt",
+    "definition": "Dark fine grained volcanic rock formed from cooled basaltic lava."
+  },
+  {
+    "word": "granite",
+    "definition": "Coarse grained igneous rock dominated by quartz and feldspar."
+  },
+  {
+    "word": "obsidian",
+    "definition": "Dark natural volcanic glass produced by rapid cooling of lava."
+  },
+  {
+    "word": "pumice",
+    "definition": "Light porous volcanic rock riddled with trapped gas bubbles."
+  },
+  {
+    "word": "quartz",
+    "definition": "Hard crystalline mineral composed entirely of silicon dioxide."
+  },
+  {
+    "word": "feldspar",
+    "definition": "Common aluminosilicate mineral group forming much of Earth's crust."
+  },
+  {
+    "word": "calcite",
+    "definition": "Carbonate mineral that is the chief constituent of limestone."
+  },
+  {
+    "word": "gypsum",
+    "definition": "Soft sulfate mineral commonly used in plaster and wallboard."
+  },
+  {
+    "word": "hematite",
+    "definition": "Iron oxide mineral serving as a major commercial ore of iron."
+  },
+  {
+    "word": "glacier",
+    "definition": "Slowly flowing mass of compacted ice moving across land."
+  },
+  {
+    "word": "sandstone",
+    "definition": "Sedimentary rock lithified from sand sized mineral grains."
+  },
+  {
+    "word": "limestone",
+    "definition": "Sedimentary rock composed principally of calcium carbonate."
+  },
+  {
+    "word": "shale",
+    "definition": "Fine grained sedimentary rock formed by compaction of mud."
+  },
+  {
+    "word": "conglomerate",
+    "definition": "Sedimentary rock containing rounded pebbles set in a finer matrix."
+  },
+  {
+    "word": "marble",
+    "definition": "Metamorphic rock produced by recrystallization of limestone."
+  },
+  {
+    "word": "slate",
+    "definition": "Fine grained metamorphic rock splitting into thin flat sheets."
+  },
+  {
+    "word": "gneiss",
+    "definition": "Banded metamorphic rock with segregated light and dark mineral layers."
+  },
+  {
+    "word": "karst",
+    "definition": "Terrain shaped by dissolution of soluble rocks such as limestone."
+  },
+  {
+    "word": "strata",
+    "definition": "Sequential layers of sedimentary rock deposited over geologic time."
+  },
+  {
+    "word": "fossil",
+    "definition": "Preserved remains, imprints, or traces of ancient life within rock."
+  },
+  {
+    "word": "erosion",
+    "definition": "Removal and transport of rock and soil by wind, water, or ice."
+  },
+  {
+    "word": "weathering",
+    "definition": "Breakdown of exposed rock through physical or chemical processes."
+  },
+  {
+    "word": "sedimentation",
+    "definition": "Deposition of transported particles in successive layers."
+  },
+  {
+    "word": "tectonic",
+    "definition": "Relating to movement and deformation of Earth's lithospheric plates."
+  },
+  {
+    "word": "lithosphere",
+    "definition": "Rigid outermost shell of Earth comprising crust and upper mantle."
+  },
+  {
+    "word": "asthenosphere",
+    "definition": "Ductile region of the upper mantle lying beneath the lithosphere."
+  },
+  {
+    "word": "mantle",
+    "definition": "Thick rocky layer of Earth between the crust and the core."
+  },
+  {
+    "word": "crust",
+    "definition": "Thin solid outermost rocky layer of Earth."
+  },
+  {
+    "word": "subduction",
+    "definition": "Descent of one lithospheric plate beneath another at a convergent margin."
+  },
+  {
+    "word": "fault",
+    "definition": "Fracture in rock along which significant displacement has occurred."
+  },
+  {
+    "word": "earthquake",
+    "definition": "Sudden ground shaking released by rapid movement along a fault."
+  },
+  {
+    "word": "seismology",
+    "definition": "Scientific study of earthquakes and waves propagating through Earth."
+  },
+  {
+    "word": "epicenter",
+    "definition": "Point on Earth's surface directly above an earthquake's focus."
+  },
+  {
+    "word": "volcano",
+    "definition": "Vent in Earth's crust through which magma, ash, and gases erupt."
+  },
+  {
+    "word": "caldera",
+    "definition": "Broad collapsed depression formed after emptying of a magma chamber."
+  }
+]

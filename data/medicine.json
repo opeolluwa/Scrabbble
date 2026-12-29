@@ -1,0 +1,802 @@
+[
+  {
+    "word": "aorta",
+    "definition": "Main artery carrying oxygenated blood from the left ventricle to the body."
+  },
+  {
+    "word": "atrium",
+    "definition": "Upper chamber of the heart that receives incoming venous or pulmonary blood."
+  },
+  {
+    "word": "ventricle",
+    "definition": "Lower heart chamber pumping blood into the aorta or pulmonary artery."
+  },
+  {
+    "word": "pancreas",
+    "definition": "Gland secreting digestive enzymes into the duodenum and insulin into blood."
+  },
+  {
+    "word": "spleen",
+    "definition": "Organ filtering blood and initiating immune responses to bloodborne pathogens."
+  },
+  {
+    "word": "liver",
+    "definition": "Large organ metabolizing nutrients, detoxifying blood, and producing bile."
+  },
+  {
+    "word": "kidney",
+    "definition": "Organ filtering blood to form urine and regulate fluid and electrolyte balance."
+  },
+  {
+    "word": "bladder",
+    "definition": "Muscular sac storing urine until it is expelled through the urethra."
+  },
+  {
+    "word": "stomach",
+    "definition": "Muscular organ churning food and secreting acid and pepsin for digestion."
+  },
+  {
+    "word": "colon",
+    "definition": "Final portion of the large intestine absorbing water and forming feces."
+  },
+  {
+    "word": "esophagus",
+    "definition": "Muscular tube conveying swallowed food from pharynx to stomach."
+  },
+  {
+    "word": "trachea",
+    "definition": "Cartilage-ringed airway conducting air from the larynx toward the lungs."
+  },
+  {
+    "word": "bronchus",
+    "definition": "Major airway branching from the trachea into each lung."
+  },
+  {
+    "word": "diaphragm",
+    "definition": "Dome-shaped respiratory muscle whose contraction expands the thoracic cavity."
+  },
+  {
+    "word": "thyroid",
+    "definition": "Endocrine gland in the neck secreting hormones that regulate metabolic rate."
+  },
+  {
+    "word": "adrenal",
+    "definition": "Endocrine gland above each kidney producing cortisol and adrenaline."
+  },
+  {
+    "word": "pituitary",
+    "definition": "Master endocrine gland at the brain base controlling numerous hormone glands."
+  },
+  {
+    "word": "cerebrum",
+    "definition": "Largest brain division governing thought, memory, sensation, and voluntary movement."
+  },
+  {
+    "word": "cerebellum",
+    "definition": "Brain region coordinating balance, posture, and finely controlled movement."
+  },
+  {
+    "word": "medulla",
+    "definition": "Brainstem center regulating vital functions including breathing and heart rate."
+  },
+  {
+    "word": "retina",
+    "definition": "Light-sensitive neural membrane lining the interior back wall of the eye."
+  },
+  {
+    "word": "cochlea",
+    "definition": "Spiral fluid-filled cavity of the inner ear containing the hearing organ."
+  },
+  {
+    "word": "femur",
+    "definition": "Long bone of the thigh extending between the hip and knee joints."
+  },
+  {
+    "word": "tibia",
+    "definition": "Large weight-bearing shin bone forming the front of the lower leg."
+  },
+  {
+    "word": "fibula",
+    "definition": "Slender lateral bone of the lower leg stabilizing the ankle joint."
+  },
+  {
+    "word": "humerus",
+    "definition": "Long bone of the upper arm extending from shoulder to elbow."
+  },
+  {
+    "word": "radius",
+    "definition": "Lateral forearm bone rotating around the ulna during pronation."
+  },
+  {
+    "word": "clavicle",
+    "definition": "Collarbone linking the sternum with the scapula of the shoulder."
+  },
+  {
+    "word": "scapula",
+    "definition": "Triangular shoulder blade articulating with the upper arm bone."
+  },
+  {
+    "word": "sternum",
+    "definition": "Flat central breastbone joining the anterior ribs via cartilage."
+  },
+  {
+    "word": "pelvis",
+    "definition": "Basin-shaped bony ring supporting the spine and transmitting body weight."
+  },
+  {
+    "word": "vertebra",
+    "definition": "Individual spinal bone enclosing and protecting the spinal cord."
+  },
+  {
+    "word": "patella",
+    "definition": "Triangular kneecap bone embedded within the quadriceps tendon."
+  },
+  {
+    "word": "cranium",
+    "definition": "Bony vault of the skull enclosing and shielding the brain."
+  },
+  {
+    "word": "mandible",
+    "definition": "Movable lower jawbone articulating with the temporal bone."
+  },
+  {
+    "word": "phalanx",
+    "definition": "Bone of a finger or toe, numbered from the body outward."
+  },
+  {
+    "word": "biceps",
+    "definition": "Two-headed upper arm muscle flexing the elbow and supinating the forearm."
+  },
+  {
+    "word": "quadriceps",
+    "definition": "Four-headed anterior thigh muscle group extending the knee joint."
+  },
+  {
+    "word": "deltoid",
+    "definition": "Triangular shoulder muscle abducting and rotating the upper arm."
+  },
+  {
+    "word": "gastrocnemius",
+    "definition": "Calf muscle responsible for plantarflexion of the foot at the ankle."
+  },
+  {
+    "word": "tendon",
+    "definition": "Tough fibrous cord connecting a muscle to a bone or other structure."
+  },
+  {
+    "word": "ligament",
+    "definition": "Fibrous band connecting bones and reinforcing a joint against excessive motion."
+  },
+  {
+    "word": "cartilage",
+    "definition": "Smooth avascular connective tissue cushioning and lubricating joint surfaces."
+  },
+  {
+    "word": "artery",
+    "definition": "Blood vessel conveying blood away from the heart under high pressure."
+  },
+  {
+    "word": "capillary",
+    "definition": "Microscopic vessel permitting exchange of gases and nutrients with tissues."
+  },
+  {
+    "word": "carotid",
+    "definition": "Major neck artery supplying oxygenated blood to the head and brain."
+  },
+  {
+    "word": "jugular",
+    "definition": "Neck vein returning deoxygenated blood from the head toward the heart."
+  },
+  {
+    "word": "neuron",
+    "definition": "Specialized nerve cell transmitting electrical impulses and chemical signals."
+  },
+  {
+    "word": "synapse",
+    "definition": "Junction where a neuron passes a chemical or electrical signal to another cell."
+  },
+  {
+    "word": "myelin",
+    "definition": "Fatty insulating sheath around axons that speeds nerve impulse conduction."
+  },
+  {
+    "word": "respiration",
+    "definition": "Gas exchange supplying oxygen to tissues and removing carbon dioxide."
+  },
+  {
+    "word": "digestion",
+    "definition": "Mechanical and chemical breakdown of food into absorbable nutrients."
+  },
+  {
+    "word": "perfusion",
+    "definition": "Delivery of blood through vessels to supply oxygen to a tissue."
+  },
+  {
+    "word": "homeostasis",
+    "definition": "Maintenance of stable internal conditions despite changing external conditions."
+  },
+  {
+    "word": "metabolism",
+    "definition": "Total network of chemical reactions sustaining life within an organism."
+  },
+  {
+    "word": "filtration",
+    "definition": "Separation of particles or solutes by passage through a permeable barrier."
+  },
+  {
+    "word": "excretion",
+    "definition": "Elimination of metabolic waste products and excess substances from the body."
+  },
+  {
+    "word": "absorption",
+    "definition": "Uptake of nutrients, water, or drugs into the bloodstream or lymphatic system."
+  },
+  {
+    "word": "circulation",
+    "definition": "Continuous movement of blood pumped by the heart through vascular circuits."
+  },
+  {
+    "word": "coagulation",
+    "definition": "Enzymatic cascade forming a fibrin clot to stop bleeding from injured vessels."
+  },
+  {
+    "word": "hemostasis",
+    "definition": "Arrest of bleeding through vessel constriction, platelet plugs, and clotting."
+  },
+  {
+    "word": "vasodilation",
+    "definition": "Widening of blood vessels that increases local blood flow and lowers resistance."
+  },
+  {
+    "word": "vasospasm",
+    "definition": "Sudden constriction of a blood vessel that reduces local blood flow."
+  },
+  {
+    "word": "peristalsis",
+    "definition": "Rhythmic muscular contractions propelling food through the digestive tract."
+  },
+  {
+    "word": "ovulation",
+    "definition": "Release of a mature oocyte from an ovarian follicle into the fallopian tube."
+  },
+  {
+    "word": "pneumonia",
+    "definition": "Infection and inflammation of lung alveoli impairing gas exchange."
+  },
+  {
+    "word": "bronchitis",
+    "definition": "Inflammation of the bronchial tubes producing cough and increased mucus."
+  },
+  {
+    "word": "asthma",
+    "definition": "Chronic inflammatory airway disease causing episodic wheezing and breathlessness."
+  },
+  {
+    "word": "emphysema",
+    "definition": "Destruction of alveolar walls causing persistent airflow limitation."
+  },
+  {
+    "word": "tuberculosis",
+    "definition": "Chronic bacterial lung infection caused by Mycobacterium tuberculosis."
+  },
+  {
+    "word": "sepsis",
+    "definition": "Life-threatening systemic inflammatory response to infection causing organ failure."
+  },
+  {
+    "word": "anemia",
+    "definition": "Deficiency of red blood cells or hemoglobin reducing oxygen carrying capacity."
+  },
+  {
+    "word": "leukemia",
+    "definition": "Malignant overproduction of abnormal white blood cells in bone marrow."
+  },
+  {
+    "word": "lymphoma",
+    "definition": "Malignancy arising in lymphocytes within lymph nodes or lymphoid tissue."
+  },
+  {
+    "word": "hypertension",
+    "definition": "Persistently elevated arterial blood pressure increasing cardiovascular risk."
+  },
+  {
+    "word": "arrhythmia",
+    "definition": "Irregular cardiac rhythm caused by disturbed electrical impulse conduction."
+  },
+  {
+    "word": "fibrillation",
+    "definition": "Rapid chaotic uncoordinated contraction of cardiac muscle fibers."
+  },
+  {
+    "word": "ischemia",
+    "definition": "Inadequate blood supply depriving tissue of oxygen and nutrients."
+  },
+  {
+    "word": "infarction",
+    "definition": "Tissue death caused by prolonged interruption of its blood supply."
+  },
+  {
+    "word": "thrombosis",
+    "definition": "Formation of a stationary blood clot within a blood vessel."
+  },
+  {
+    "word": "embolism",
+    "definition": "Vascular obstruction caused by a clot or debris traveling from elsewhere."
+  },
+  {
+    "word": "aneurysm",
+    "definition": "Localized bulging of a blood vessel from a weakened arterial wall."
+  },
+  {
+    "word": "atherosclerosis",
+    "definition": "Plaque accumulation of lipids and fibrous tissue within arterial walls."
+  },
+  {
+    "word": "diabetes",
+    "definition": "Metabolic disorder marked by chronically elevated blood glucose levels."
+  },
+  {
+    "word": "obesity",
+    "definition": "Excessive accumulation of adipose tissue posing risks to health."
+  },
+  {
+    "word": "cirrhosis",
+    "definition": "Chronic liver scarring that replaces healthy tissue and impairs function."
+  },
+  {
+    "word": "hepatitis",
+    "definition": "Inflammation of the liver commonly caused by viral infection."
+  },
+  {
+    "word": "nephritis",
+    "definition": "Inflammation of kidney tissue disrupting normal filtration."
+  },
+  {
+    "word": "arthritis",
+    "definition": "Inflammation of joints producing pain, swelling, and stiffness."
+  },
+  {
+    "word": "osteoporosis",
+    "definition": "Progressive bone loss lowering density and raising fracture risk."
+  },
+  {
+    "word": "rickets",
+    "definition": "Childhood vitamin D deficiency causing soft and deformed bones."
+  },
+  {
+    "word": "scurvy",
+    "definition": "Vitamin C deficiency causing bleeding gums and impaired wound healing."
+  },
+  {
+    "word": "goiter",
+    "definition": "Abnormal enlargement of the thyroid gland often linked to iodine deficiency."
+  },
+  {
+    "word": "migraine",
+    "definition": "Recurrent severe headache often accompanied by nausea and light sensitivity."
+  },
+  {
+    "word": "epilepsy",
+    "definition": "Neurological disorder characterized by recurrent unprovoked seizures."
+  },
+  {
+    "word": "fever",
+    "definition": "Elevation of core body temperature above the normal physiological range."
+  },
+  {
+    "word": "cough",
+    "definition": "Forceful expulsion of air clearing irritants from the respiratory tract."
+  },
+  {
+    "word": "dyspnea",
+    "definition": "Sensation of difficult, labored, or inadequate breathing."
+  },
+  {
+    "word": "tachypnea",
+    "definition": "Abnormally rapid breathing rate exceeding normal resting values."
+  },
+  {
+    "word": "bradycardia",
+    "definition": "Abnormally slow heart rate below sixty beats per minute."
+  },
+  {
+    "word": "tachycardia",
+    "definition": "Abnormally fast resting heart rate exceeding normal limits."
+  },
+  {
+    "word": "syncope",
+    "definition": "Transient loss of consciousness caused by reduced cerebral blood flow."
+  },
+  {
+    "word": "vertigo",
+    "definition": "False sensation of spinning or rotational movement of the surroundings."
+  },
+  {
+    "word": "nausea",
+    "definition": "Unpleasant feeling of sickness accompanied by an urge to vomit."
+  },
+  {
+    "word": "diarrhea",
+    "definition": "Frequent passage of loose, watery stools from the bowels."
+  },
+  {
+    "word": "jaundice",
+    "definition": "Yellow discoloration of skin and eyes caused by excess bilirubin."
+  },
+  {
+    "word": "cyanosis",
+    "definition": "Bluish coloration of skin and mucosae from low blood oxygen."
+  },
+  {
+    "word": "edema",
+    "definition": "Accumulation of excess fluid within the interstitial tissue spaces."
+  },
+  {
+    "word": "hemorrhage",
+    "definition": "Profuse loss of blood from a ruptured vessel or injured tissue."
+  },
+  {
+    "word": "pallor",
+    "definition": "Abnormal paleness of the skin or mucous membranes."
+  },
+  {
+    "word": "pruritus",
+    "definition": "Intense itching sensation in the skin provoking scratching."
+  },
+  {
+    "word": "ataxia",
+    "definition": "Loss of coordinated voluntary movement and postural balance."
+  },
+  {
+    "word": "cachexia",
+    "definition": "Severe wasting of body fat and muscle associated with chronic illness."
+  },
+  {
+    "word": "biopsy",
+    "definition": "Removal of a tissue sample for microscopic examination and diagnosis."
+  },
+  {
+    "word": "angiography",
+    "definition": "Radiographic visualization of blood vessels after contrast dye injection."
+  },
+  {
+    "word": "radiography",
+    "definition": "Medical imaging of internal structures using penetrating X rays."
+  },
+  {
+    "word": "tomography",
+    "definition": "Imaging technique producing cross sectional views of internal structures."
+  },
+  {
+    "word": "ultrasound",
+    "definition": "Imaging method using high frequency sound waves reflected from tissues."
+  },
+  {
+    "word": "endoscopy",
+    "definition": "Direct visual inspection of internal cavities using a flexible illuminated scope."
+  },
+  {
+    "word": "colonoscopy",
+    "definition": "Endoscopic examination of the entire colon and rectal lining."
+  },
+  {
+    "word": "laparoscopy",
+    "definition": "Minimally invasive visual examination of the abdomen through small incisions."
+  },
+  {
+    "word": "spirometry",
+    "definition": "Measurement of lung volumes and airflow rates during breathing."
+  },
+  {
+    "word": "auscultation",
+    "definition": "Listening to internal body sounds such as heart and breath sounds."
+  },
+  {
+    "word": "serology",
+    "definition": "Laboratory analysis of blood serum to detect antibodies or antigens."
+  },
+  {
+    "word": "histology",
+    "definition": "Microscopic examination of tissue architecture and cellular composition."
+  },
+  {
+    "word": "autopsy",
+    "definition": "Postmortem examination of a body to determine the cause of death."
+  },
+  {
+    "word": "cytology",
+    "definition": "Microscopic study of cells collected for diagnostic evaluation."
+  },
+  {
+    "word": "incision",
+    "definition": "Deliberate surgical cut through skin or tissue to access an operative site."
+  },
+  {
+    "word": "suture",
+    "definition": "Stitch or thread used to approximate and close a wound or incision."
+  },
+  {
+    "word": "anesthesia",
+    "definition": "Induced loss of sensation or awareness to permit painless procedures."
+  },
+  {
+    "word": "resection",
+    "definition": "Surgical removal of a diseased portion of an organ or tissue."
+  },
+  {
+    "word": "excision",
+    "definition": "Complete surgical cutting out of a lesion or growth."
+  },
+  {
+    "word": "amputation",
+    "definition": "Surgical removal of a limb or other body extremity."
+  },
+  {
+    "word": "transplant",
+    "definition": "Surgical transfer of an organ or tissue from donor to recipient."
+  },
+  {
+    "word": "graft",
+    "definition": "Piece of tissue or organ implanted surgically to repair a defect."
+  },
+  {
+    "word": "cautery",
+    "definition": "Destruction of tissue by heat or electricity to seal bleeding vessels."
+  },
+  {
+    "word": "craniotomy",
+    "definition": "Surgical opening of the skull to expose and operate on the brain."
+  },
+  {
+    "word": "anastomosis",
+    "definition": "Surgical creation of a connection between two tubular structures."
+  },
+  {
+    "word": "debridement",
+    "definition": "Surgical removal of dead, damaged, or infected tissue from a wound."
+  },
+  {
+    "word": "antibiotic",
+    "definition": "Drug that kills bacteria or suppresses bacterial growth."
+  },
+  {
+    "word": "antiviral",
+    "definition": "Drug that inhibits replication of viruses within host cells."
+  },
+  {
+    "word": "antifungal",
+    "definition": "Drug used to treat infections caused by fungi."
+  },
+  {
+    "word": "antipyretic",
+    "definition": "Medication that lowers an elevated body temperature during fever."
+  },
+  {
+    "word": "antihistamine",
+    "definition": "Drug blocking histamine receptors to relieve allergic symptoms."
+  },
+  {
+    "word": "diuretic",
+    "definition": "Agent increasing urine output to remove excess fluid from the body."
+  },
+  {
+    "word": "statin",
+    "definition": "Drug lowering blood cholesterol by inhibiting hepatic cholesterol synthesis."
+  },
+  {
+    "word": "opioid",
+    "definition": "Narcotic analgesic acting on opioid receptors to relieve severe pain."
+  },
+  {
+    "word": "sedative",
+    "definition": "Drug that calms or induces sleep by depressing central nervous activity."
+  },
+  {
+    "word": "bronchodilator",
+    "definition": "Drug relaxing airway smooth muscle to improve breathing."
+  },
+  {
+    "word": "corticosteroid",
+    "definition": "Anti-inflammatory steroid drug mimicking hormones of the adrenal cortex."
+  },
+  {
+    "word": "anticoagulant",
+    "definition": "Drug that prevents or delays formation of blood clots."
+  },
+  {
+    "word": "vasodilator",
+    "definition": "Drug widening blood vessels to lower arterial blood pressure."
+  },
+  {
+    "word": "antiemetic",
+    "definition": "Drug preventing or relieving nausea and vomiting."
+  },
+  {
+    "word": "antibody",
+    "definition": "Immunoglobulin produced by B cells that binds a specific antigen."
+  },
+  {
+    "word": "antigen",
+    "definition": "Substance recognized by immune receptors as foreign or targetable."
+  },
+  {
+    "word": "lymphocyte",
+    "definition": "White blood cell mediating specific adaptive immune responses."
+  },
+  {
+    "word": "macrophage",
+    "definition": "Large phagocytic cell engulfing pathogens, debris, and dead cells."
+  },
+  {
+    "word": "neutrophil",
+    "definition": "Abundant phagocytic white blood cell defending against bacterial infection."
+  },
+  {
+    "word": "cytokine",
+    "definition": "Small signaling protein coordinating communication between immune cells."
+  },
+  {
+    "word": "interferon",
+    "definition": "Cytokine released by infected cells to inhibit viral replication."
+  },
+  {
+    "word": "complement",
+    "definition": "Cascade of plasma proteins that marks and destroys pathogens."
+  },
+  {
+    "word": "vaccine",
+    "definition": "Preparation of antigens stimulating protective immunity against a pathogen."
+  },
+  {
+    "word": "inoculation",
+    "definition": "Introduction of an antigen into the body to induce immunity."
+  },
+  {
+    "word": "anaphylaxis",
+    "definition": "Severe rapid systemic allergic reaction causing shock and airway obstruction."
+  },
+  {
+    "word": "allergy",
+    "definition": "Exaggerated immune response to a normally harmless environmental substance."
+  },
+  {
+    "word": "pathogen",
+    "definition": "Microorganism or agent capable of producing disease in a host."
+  },
+  {
+    "word": "bacteria",
+    "definition": "Single celled prokaryotic organisms, certain species of which cause disease."
+  },
+  {
+    "word": "virus",
+    "definition": "Infectious agent that can replicate only inside living host cells."
+  },
+  {
+    "word": "fungus",
+    "definition": "Eukaryotic organism such as a mold or yeast that may cause infection."
+  },
+  {
+    "word": "parasite",
+    "definition": "Organism living in or on a host while deriving benefit at its expense."
+  },
+  {
+    "word": "staphylococcus",
+    "definition": "Genus of gram positive bacteria causing skin and systemic infections."
+  },
+  {
+    "word": "streptococcus",
+    "definition": "Genus of gram positive bacteria associated with throat and lung infections."
+  },
+  {
+    "word": "salmonella",
+    "definition": "Genus of enteric bacteria causing foodborne gastrointestinal illness."
+  },
+  {
+    "word": "influenza",
+    "definition": "Contagious viral respiratory disease causing fever, aches, and cough."
+  },
+  {
+    "word": "plasmodium",
+    "definition": "Genus of protozoan blood parasites transmitted by mosquitoes."
+  },
+  {
+    "word": "epidemic",
+    "definition": "Sudden excess of disease cases above expected levels in a community."
+  },
+  {
+    "word": "pandemic",
+    "definition": "Epidemic of infectious disease spreading across continents or worldwide."
+  },
+  {
+    "word": "endemic",
+    "definition": "Disease consistently present at baseline levels within a given region."
+  },
+  {
+    "word": "incidence",
+    "definition": "Rate of new disease cases arising in a population during a period."
+  },
+  {
+    "word": "prevalence",
+    "definition": "Proportion of a population affected by a disease at a specific time."
+  },
+  {
+    "word": "mortality",
+    "definition": "Number or rate of deaths attributable to a disease in a population."
+  },
+  {
+    "word": "quarantine",
+    "definition": "Isolation of exposed persons or animals to prevent disease transmission."
+  },
+  {
+    "word": "surveillance",
+    "definition": "Continuous systematic collection and analysis of disease occurrence data."
+  },
+  {
+    "word": "vitamin",
+    "definition": "Organic micronutrient required in small quantities for normal metabolism."
+  },
+  {
+    "word": "electrolyte",
+    "definition": "Ion in body fluids that conducts electrical signals and maintains balance."
+  },
+  {
+    "word": "malnutrition",
+    "definition": "Deficient or excessive nutrient intake resulting in impaired health."
+  },
+  {
+    "word": "hypoglycemia",
+    "definition": "Abnormally low concentration of glucose in the bloodstream."
+  },
+  {
+    "word": "hyperglycemia",
+    "definition": "Abnormally high concentration of glucose in the bloodstream."
+  },
+  {
+    "word": "ketosis",
+    "definition": "Metabolic state with accumulated ketone bodies from fat breakdown."
+  },
+  {
+    "word": "cholesterol",
+    "definition": "Sterol lipid serving in cell membranes and steroid hormone synthesis."
+  },
+  {
+    "word": "galactosemia",
+    "definition": "Inherited metabolic disorder impairing the breakdown of galactose."
+  },
+  {
+    "word": "cardiology",
+    "definition": "Medical specialty concerned with the heart and cardiovascular system."
+  },
+  {
+    "word": "neurology",
+    "definition": "Medical specialty dealing with disorders of the nervous system."
+  },
+  {
+    "word": "dermatology",
+    "definition": "Medical specialty concerned with diseases of skin, hair, and nails."
+  },
+  {
+    "word": "pediatrics",
+    "definition": "Medical specialty providing care for infants, children, and adolescents."
+  },
+  {
+    "word": "psychiatry",
+    "definition": "Medical specialty focused on diagnosing and treating mental disorders."
+  },
+  {
+    "word": "oncology",
+    "definition": "Medical specialty concerned with cancer diagnosis and treatment."
+  },
+  {
+    "word": "chemotherapy",
+    "definition": "Cancer treatment using cytotoxic drugs to destroy rapidly dividing cells."
+  },
+  {
+    "word": "dialysis",
+    "definition": "Artificial filtration of blood to remove wastes when kidneys fail."
+  },
+  {
+    "word": "transfusion",
+    "definition": "Transfer of blood or blood components from a donor into a patient."
+  }
+]

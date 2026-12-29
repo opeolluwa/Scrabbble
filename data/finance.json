@@ -1,0 +1,802 @@
+[
+  {
+    "word": "banknote",
+    "definition": "Paper currency issued by a central bank and accepted as legal tender."
+  },
+  {
+    "word": "deposit",
+    "definition": "Money placed into a bank account for safekeeping and potential interest."
+  },
+  {
+    "word": "withdrawal",
+    "definition": "Act of taking funds out of a bank or investment account."
+  },
+  {
+    "word": "overdraft",
+    "definition": "Facility allowing an account holder to spend beyond the available balance."
+  },
+  {
+    "word": "clearing",
+    "definition": "Process of settling and reconciling payments between financial institutions."
+  },
+  {
+    "word": "insolvency",
+    "definition": "Inability to meet financial obligations as they become due."
+  },
+  {
+    "word": "leverage",
+    "definition": "Use of borrowed capital to amplify potential investment returns."
+  },
+  {
+    "word": "collateral",
+    "definition": "Asset pledged by a borrower to secure repayment of a loan."
+  },
+  {
+    "word": "credit",
+    "definition": "Trust or borrowing power enabling deferred payment for goods or services."
+  },
+  {
+    "word": "debtor",
+    "definition": "Person or organization that owes money to another party."
+  },
+  {
+    "word": "creditor",
+    "definition": "Party to whom money is owed under a borrowing arrangement."
+  },
+  {
+    "word": "delinquency",
+    "definition": "Failure to make a required loan payment by its due date."
+  },
+  {
+    "word": "default",
+    "definition": "Failure to repay debt or fulfill the terms of a financial contract."
+  },
+  {
+    "word": "forbearance",
+    "definition": "Temporary suspension of loan collection granted by a lender."
+  },
+  {
+    "word": "refinance",
+    "definition": "To replace an existing loan with a new credit agreement."
+  },
+  {
+    "word": "revolving",
+    "definition": "Credit arrangement permitting repeated borrowing up to an agreed limit."
+  },
+  {
+    "word": "covenant",
+    "definition": "Binding condition or promise written into a lending agreement."
+  },
+  {
+    "word": "guarantor",
+    "definition": "Party promising to repay another borrower's debt if necessary."
+  },
+  {
+    "word": "usury",
+    "definition": "Charging illegally excessive interest rates on borrowed money."
+  },
+  {
+    "word": "escrow",
+    "definition": "Account holding funds until specified contractual conditions are met."
+  },
+  {
+    "word": "debit",
+    "definition": "Accounting entry recording money paid out or an amount owed."
+  },
+  {
+    "word": "interest",
+    "definition": "Charge paid for borrowing money or return earned on deposits."
+  },
+  {
+    "word": "principal",
+    "definition": "Original sum borrowed or invested before interest is added."
+  },
+  {
+    "word": "compound",
+    "definition": "To calculate interest on both principal and accumulated prior interest."
+  },
+  {
+    "word": "annuity",
+    "definition": "Series of equal periodic payments made over a specified period."
+  },
+  {
+    "word": "perpetuity",
+    "definition": "Stream of regular cash payments continuing without a fixed end."
+  },
+  {
+    "word": "discount",
+    "definition": "Amount deducted from a face value or a future payment."
+  },
+  {
+    "word": "coupon",
+    "definition": "Periodic interest payment attached to a bond or debt security."
+  },
+  {
+    "word": "maturity",
+    "definition": "Date when a debt instrument becomes due for final repayment."
+  },
+  {
+    "word": "yield",
+    "definition": "Return earned on an investment expressed as a percentage."
+  },
+  {
+    "word": "duration",
+    "definition": "Measure of a bond's price sensitivity to interest rate changes."
+  },
+  {
+    "word": "treasury",
+    "definition": "Government department managing public debt, revenue, and expenditure."
+  },
+  {
+    "word": "reserves",
+    "definition": "Liquid funds banks hold at a central bank or against deposits."
+  },
+  {
+    "word": "currency",
+    "definition": "System of money in common use within a country or currency union."
+  },
+  {
+    "word": "devaluation",
+    "definition": "Official reduction in a currency's exchange rate against other currencies."
+  },
+  {
+    "word": "forex",
+    "definition": "Global market for exchanging one national currency for another."
+  },
+  {
+    "word": "convertible",
+    "definition": "Security that can be exchanged for shares of common stock."
+  },
+  {
+    "word": "preferred",
+    "definition": "Equity security paying fixed dividends with priority over common shares."
+  },
+  {
+    "word": "equity",
+    "definition": "Ownership interest in a company or residual claim on its assets."
+  },
+  {
+    "word": "dividend",
+    "definition": "Distribution of corporate profits paid directly to shareholders."
+  },
+  {
+    "word": "shareholder",
+    "definition": "Owner of one or more equity shares in a corporation."
+  },
+  {
+    "word": "capital",
+    "definition": "Funds and assets employed by a business to generate income."
+  },
+  {
+    "word": "capitalization",
+    "definition": "Total market value of a company's outstanding shares and debt."
+  },
+  {
+    "word": "offering",
+    "definition": "Public or private sale of new securities by an issuing entity."
+  },
+  {
+    "word": "prospectus",
+    "definition": "Document disclosing material details of a public securities offering."
+  },
+  {
+    "word": "underwriting",
+    "definition": "Evaluating risk and distributing a new issue of securities."
+  },
+  {
+    "word": "syndicate",
+    "definition": "Group of banks jointly managing or underwriting a large loan."
+  },
+  {
+    "word": "placement",
+    "definition": "Private sale of securities to selected institutional investors."
+  },
+  {
+    "word": "listing",
+    "definition": "Admission of a security for official trading on an exchange."
+  },
+  {
+    "word": "delisting",
+    "definition": "Removal of a security from trading on a stock exchange."
+  },
+  {
+    "word": "ticker",
+    "definition": "Short code identifying a traded security on an exchange."
+  },
+  {
+    "word": "spread",
+    "definition": "Difference between the quoted bid price and the ask price."
+  },
+  {
+    "word": "liquidity",
+    "definition": "Ease with which an asset converts into cash without affecting its price."
+  },
+  {
+    "word": "volume",
+    "definition": "Number of shares or contracts traded during a given period."
+  },
+  {
+    "word": "turnover",
+    "definition": "Rate at which a portfolio's holdings or a firm's inventory is replaced."
+  },
+  {
+    "word": "volatility",
+    "definition": "Degree of variation in an asset's price over time."
+  },
+  {
+    "word": "margin",
+    "definition": "Borrowed funds used with collateral to purchase securities."
+  },
+  {
+    "word": "shorting",
+    "definition": "Selling borrowed securities in expectation of a price decline."
+  },
+  {
+    "word": "arbitrage",
+    "definition": "Simultaneous purchase and sale exploiting a price discrepancy."
+  },
+  {
+    "word": "hedging",
+    "definition": "Offsetting potential losses by taking a contrary investment position."
+  },
+  {
+    "word": "speculation",
+    "definition": "Trading to profit from anticipated movements in asset prices."
+  },
+  {
+    "word": "squeeze",
+    "definition": "Sharp price rise forcing short sellers to cover their positions."
+  },
+  {
+    "word": "order",
+    "definition": "Instruction to buy or sell a security under specified terms."
+  },
+  {
+    "word": "limit",
+    "definition": "Order specifying the best acceptable execution price."
+  },
+  {
+    "word": "execution",
+    "definition": "Fulfillment of a buy or sell order on a trading venue."
+  },
+  {
+    "word": "settlement",
+    "definition": "Final exchange of cash and securities completing a trade."
+  },
+  {
+    "word": "broker",
+    "definition": "Intermediary who executes securities trades on behalf of clients."
+  },
+  {
+    "word": "marketmaker",
+    "definition": "Firm quoting bid and ask prices to supply market liquidity."
+  },
+  {
+    "word": "custodian",
+    "definition": "Institution holding client securities and assets for safekeeping."
+  },
+  {
+    "word": "derivative",
+    "definition": "Contract whose value derives from an underlying asset or index."
+  },
+  {
+    "word": "option",
+    "definition": "Contract granting the right, without obligation, to buy or sell."
+  },
+  {
+    "word": "strike",
+    "definition": "Fixed price at which an option holder may exercise the contract."
+  },
+  {
+    "word": "expiry",
+    "definition": "Date on which a derivative contract ceases to exist."
+  },
+  {
+    "word": "premium",
+    "definition": "Price paid to purchase an option or an insurance policy."
+  },
+  {
+    "word": "futures",
+    "definition": "Standardized contract to buy or sell an asset on a future date."
+  },
+  {
+    "word": "forward",
+    "definition": "Customized agreement to exchange an asset at a future date."
+  },
+  {
+    "word": "exposure",
+    "definition": "Extent of potential loss from an investment or trading position."
+  },
+  {
+    "word": "index",
+    "definition": "Statistical measure tracking the performance of a group of securities."
+  },
+  {
+    "word": "benchmark",
+    "definition": "Reference index used to evaluate investment portfolio performance."
+  },
+  {
+    "word": "commodity",
+    "definition": "Raw material or primary product bought and sold on exchanges."
+  },
+  {
+    "word": "bullion",
+    "definition": "Gold or silver in bulk form traded as a financial commodity."
+  },
+  {
+    "word": "import",
+    "definition": "Good or service purchased from a supplier in another country."
+  },
+  {
+    "word": "export",
+    "definition": "Good or service sold to a buyer located in another country."
+  },
+  {
+    "word": "embargo",
+    "definition": "Official government ban on trade with a country or commodity."
+  },
+  {
+    "word": "quota",
+    "definition": "Government ceiling on the quantity of a good that may be imported."
+  },
+  {
+    "word": "dumping",
+    "definition": "Selling goods abroad below domestic price or fair market value."
+  },
+  {
+    "word": "tariff",
+    "definition": "Tax levied on goods imported across a national border."
+  },
+  {
+    "word": "convertibility",
+    "definition": "Freedom with which a currency can be exchanged for other currencies."
+  },
+  {
+    "word": "ledger",
+    "definition": "Book or record of debits and credits for an entity's accounts."
+  },
+  {
+    "word": "journal",
+    "definition": "Chronological log of financial transactions before posting to ledgers."
+  },
+  {
+    "word": "asset",
+    "definition": "Resource owned that is expected to yield future economic benefits."
+  },
+  {
+    "word": "liability",
+    "definition": "Present obligation requiring payment of cash or other resources."
+  },
+  {
+    "word": "revenue",
+    "definition": "Income earned from selling goods or providing services."
+  },
+  {
+    "word": "expense",
+    "definition": "Cost incurred in generating revenue during an accounting period."
+  },
+  {
+    "word": "profit",
+    "definition": "Excess of total revenue over total expenses for a period."
+  },
+  {
+    "word": "surplus",
+    "definition": "Amount by which resources or income exceed costs or obligations."
+  },
+  {
+    "word": "deficit",
+    "definition": "Amount by which spending or liabilities exceed revenue or assets."
+  },
+  {
+    "word": "goodwill",
+    "definition": "Intangible asset from acquiring a firm above its net book value."
+  },
+  {
+    "word": "depreciation",
+    "definition": "Systematic allocation of a tangible asset's cost over its useful life."
+  },
+  {
+    "word": "amortization",
+    "definition": "Gradual write-off of an intangible asset's cost over time."
+  },
+  {
+    "word": "impairment",
+    "definition": "Permanent reduction in the recorded value of an asset."
+  },
+  {
+    "word": "accrual",
+    "definition": "Recognizing revenue or expense when earned rather than when paid."
+  },
+  {
+    "word": "provision",
+    "definition": "Accounting charge for a probable future liability or loss."
+  },
+  {
+    "word": "reconciliation",
+    "definition": "Process of matching two sets of financial records for agreement."
+  },
+  {
+    "word": "audit",
+    "definition": "Independent examination of financial statements for accuracy."
+  },
+  {
+    "word": "auditor",
+    "definition": "Independent professional who examines an organization's accounts."
+  },
+  {
+    "word": "compliance",
+    "definition": "Adherence to financial laws, regulations, and internal policies."
+  },
+  {
+    "word": "disclosure",
+    "definition": "Release of material financial information to investors and regulators."
+  },
+  {
+    "word": "invoice",
+    "definition": "Document requesting payment for goods or services supplied."
+  },
+  {
+    "word": "receivable",
+    "definition": "Amount owed to a business by its customers for credit sales."
+  },
+  {
+    "word": "payable",
+    "definition": "Amount a business owes to suppliers or other creditors."
+  },
+  {
+    "word": "inventory",
+    "definition": "Goods held by a business for sale or for use in production."
+  },
+  {
+    "word": "overhead",
+    "definition": "Indirect operating costs not attributable to a specific product."
+  },
+  {
+    "word": "valuation",
+    "definition": "Process of estimating the economic worth of an asset or company."
+  },
+  {
+    "word": "breakeven",
+    "definition": "Point where total revenue equals total costs with zero profit."
+  },
+  {
+    "word": "taxation",
+    "definition": "System of levying compulsory charges on income, property, or sales."
+  },
+  {
+    "word": "excise",
+    "definition": "Tax imposed on producing, selling, or consuming specific goods."
+  },
+  {
+    "word": "withholding",
+    "definition": "Portion of income retained by an employer for tax payment."
+  },
+  {
+    "word": "deduction",
+    "definition": "Amount subtracted from gross income to reduce taxable income."
+  },
+  {
+    "word": "exemption",
+    "definition": "Amount or category of income excluded from taxation by law."
+  },
+  {
+    "word": "rebate",
+    "definition": "Partial refund of a tax payment or a purchase price."
+  },
+  {
+    "word": "assessment",
+    "definition": "Official determination of a tax liability or property value."
+  },
+  {
+    "word": "taxpayer",
+    "definition": "Individual or entity legally required to pay taxes."
+  },
+  {
+    "word": "evasion",
+    "definition": "Illegal nonpayment or underpayment of taxes owed to authorities."
+  },
+  {
+    "word": "avoidance",
+    "definition": "Lawful arrangement used to minimize a tax liability."
+  },
+  {
+    "word": "portfolio",
+    "definition": "Collection of investments held by an individual or institution."
+  },
+  {
+    "word": "diversification",
+    "definition": "Spreading investments across assets to reduce concentration risk."
+  },
+  {
+    "word": "allocation",
+    "definition": "Distribution of investment capital among different asset classes."
+  },
+  {
+    "word": "rebalance",
+    "definition": "To restore a portfolio's target proportions among asset classes."
+  },
+  {
+    "word": "return",
+    "definition": "Gain or loss realized on an investment over a given period."
+  },
+  {
+    "word": "pension",
+    "definition": "Retirement savings plan providing regular income after employment."
+  },
+  {
+    "word": "endowment",
+    "definition": "Invested fund supporting an institution over the long term."
+  },
+  {
+    "word": "fiduciary",
+    "definition": "Party legally bound to act in another person's financial interest."
+  },
+  {
+    "word": "beneficiary",
+    "definition": "Person or entity entitled to receive benefits from a financial arrangement."
+  },
+  {
+    "word": "trustee",
+    "definition": "Person or institution managing assets for another party's benefit."
+  },
+  {
+    "word": "estate",
+    "definition": "Total property and assets left by a deceased person."
+  },
+  {
+    "word": "inheritance",
+    "definition": "Wealth or property passed to heirs after an owner's death."
+  },
+  {
+    "word": "insurance",
+    "definition": "Contract transferring financial risk to an insurer for premiums."
+  },
+  {
+    "word": "actuarial",
+    "definition": "Relating to statistical methods for assessing insurance and pension risk."
+  },
+  {
+    "word": "governance",
+    "definition": "Framework of rules and processes directing a company's management."
+  },
+  {
+    "word": "director",
+    "definition": "Person elected to a corporate board to oversee management."
+  },
+  {
+    "word": "charter",
+    "definition": "Legal document establishing a corporation's powers and purpose."
+  },
+  {
+    "word": "bylaws",
+    "definition": "Internal rules governing a corporation's operations and meetings."
+  },
+  {
+    "word": "stakeholder",
+    "definition": "Party affected by or interested in a company's activities."
+  },
+  {
+    "word": "proxy",
+    "definition": "Authority given to vote another shareholder's shares at a meeting."
+  },
+  {
+    "word": "quorum",
+    "definition": "Minimum number of members required for a valid corporate meeting."
+  },
+  {
+    "word": "merger",
+    "definition": "Combination of two companies into a single legal entity."
+  },
+  {
+    "word": "acquisition",
+    "definition": "Purchase of one company or business unit by another entity."
+  },
+  {
+    "word": "takeover",
+    "definition": "Acquisition of control of a company, often against management's wishes."
+  },
+  {
+    "word": "divestiture",
+    "definition": "Sale or spin-off of a subsidiary or business unit."
+  },
+  {
+    "word": "restructuring",
+    "definition": "Reorganizing a firm's operations, debt, or ownership structure."
+  },
+  {
+    "word": "bankruptcy",
+    "definition": "Legal status of a person or firm unable to pay outstanding debts."
+  },
+  {
+    "word": "liquidation",
+    "definition": "Converting a failed firm's assets into cash to pay its creditors."
+  },
+  {
+    "word": "franchise",
+    "definition": "Right granted to operate a business using another firm's brand."
+  },
+  {
+    "word": "logistics",
+    "definition": "Planning and execution of moving goods through a supply chain."
+  },
+  {
+    "word": "procurement",
+    "definition": "Sourcing and purchasing goods or services for an organization."
+  },
+  {
+    "word": "royalty",
+    "definition": "Payment for the right to use an asset or intellectual property."
+  },
+  {
+    "word": "patent",
+    "definition": "Exclusive legal right to make, use, or sell an invention."
+  },
+  {
+    "word": "trademark",
+    "definition": "Distinctive sign identifying the commercial source of goods."
+  },
+  {
+    "word": "intangible",
+    "definition": "Asset lacking physical form, such as a patent or brand."
+  },
+  {
+    "word": "payroll",
+    "definition": "Total wages and salaries paid by an organization to its employees."
+  },
+  {
+    "word": "incentive",
+    "definition": "Reward or motive designed to encourage a desired business behavior."
+  },
+  {
+    "word": "union",
+    "definition": "Organization of workers bargaining collectively over pay and conditions."
+  },
+  {
+    "word": "walkout",
+    "definition": "Work stoppage by employees pressing for better terms."
+  },
+  {
+    "word": "efficiency",
+    "definition": "Ratio of useful output to the inputs used in a process."
+  },
+  {
+    "word": "inflation",
+    "definition": "Sustained rise in the general price level of goods and services."
+  },
+  {
+    "word": "deflation",
+    "definition": "Sustained decline in the general price level over time."
+  },
+  {
+    "word": "disinflation",
+    "definition": "Slowing of the inflation rate without overall prices falling."
+  },
+  {
+    "word": "stagflation",
+    "definition": "Combination of high inflation, stagnant growth, and unemployment."
+  },
+  {
+    "word": "monetary",
+    "definition": "Relating to a nation's money supply, currency, and banking system."
+  },
+  {
+    "word": "fiscal",
+    "definition": "Relating to government revenue, spending, and public borrowing."
+  },
+  {
+    "word": "tightening",
+    "definition": "Contraction of money supply or increase in policy interest rates."
+  },
+  {
+    "word": "easing",
+    "definition": "Loosening of monetary policy to stimulate economic activity."
+  },
+  {
+    "word": "stimulus",
+    "definition": "Government or central bank action intended to boost economic activity."
+  },
+  {
+    "word": "austerity",
+    "definition": "Severe public spending cuts and tax increases to reduce deficits."
+  },
+  {
+    "word": "recession",
+    "definition": "Extended period of declining economic output and employment."
+  },
+  {
+    "word": "depression",
+    "definition": "Severe and prolonged downturn in overall economic activity."
+  },
+  {
+    "word": "expansion",
+    "definition": "Phase of rising economic output, employment, and aggregate demand."
+  },
+  {
+    "word": "contraction",
+    "definition": "Phase of declining economic activity and business output."
+  },
+  {
+    "word": "cycle",
+    "definition": "Recurring pattern of expansion and contraction in economic activity."
+  },
+  {
+    "word": "unemployment",
+    "definition": "Share of the labor force seeking work without holding a job."
+  },
+  {
+    "word": "productivity",
+    "definition": "Amount of output produced per unit of labor or capital input."
+  },
+  {
+    "word": "consumer",
+    "definition": "Household or individual purchasing goods and services for use."
+  },
+  {
+    "word": "demand",
+    "definition": "Quantity of goods or services buyers are willing to purchase."
+  },
+  {
+    "word": "supply",
+    "definition": "Quantity of goods or services sellers are willing to offer."
+  },
+  {
+    "word": "equilibrium",
+    "definition": "Market price or quantity at which supply and demand balance."
+  },
+  {
+    "word": "elasticity",
+    "definition": "Responsiveness of quantity demanded or supplied to price changes."
+  },
+  {
+    "word": "marginal",
+    "definition": "Relating to the additional unit of output, cost, or utility."
+  },
+  {
+    "word": "opportunity",
+    "definition": "Value of the next best alternative forgone when making a choice."
+  },
+  {
+    "word": "scarcity",
+    "definition": "Fundamental condition of limited resources against unlimited wants."
+  },
+  {
+    "word": "monopoly",
+    "definition": "Market structure with one seller and no close substitutes."
+  },
+  {
+    "word": "oligopoly",
+    "definition": "Market dominated by a small number of large competing sellers."
+  },
+  {
+    "word": "monopsony",
+    "definition": "Market structure in which only a single buyer operates."
+  },
+  {
+    "word": "antitrust",
+    "definition": "Laws and policies preventing anti-competitive business combinations."
+  },
+  {
+    "word": "cartel",
+    "definition": "Group of firms colluding to fix prices or restrict output."
+  },
+  {
+    "word": "externality",
+    "definition": "Cost or benefit imposed on third parties outside a transaction."
+  },
+  {
+    "word": "subsidy",
+    "definition": "Government financial support granted to reduce producer costs."
+  },
+  {
+    "word": "solvency",
+    "definition": "Ability of a person or firm to meet long-term financial obligations."
+  },
+  {
+    "word": "tranche",
+    "definition": "One of several portions into which a loan or securities issue is divided."
+  },
+  {
+    "word": "redemption",
+    "definition": "Repayment or repurchase of a security at or before its maturity date."
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "word": "pitch",
+    "definition": "Perceived highness or lowness of a sound determined mainly by its frequency."
+  },
+  {
+    "word": "timbre",
+    "definition": "Distinctive tonal quality that distinguishes one instrument or voice from another."
+  },
+  {
+    "word": "octave",
+    "definition": "Interval spanning eight diatonic notes between frequencies with a two-to-one ratio."
+  },
+  {
+    "word": "unison",
+    "definition": "Simultaneous sounding of identical pitches or octaves by multiple voices or instruments."
+  },
+  {
+    "word": "semitone",
+    "definition": "Smallest standard interval in Western equal temperament, equal to one half step."
+  },
+  {
+    "word": "interval",
+    "definition": "Difference in pitch between two musical tones sounded together or successively."
+  },
+  {
+    "word": "consonance",
+    "definition": "Combination of tones perceived as stable, harmonious, and restful."
+  },
+  {
+    "word": "dissonance",
+    "definition": "Combination of tones producing tension, harshness, or a need for harmonic resolution."
+  },
+  {
+    "word": "harmony",
+    "definition": "Simultaneous combination of pitches and the principles governing chord progression."
+  },
+  {
+    "word": "melody",
+    "definition": "Succession of single pitches perceived as a coherent musical line."
+  },
+  {
+    "word": "rhythm",
+    "definition": "Organization of sounds and silences in time through patterns of duration and accent."
+  },
+  {
+    "word": "meter",
+    "definition": "Recurring pattern of strong and weak beats organized into regular measures."
+  },
+  {
+    "word": "tempo",
+    "definition": "Speed at which a piece of music is performed, often indicated in beats per minute."
+  },
+  {
+    "word": "downbeat",
+    "definition": "First and typically strongest beat of a musical measure."
+  },
+  {
+    "word": "upbeat",
+    "definition": "Unaccented beat or note leading into the first strong beat of a measure."
+  },
+  {
+    "word": "backbeat",
+    "definition": "Rhythmic accent placed on offbeats, especially beats two and four in popular music."
+  },
+  {
+    "word": "offbeat",
+    "definition": "Beat or portion of a beat falling between the main accented pulses."
+  },
+  {
+    "word": "syncopation",
+    "definition": "Displacement of accent onto weak beats or offbeats to disturb regular meter."
+  },
+  {
+    "word": "polyrhythm",
+    "definition": "Simultaneous use of two or more conflicting rhythmic patterns."
+  },
+  {
+    "word": "polymeter",
+    "definition": "Simultaneous use of two or more different meters in separate musical parts."
+  },
+  {
+    "word": "tuplet",
+    "definition": "Generic term for an irregular rhythmic grouping of notes, such as a triplet or quintuplet."
+  },
+  {
+    "word": "hemiola",
+    "definition": "Rhythmic device shifting perceived meter, such as two bars of three heard as three of two."
+  },
+  {
+    "word": "triplet",
+    "definition": "Group of three notes played in the time normally occupied by two."
+  },
+  {
+    "word": "duplet",
+    "definition": "Group of two notes played in the time normally occupied by three."
+  },
+  {
+    "word": "quintuplet",
+    "definition": "Group of five notes played in the time value normally allotted to four."
+  },
+  {
+    "word": "sextuplet",
+    "definition": "Group of six notes played in the time normally allotted to four."
+  },
+  {
+    "word": "ostinato",
+    "definition": "Persistently repeated melodic, rhythmic, or harmonic pattern throughout a passage."
+  },
+  {
+    "word": "motif",
+    "definition": "Short recurring melodic, rhythmic, or harmonic fragment with distinctive character."
+  },
+  {
+    "word": "motive",
+    "definition": "Brief musical figure that serves as a generative building block of a composition."
+  },
+  {
+    "word": "phrase",
+    "definition": "Musical unit forming a coherent thought, typically ending with a cadence."
+  },
+  {
+    "word": "cadence",
+    "definition": "Melodic or harmonic progression that brings a musical phrase to a close."
+  },
+  {
+    "word": "arpeggio",
+    "definition": "Notes of a chord sounded in rapid succession rather than simultaneously."
+  },
+  {
+    "word": "glissando",
+    "definition": "Continuous slide of pitch across a range of adjacent notes."
+  },
+  {
+    "word": "portamento",
+    "definition": "Smooth, continuous glide of pitch from one note to another, common in singing."
+  },
+  {
+    "word": "legato",
+    "definition": "Style of playing or singing with smooth, connected notes and no perceptible gaps."
+  },
+  {
+    "word": "staccato",
+    "definition": "Articulation in which notes are played short, detached, and sharply separated."
+  },
+  {
+    "word": "marcato",
+    "definition": "Articulation marking indicating notes should be played emphatically and with accent."
+  },
+  {
+    "word": "tenuto",
+    "definition": "Direction indicating a note should be sustained for its full value or slightly emphasized."
+  },
+  {
+    "word": "staccatissimo",
+    "definition": "Extremely short, crisp, and sharply detached articulation of a musical note."
+  },
+  {
+    "word": "pizzicato",
+    "definition": "Technique of plucking bowed string instrument strings with the fingers."
+  },
+  {
+    "word": "spiccato",
+    "definition": "Bowed string technique in which the bow bounces lightly off the string."
+  },
+  {
+    "word": "flautando",
+    "definition": "Bow stroke producing a soft, airy, flute-like tone near the fingerboard."
+  },
+  {
+    "word": "tremolo",
+    "definition": "Rapid reiteration of a single note or rapid alternation between two notes."
+  },
+  {
+    "word": "vibrato",
+    "definition": "Regular, slight pulsation in pitch used to enrich vocal or instrumental tone."
+  },
+  {
+    "word": "trill",
+    "definition": "Rapid alternation between a principal note and the note immediately above it."
+  },
+  {
+    "word": "mordent",
+    "definition": "Ornament consisting of a rapid alternation between a note and an adjacent note once."
+  },
+  {
+    "word": "appoggiatura",
+    "definition": "Nonharmonic grace note approached by leap and resolved by step."
+  },
+  {
+    "word": "acciaccatura",
+    "definition": "Very short crushed grace note played almost simultaneously with its principal note."
+  },
+  {
+    "word": "portato",
+    "definition": "Articulation midway between legato and staccato, with gently pulsed detached notes."
+  },
+  {
+    "word": "crescendo",
+    "definition": "Gradual increase in loudness or intensity over a musical passage."
+  },
+  {
+    "word": "diminuendo",
+    "definition": "Gradual decrease in loudness or intensity over a musical passage."
+  },
+  {
+    "word": "forte",
+    "definition": "Dynamic marking instructing performers to play loudly or strongly."
+  },
+  {
+    "word": "pianissimo",
+    "definition": "Dynamic marking indicating very soft performance."
+  },
+  {
+    "word": "fortissimo",
+    "definition": "Dynamic marking indicating very loud performance."
+  },
+  {
+    "word": "sforzando",
+    "definition": "Direction to emphasize a single note or chord with sudden strong force."
+  },
+  {
+    "word": "accent",
+    "definition": "Emphasis placed on a particular note or chord to make it stand out."
+  },
+  {
+    "word": "fermata",
+    "definition": "Symbol indicating a note, rest, or chord should be prolonged beyond its normal duration."
+  },
+  {
+    "word": "adagio",
+    "definition": "Tempo marking indicating a slow, leisurely, and stately pace."
+  },
+  {
+    "word": "allegro",
+    "definition": "Tempo marking indicating a brisk, lively, and fast pace."
+  },
+  {
+    "word": "andante",
+    "definition": "Tempo marking indicating a moderately slow, walking pace."
+  },
+  {
+    "word": "moderato",
+    "definition": "Tempo marking indicating a moderate speed between andante and allegro."
+  },
+  {
+    "word": "presto",
+    "definition": "Tempo marking indicating a very fast speed of performance."
+  },
+  {
+    "word": "largo",
+    "definition": "Tempo marking indicating a very slow, broad, and stately tempo."
+  },
+  {
+    "word": "lento",
+    "definition": "Tempo marking indicating a slow pace, generally between largo and adagio."
+  },
+  {
+    "word": "vivace",
+    "definition": "Tempo marking indicating a lively, brisk, and spirited tempo."
+  },
+  {
+    "word": "allegretto",
+    "definition": "Tempo marking indicating a moderately fast tempo, slightly slower than allegro."
+  },
+  {
+    "word": "andantino",
+    "definition": "Tempo marking indicating a pace slightly faster than andante."
+  },
+  {
+    "word": "ritardando",
+    "definition": "Direction to gradually slow down the tempo of a passage."
+  },
+  {
+    "word": "rallentando",
+    "definition": "Direction to gradually become slower, similar to ritardando."
+  },
+  {
+    "word": "accelerando",
+    "definition": "Direction to gradually increase the speed of performance."
+  },
+  {
+    "word": "rubato",
+    "definition": "Flexible tempo technique involving slight speeding up and slowing down for expression."
+  },
+  {
+    "word": "chromatic",
+    "definition": "Relating to notes or scales that include all twelve semitones of the octave."
+  },
+  {
+    "word": "diatonic",
+    "definition": "Relating to scales consisting of five whole steps and two half steps per octave."
+  },
+  {
+    "word": "pentatonic",
+    "definition": "Relating to a musical scale consisting of five distinct pitches within an octave."
+  },
+  {
+    "word": "hexatonic",
+    "definition": "Relating to a musical scale consisting of six distinct pitches within an octave."
+  },
+  {
+    "word": "heptatonic",
+    "definition": "Relating to a musical scale consisting of seven distinct pitches within an octave."
+  },
+  {
+    "word": "ionian",
+    "definition": "Church mode corresponding to the modern major scale, starting on its first degree."
+  },
+  {
+    "word": "dorian",
+    "definition": "Church mode built on the second degree of the major scale, with a minor character."
+  },
+  {
+    "word": "phrygian",
+    "definition": "Church mode built on the third degree of the major scale, with a lowered second."
+  },
+  {
+    "word": "lydian",
+    "definition": "Church mode built on the fourth degree of the major scale, with a raised fourth."
+  },
+  {
+    "word": "mixolydian",
+    "definition": "Church mode built on the fifth degree of the major scale, with a lowered seventh."
+  },
+  {
+    "word": "aeolian",
+    "definition": "Church mode built on the sixth degree of the major scale, matching the natural minor."
+  },
+  {
+    "word": "locrian",
+    "definition": "Church mode built on the seventh degree of the major scale, with a lowered fifth."
+  },
+  {
+    "word": "chromaticism",
+    "definition": "Use of pitches outside the prevailing diatonic scale to enrich harmony or melody."
+  },
+  {
+    "word": "modulation",
+    "definition": "Process of changing from one key or tonal center to another within a piece."
+  },
+  {
+    "word": "transposition",
+    "definition": "Process of shifting a melody, harmony, or passage to a different pitch level."
+  },
+  {
+    "word": "tonality",
+    "definition": "System of organizing pitches around a central tonic note and its tonic triad."
+  },
+  {
+    "word": "atonality",
+    "definition": "Absence of a tonal center or key in a musical composition."
+  },
+  {
+    "word": "tonic",
+    "definition": "First and central pitch of a scale, serving as the home tone of a key."
+  },
+  {
+    "word": "dominant",
+    "definition": "Fifth scale degree of a diatonic key, or the chord built upon it."
+  },
+  {
+    "word": "subdominant",
+    "definition": "Fourth scale degree of a diatonic scale, or the triad built upon it."
+  },
+  {
+    "word": "mediant",
+    "definition": "Third scale degree of a diatonic scale, lying midway between tonic and dominant."
+  },
+  {
+    "word": "submediant",
+    "definition": "Sixth scale degree of a diatonic scale, lying between subdominant and upper tonic."
+  },
+  {
+    "word": "supertonic",
+    "definition": "Second scale degree of a diatonic scale, immediately above the tonic."
+  },
+  {
+    "word": "subtonic",
+    "definition": "Seventh scale degree of a natural minor or modal scale, a whole step below the tonic."
+  },
+  {
+    "word": "triad",
+    "definition": "Three-note chord consisting of a root, third, and fifth."
+  },
+  {
+    "word": "inversion",
+    "definition": "Rearrangement of a chord so that a note other than the root is in the bass."
+  },
+  {
+    "word": "voicing",
+    "definition": "Specific arrangement and spacing of pitches within a chord across voices or instruments."
+  },
+  {
+    "word": "doubling",
+    "definition": "Duplication of a pitch or chord tone at the unison or octave across different parts."
+  },
+  {
+    "word": "progression",
+    "definition": "Succession of chords forming the harmonic framework of a passage."
+  },
+  {
+    "word": "tonicization",
+    "definition": "Treatment of a non-tonic scale degree as a temporary tonal center through harmony."
+  },
+  {
+    "word": "suspension",
+    "definition": "Nonharmonic tone held over from a previous chord that resolves downward by step."
+  },
+  {
+    "word": "retardation",
+    "definition": "Nonharmonic tone held over from a previous chord that resolves upward by step."
+  },
+  {
+    "word": "anticipation",
+    "definition": "Nonharmonic tone sounded before the chord to which it belongs."
+  },
+  {
+    "word": "drone",
+    "definition": "Continuous sustained note or harmony underlying a musical texture, common in folk and classical music."
+  },
+  {
+    "word": "polytonality",
+    "definition": "Simultaneous use of two or more different keys in distinct musical layers."
+  },
+  {
+    "word": "bitonality",
+    "definition": "Simultaneous use of two different keys or tonal centers in separate musical layers."
+  },
+  {
+    "word": "cluster",
+    "definition": "Chord consisting of adjacent scale tones sounded together, producing dense dissonance."
+  },
+  {
+    "word": "quartal",
+    "definition": "Describing chords built by stacking intervals of a fourth rather than thirds."
+  },
+  {
+    "word": "tertian",
+    "definition": "Describing chords constructed by stacking intervals of a third."
+  },
+  {
+    "word": "thoroughbass",
+    "definition": "System of notating accompaniment with numbers indicating intervals above a bass line."
+  },
+  {
+    "word": "counterpoint",
+    "definition": "Art of combining two or more independent melodic lines according to harmonic rules."
+  },
+  {
+    "word": "polyphony",
+    "definition": "Musical texture consisting of two or more independent melodic voices sounding simultaneously."
+  },
+  {
+    "word": "homophony",
+    "definition": "Musical texture in which a primary melody is supported by chordal accompaniment."
+  },
+  {
+    "word": "monophony",
+    "definition": "Musical texture consisting of a single unaccompanied melodic line."
+  },
+  {
+    "word": "heterophony",
+    "definition": "Musical texture in which multiple voices perform simultaneous variations of the same melody."
+  },
+  {
+    "word": "imitation",
+    "definition": "Repetition of a melody or motif by another voice, usually at a different pitch."
+  },
+  {
+    "word": "canon",
+    "definition": "Strict contrapuntal form in which one voice imitates another exactly throughout."
+  },
+  {
+    "word": "fugue",
+    "definition": "Contrapuntal composition based on a subject imitated by several voices and developed in episodes."
+  },
+  {
+    "word": "countersubject",
+    "definition": "Contrasting melodic idea that consistently accompanies the subject in a fugue."
+  },
+  {
+    "word": "exposition",
+    "definition": "Opening section of a fugue stating the subject in all voices, or presenting sonata themes."
+  },
+  {
+    "word": "stretto",
+    "definition": "Fugal device in which subject entries overlap before previous statements finish."
+  },
+  {
+    "word": "augmentation",
+    "definition": "Presentation of a theme with notes of longer duration than in its original form."
+  },
+  {
+    "word": "diminution",
+    "definition": "Presentation of a theme with notes of shorter duration than in its original form."
+  },
+  {
+    "word": "retrograde",
+    "definition": "Backward reading of a melody, series, or rhythmic pattern in contrapuntal or serial music."
+  },
+  {
+    "word": "recapitulation",
+    "definition": "Final major section of sonata form in which exposition themes return in the tonic key."
+  },
+  {
+    "word": "codetta",
+    "definition": "Short concluding passage that rounds off a section of a musical composition."
+  },
+  {
+    "word": "cadenza",
+    "definition": "Virtuosic solo passage, often improvised, near the end of a concerto movement."
+  },
+  {
+    "word": "refrain",
+    "definition": "Recurring section of melody and text that returns after each contrasting verse."
+  },
+  {
+    "word": "rondo",
+    "definition": "Musical form in which a recurring main theme alternates with contrasting episodes."
+  },
+  {
+    "word": "sonata",
+    "definition": "Multi-movement instrumental work, or a form based on thematic contrast and development."
+  },
+  {
+    "word": "minuet",
+    "definition": "Graceful dance in triple meter, or its corresponding form often paired with a contrasting section."
+  },
+  {
+    "word": "scherzo",
+    "definition": "Lively, playful composition in triple meter that often replaces the minuet in symphonies."
+  },
+  {
+    "word": "quartet",
+    "definition": "Composition written for four performers, or an ensemble consisting of four players or singers."
+  },
+  {
+    "word": "symphony",
+    "definition": "Large-scale orchestral composition typically consisting of three or four contrasting movements."
+  },
+  {
+    "word": "concerto",
+    "definition": "Composition for solo instrument or instruments contrasted with an orchestra in several movements."
+  },
+  {
+    "word": "overture",
+    "definition": "Orchestral piece introducing an opera or other large work, or an independent concert work."
+  },
+  {
+    "word": "prelude",
+    "definition": "Introductory piece preceding another composition, or a short self-contained character piece."
+  },
+  {
+    "word": "intermezzo",
+    "definition": "Short instrumental piece inserted between movements of a larger work or between opera scenes."
+  },
+  {
+    "word": "nocturne",
+    "definition": "Slow, lyrical, and contemplative composition, especially for piano, evocative of night."
+  },
+  {
+    "word": "etude",
+    "definition": "Instrumental composition designed to develop or display a specific technical skill."
+  },
+  {
+    "word": "toccata",
+    "definition": "Virtuosic keyboard composition featuring rapid passages, runs, and finger dexterity."
+  },
+  {
+    "word": "ricercar",
+    "definition": "Elaborate contrapuntal instrumental piece, often an early Baroque precursor of the fugue."
+  },
+  {
+    "word": "passacaglia",
+    "definition": "Continuous variations in slow triple meter over a repeating bass line or harmonic progression."
+  },
+  {
+    "word": "chaconne",
+    "definition": "Composition of continuous variations built over a repeating chord progression or bass line."
+  },
+  {
+    "word": "staff",
+    "definition": "Set of five horizontal lines and four spaces on which musical notes are written."
+  },
+  {
+    "word": "accidental",
+    "definition": "Sign such as a sharp, flat, or natural placed before a note to raise or lower its pitch."
+  },
+  {
+    "word": "metronome",
+    "definition": "Device that produces a regular audible or visual beat to help musicians maintain a precise tempo."
+  },
+  {
+    "word": "articulation",
+    "definition": "Manner in which successive notes are attacked and connected or separated during performance."
+  },
+  {
+    "word": "sordino",
+    "definition": "Mute or muffling device used on an instrument, or the direction to perform muted."
+  },
+  {
+    "word": "breve",
+    "definition": "Note value equal to two whole notes, written as a rectangle with vertical sides."
+  },
+  {
+    "word": "semibreve",
+    "definition": "British term for a whole note, lasting four quarter-note beats in common time."
+  },
+  {
+    "word": "minim",
+    "definition": "British term for a half note, lasting half the duration of a semibreve."
+  },
+  {
+    "word": "crotchet",
+    "definition": "British term for a quarter note, equal to one beat in common time."
+  },
+  {
+    "word": "quaver",
+    "definition": "British term for an eighth note, equal to half the duration of a crotchet."
+  },
+  {
+    "word": "semiquaver",
+    "definition": "British term for a sixteenth note, half the duration of a quaver."
+  },
+  {
+    "word": "demisemiquaver",
+    "definition": "British term for a thirty-second note, half the duration of a semiquaver."
+  },
+  {
+    "word": "notehead",
+    "definition": "Oval or square symbol at the head of a note whose position on the staff indicates pitch."
+  },
+  {
+    "word": "overtone",
+    "definition": "Higher frequency component of a complex tone that sounds above the fundamental."
+  },
+  {
+    "word": "harmonic",
+    "definition": "Tone produced at a frequency that is an integer multiple of a fundamental frequency."
+  },
+  {
+    "word": "partial",
+    "definition": "Any single frequency component within a complex musical tone, whether harmonic or inharmonic."
+  },
+  {
+    "word": "resonance",
+    "definition": "Amplification of sound when a body vibrates sympathetically at one of its natural frequencies."
+  },
+  {
+    "word": "acoustics",
+    "definition": "Science of sound production, transmission, and reception, especially within performance spaces."
+  },
+  {
+    "word": "reverberation",
+    "definition": "Persistence of sound in an enclosed space after the source stops due to multiple reflections."
+  },
+  {
+    "word": "equalization",
+    "definition": "Adjustment of relative loudness of different frequency bands in audio recording or playback."
+  },
+  {
+    "word": "compression",
+    "definition": "Studio signal processing technique that reduces the dynamic range of an audio signal."
+  },
+  {
+    "word": "reverb",
+    "definition": "Auditory effect of numerous reflected sound waves blending together in an acoustic space."
+  },
+  {
+    "word": "microphone",
+    "definition": "Device that converts sound waves into electrical signals for recording or sound reinforcement."
+  },
+  {
+    "word": "strings",
+    "definition": "Family of instruments that produce sound by vibrating strings stretched between two points."
+  },
+  {
+    "word": "woodwind",
+    "definition": "Family of instruments sounded by blowing air across an edge or through a vibrating reed."
+  },
+  {
+    "word": "brass",
+    "definition": "Family of lip-vibrated wind instruments made of metal tubing, including trumpets and trombones."
+  },
+  {
+    "word": "percussion",
+    "definition": "Family of musical instruments sounded by striking, shaking, or scraping."
+  },
+  {
+    "word": "harpsichord",
+    "definition": "Keyboard instrument that produces sound by plucking strings with quills or plectra."
+  },
+  {
+    "word": "bassoon",
+    "definition": "Double-reed woodwind instrument with a long folded conical bore and deep tone."
+  },
+  {
+    "word": "clarinet",
+    "definition": "Single-reed woodwind instrument with a cylindrical bore and wide pitch range."
+  },
+  {
+    "word": "flute",
+    "definition": "Woodwind instrument without a reed, sounded by blowing across an embouchure hole."
+  },
+  {
+    "word": "piccolo",
+    "definition": "Small woodwind instrument sounding an octave higher than the standard concert flute."
+  },
+  {
+    "word": "trumpet",
+    "definition": "Brass instrument with three valves and a bright, penetrating tone."
+  },
+  {
+    "word": "trombone",
+    "definition": "Brass instrument whose pitch is altered by moving a telescoping slide."
+  },
+  {
+    "word": "timpani",
+    "definition": "Set of tunable kettle drums with skin heads played with soft or hard mallets."
+  },
+  {
+    "word": "xylophone",
+    "definition": "Percussion instrument consisting of wooden bars of graduated length struck with mallets."
+  },
+  {
+    "word": "marimba",
+    "definition": "Percussion instrument of wooden bars with tubular resonators, sounding deeper than a xylophone."
+  },
+  {
+    "word": "vibraphone",
+    "definition": "Percussion instrument with metal bars, resonators, and motor-driven fans producing vibrato."
+  },
+  {
+    "word": "celesta",
+    "definition": "Keyboard percussion instrument with steel bars struck by hammers, producing bell-like tones."
+  },
+  {
+    "word": "improvisation",
+    "definition": "Spontaneous creation of melodic, harmonic, or rhythmic material during performance."
+  },
+  {
+    "word": "reharmonization",
+    "definition": "Jazz technique of replacing original chords with different harmonies while retaining melody."
+  },
+  {
+    "word": "bebop",
+    "definition": "Style of jazz characterized by fast tempos, complex harmonies, and virtuosic improvisation."
+  },
+  {
+    "word": "comping",
+    "definition": "Accompanying jazz soloists by playing rhythmic and harmonic chordal figures."
+  },
+  {
+    "word": "falsetto",
+    "definition": "Vocal register above the normal chest voice produced by loose, thin vibration of the vocal folds."
+  },
+  {
+    "word": "belting",
+    "definition": "Singing technique using strong chest-register resonance to project powerfully on high pitches."
+  },
+  {
+    "word": "tessitura",
+    "definition": "Range of pitches within which a singer or composition predominantly lies."
+  },
+  {
+    "word": "passaggio",
+    "definition": "Transitional zone between adjacent vocal registers where singers blend vocal production."
+  },
+  {
+    "word": "coloratura",
+    "definition": "Elaborate and florid ornamentation of a vocal line, including runs, trills, and leaps."
+  },
+  {
+    "word": "melisma",
+    "definition": "Singing of a single syllable of text across multiple successive musical notes."
+  },
+  {
+    "word": "contralto",
+    "definition": "Lowest female singing voice type, characterized by a rich and deep timbre."
+  },
+  {
+    "word": "baritone",
+    "definition": "Male singing voice and vocal range between tenor and bass."
+  },
+  {
+    "word": "soprano",
+    "definition": "Highest standard adult singing voice, or a singer with that vocal range."
+  },
+  {
+    "word": "appoggio",
+    "definition": "Breath management technique supporting sustained singing through coordinated torso and diaphragm control."
+  },
+  {
+    "word": "formant",
+    "definition": "Concentration of acoustic energy around a particular frequency, especially a vowel resonance band."
+  },
+  {
+    "word": "ictus",
+    "definition": "Point of clear rhythmic articulation marked by the beat gesture of a conductor."
+  }
+]

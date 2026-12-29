@@ -1,0 +1,802 @@
+[
+  {
+    "word": "saute",
+    "definition": "To cook food quickly in a small amount of hot fat while stirring."
+  },
+  {
+    "word": "searing",
+    "definition": "Quickly browning the surface of meat or fish at high heat."
+  },
+  {
+    "word": "braise",
+    "definition": "To cook food slowly in a covered pot with a small amount of liquid."
+  },
+  {
+    "word": "stewing",
+    "definition": "Simmering meat and vegetables gently in liquid in a covered pot."
+  },
+  {
+    "word": "simmer",
+    "definition": "To cook just below boiling point with gentle bubbling motion."
+  },
+  {
+    "word": "poach",
+    "definition": "To cook food gently in barely simmering liquid such as water or stock."
+  },
+  {
+    "word": "boiling",
+    "definition": "Cooking food in rapidly bubbling liquid at its boiling temperature."
+  },
+  {
+    "word": "blanch",
+    "definition": "To briefly boil food and then plunge it into cold water to set color."
+  },
+  {
+    "word": "steaming",
+    "definition": "Cooking food over boiling water so vapor transfers heat gently."
+  },
+  {
+    "word": "roast",
+    "definition": "To cook food in an oven with dry heat, often browning the exterior."
+  },
+  {
+    "word": "frying",
+    "definition": "Cooking food in hot fat or oil until crisp and golden."
+  },
+  {
+    "word": "broil",
+    "definition": "To cook food under direct radiant heat in an oven."
+  },
+  {
+    "word": "grill",
+    "definition": "To cook food over open flame or hot grates with radiant heat."
+  },
+  {
+    "word": "barbecue",
+    "definition": "To cook food slowly over charcoal or wood smoke with direct heat."
+  },
+  {
+    "word": "griddle",
+    "definition": "To cook food on a flat heated metal plate or skillet."
+  },
+  {
+    "word": "toast",
+    "definition": "To brown bread or nuts by dry heat until crisp and aromatic."
+  },
+  {
+    "word": "baking",
+    "definition": "Cooking food by dry oven heat, especially breads, pastries, and casseroles."
+  },
+  {
+    "word": "curing",
+    "definition": "Preserving meat or fish by salting, drying, or smoking."
+  },
+  {
+    "word": "smoking",
+    "definition": "Preserving and flavoring food by exposing it to wood smoke."
+  },
+  {
+    "word": "blacken",
+    "definition": "To cook food at very high heat until a dark crust forms."
+  },
+  {
+    "word": "dicing",
+    "definition": "Cutting food into small uniform cubes for even cooking."
+  },
+  {
+    "word": "mince",
+    "definition": "To chop food, especially meat or herbs, into very fine pieces."
+  },
+  {
+    "word": "julienne",
+    "definition": "To cut vegetables into thin matchstick-sized strips for salads or stir-fries."
+  },
+  {
+    "word": "chiffonade",
+    "definition": "To slice leafy herbs or greens into fine ribbons."
+  },
+  {
+    "word": "slice",
+    "definition": "To cut food into thin flat pieces with a sharp knife."
+  },
+  {
+    "word": "chopping",
+    "definition": "Cutting food into irregular bite-sized pieces with repeated blows."
+  },
+  {
+    "word": "grate",
+    "definition": "To shred food such as cheese or citrus zest against a rough surface."
+  },
+  {
+    "word": "zesting",
+    "definition": "Scraping the colored outer peel of citrus for aromatic flavoring."
+  },
+  {
+    "word": "puree",
+    "definition": "To mash or blend food into a smooth thick paste."
+  },
+  {
+    "word": "mashing",
+    "definition": "Crushing cooked food such as potatoes into a soft coarse mixture."
+  },
+  {
+    "word": "whisk",
+    "definition": "To beat eggs, cream, or sauces briskly with a wire whisk."
+  },
+  {
+    "word": "knead",
+    "definition": "To work dough by hand or machine until smooth and elastic."
+  },
+  {
+    "word": "folding",
+    "definition": "Gently combining a light mixture into a heavier one without deflating it."
+  },
+  {
+    "word": "creaming",
+    "definition": "Beating butter and sugar together until pale, light, and fluffy."
+  },
+  {
+    "word": "whipping",
+    "definition": "Beating cream or egg whites rapidly to incorporate air and stiffen."
+  },
+  {
+    "word": "proof",
+    "definition": "Letting yeast dough rest and rise before baking to develop flavor."
+  },
+  {
+    "word": "leaven",
+    "definition": "To cause dough or batter to expand using yeast, baking powder, or air."
+  },
+  {
+    "word": "aerate",
+    "definition": "To incorporate air into a mixture for a lighter texture."
+  },
+  {
+    "word": "emulsify",
+    "definition": "To combine two immiscible liquids such as oil and vinegar into a stable sauce."
+  },
+  {
+    "word": "temper",
+    "definition": "To gradually warm a delicate mixture such as eggs before adding it to hot liquid."
+  },
+  {
+    "word": "baste",
+    "definition": "To spoon melted fat or sauce over food as it cooks to keep it moist."
+  },
+  {
+    "word": "marinate",
+    "definition": "To soak food in a seasoned liquid to impart flavor and tenderize it."
+  },
+  {
+    "word": "brine",
+    "definition": "Saltwater solution used to cure or flavor meat, fish, or vegetables."
+  },
+  {
+    "word": "infuse",
+    "definition": "To steep herbs, spices, or aromatics in liquid to extract their flavor."
+  },
+  {
+    "word": "steep",
+    "definition": "To soak tea, herbs, or coffee in hot liquid without boiling."
+  },
+  {
+    "word": "reduction",
+    "definition": "Sauce concentrated by simmering to intensify flavor and thicken."
+  },
+  {
+    "word": "deglaze",
+    "definition": "To dissolve browned food bits in a pan with wine or stock for sauce."
+  },
+  {
+    "word": "caramelize",
+    "definition": "To heat sugar or sugary foods until they brown and develop rich flavor."
+  },
+  {
+    "word": "glaze",
+    "definition": "To brush a shiny sweet or savory coating onto food before or after cooking."
+  },
+  {
+    "word": "season",
+    "definition": "To add salt, herbs, or spices to food to enhance its flavor."
+  },
+  {
+    "word": "dough",
+    "definition": "Unbaked mixture of flour, liquid, and other ingredients for bread or pastry."
+  },
+  {
+    "word": "batter",
+    "definition": "Pourable mixture of flour, eggs, and liquid used for cakes or pancakes."
+  },
+  {
+    "word": "crust",
+    "definition": "Outer baked layer of a pie, bread, or savory dish, often crisp."
+  },
+  {
+    "word": "crumb",
+    "definition": "Soft inner texture of bread or cake, or a small baked fragment."
+  },
+  {
+    "word": "pastry",
+    "definition": "Rich flour-based dough made with fat, used for pies, tarts, and croissants."
+  },
+  {
+    "word": "flaky",
+    "definition": "Describing pastry or fish that separates into thin crisp layers."
+  },
+  {
+    "word": "tender",
+    "definition": "Describing food that is soft, moist, and easy to chew or cut."
+  },
+  {
+    "word": "binding",
+    "definition": "Ingredient such as egg or starch that holds a mixture together."
+  },
+  {
+    "word": "leavening",
+    "definition": "Agent such as yeast or baking powder that makes baked goods rise."
+  },
+  {
+    "word": "score",
+    "definition": "To cut shallow slashes in bread dough before baking to control expansion."
+  },
+  {
+    "word": "sourdough",
+    "definition": "Bread leavened by wild yeast and lactic bacteria from a fermented starter."
+  },
+  {
+    "word": "baguette",
+    "definition": "Long slender crusty French loaf with a soft airy interior."
+  },
+  {
+    "word": "brioche",
+    "definition": "Rich French bread or pastry made with butter, eggs, and milk."
+  },
+  {
+    "word": "focaccia",
+    "definition": "Flat Italian bread dimpled and topped with olive oil and herbs."
+  },
+  {
+    "word": "pretzel",
+    "definition": "Twisted baked loaf dipped in alkali solution for a glossy brown crust."
+  },
+  {
+    "word": "croissant",
+    "definition": "Flaky crescent-shaped French pastry made from laminated butter dough."
+  },
+  {
+    "word": "tartlet",
+    "definition": "Small individual tart with a crisp pastry shell and sweet or savory filling."
+  },
+  {
+    "word": "meringue",
+    "definition": "Stiffly beaten egg whites sweetened and baked until light and crisp."
+  },
+  {
+    "word": "custard",
+    "definition": "Sweet thickened sauce or dessert made from eggs, milk, and sugar."
+  },
+  {
+    "word": "ganache",
+    "definition": "Smooth rich mixture of chocolate and cream used as frosting or filling."
+  },
+  {
+    "word": "hollandaise",
+    "definition": "Rich emulsified sauce of butter, egg yolks, and lemon juice."
+  },
+  {
+    "word": "pesto",
+    "definition": "Sauce of crushed basil, pine nuts, garlic, cheese, and olive oil."
+  },
+  {
+    "word": "salsa",
+    "definition": "Chunky sauce of tomatoes, chilies, onions, and herbs served cold."
+  },
+  {
+    "word": "chutney",
+    "definition": "Spiced sweet-sour condiment made from fruit, vinegar, and sugar."
+  },
+  {
+    "word": "relish",
+    "definition": "Finely chopped pickled vegetable or fruit condiment served with savory dishes."
+  },
+  {
+    "word": "gravy",
+    "definition": "Savory sauce made from meat juices, stock, and a thickener."
+  },
+  {
+    "word": "broth",
+    "definition": "Clear savory liquid made by simmering meat, bones, or vegetables."
+  },
+  {
+    "word": "bouillon",
+    "definition": "Clear broth made by simmering bones or vegetables, often dried into cubes."
+  },
+  {
+    "word": "consomme",
+    "definition": "Clear refined broth clarified with egg whites and strained until transparent."
+  },
+  {
+    "word": "coulis",
+    "definition": "Thick smooth sauce made from pureed fruit or vegetables, often strained."
+  },
+  {
+    "word": "aioli",
+    "definition": "Garlic-flavored mayonnaise emulsion made with olive oil and egg yolk."
+  },
+  {
+    "word": "cumin",
+    "definition": "Warm earthy spice from dried seeds of the cumin plant, common in curries."
+  },
+  {
+    "word": "coriander",
+    "definition": "Aromatic spice from dried seeds with a citrusy flavor, also a leafy herb."
+  },
+  {
+    "word": "turmeric",
+    "definition": "Bright yellow ground spice with an earthy slightly bitter flavor."
+  },
+  {
+    "word": "paprika",
+    "definition": "Mild to hot red spice ground from dried sweet or hot peppers."
+  },
+  {
+    "word": "cinnamon",
+    "definition": "Sweet warm aromatic spice made from the inner bark of cinnamon trees."
+  },
+  {
+    "word": "nutmeg",
+    "definition": "Warm slightly sweet spice grated from the seed of the nutmeg tree."
+  },
+  {
+    "word": "clove",
+    "definition": "Strong aromatic dried flower bud used whole or ground in baking and mulling."
+  },
+  {
+    "word": "cardamom",
+    "definition": "Fragrant spice from pods with a citrusy eucalyptus-like aroma."
+  },
+  {
+    "word": "saffron",
+    "definition": "Costly crimson spice from crocus stigmas imparting golden color and honeyed flavor."
+  },
+  {
+    "word": "oregano",
+    "definition": "Pungent dried leafy herb commonly used in Italian and Greek dishes."
+  },
+  {
+    "word": "basil",
+    "definition": "Sweet aromatic herb with green leaves used fresh in salads and sauces."
+  },
+  {
+    "word": "thyme",
+    "definition": "Low-growing herb with tiny leaves and a warm earthy aroma."
+  },
+  {
+    "word": "rosemary",
+    "definition": "Woody evergreen herb with needle-like leaves and a resinous piney flavor."
+  },
+  {
+    "word": "tarragon",
+    "definition": "Herb with narrow leaves and a sweet anise-like flavor used in French cooking."
+  },
+  {
+    "word": "chive",
+    "definition": "Slender hollow green herb with a mild onion-like flavor."
+  },
+  {
+    "word": "parsley",
+    "definition": "Fresh green herb with a clean slightly peppery flavor used as garnish."
+  },
+  {
+    "word": "fennel",
+    "definition": "Anise-flavored bulb and feathery herb used raw or cooked."
+  },
+  {
+    "word": "ginger",
+    "definition": "Pungent aromatic root used fresh, dried, or ground in sweet and savory dishes."
+  },
+  {
+    "word": "vanilla",
+    "definition": "Aromatic spice from cured orchid pods used to flavor sweets and desserts."
+  },
+  {
+    "word": "anise",
+    "definition": "Sweet licorice-flavored spice from seeds used in baking and liqueurs."
+  },
+  {
+    "word": "savory",
+    "definition": "Describing a rich salty or umami taste rather than a sweet one."
+  },
+  {
+    "word": "umami",
+    "definition": "The fifth basic taste, a deep savory richness found in broth and aged cheese."
+  },
+  {
+    "word": "pungent",
+    "definition": "Having a sharp strong aroma or taste, as of garlic or aged cheese."
+  },
+  {
+    "word": "acrid",
+    "definition": "Having a harsh bitter or burning taste or smell."
+  },
+  {
+    "word": "tangy",
+    "definition": "Having a pleasantly sharp or slightly sour flavor."
+  },
+  {
+    "word": "zesty",
+    "definition": "Having a lively citrus-like sharpness of flavor or aroma."
+  },
+  {
+    "word": "mellow",
+    "definition": "Having a smooth mild flavor softened by aging or gentle cooking."
+  },
+  {
+    "word": "robust",
+    "definition": "Full-bodied and strongly flavored, describing wines, cheeses, or sauces."
+  },
+  {
+    "word": "bland",
+    "definition": "Lacking distinct flavor or seasoning."
+  },
+  {
+    "word": "aromatic",
+    "definition": "Having a fragrant pleasing smell from spices, herbs, or cooking aromas."
+  },
+  {
+    "word": "mutton",
+    "definition": "Meat from mature sheep with a stronger flavor than lamb."
+  },
+  {
+    "word": "venison",
+    "definition": "Meat from deer or other game animals, typically lean and dark."
+  },
+  {
+    "word": "offal",
+    "definition": "Edible internal organs and entrails of butchered animals."
+  },
+  {
+    "word": "tripe",
+    "definition": "Edible stomach lining of cattle, usually cleaned and simmered or braised."
+  },
+  {
+    "word": "bacon",
+    "definition": "Cured and smoked pork belly or back sliced and fried."
+  },
+  {
+    "word": "sausage",
+    "definition": "Seasoned minced meat stuffed into a casing, often smoked or cured."
+  },
+  {
+    "word": "salami",
+    "definition": "Cured fermented sausage, usually made of pork and seasoned with spices."
+  },
+  {
+    "word": "charcuterie",
+    "definition": "Art of preparing cured and smoked meats such as pates and sausages."
+  },
+  {
+    "word": "cheddar",
+    "definition": "Firm aged cow's milk cheese with a sharp nutty flavor."
+  },
+  {
+    "word": "gouda",
+    "definition": "Semi-hard Dutch cheese with a mild nutty flavor and yellow wax rind."
+  },
+  {
+    "word": "yogurt",
+    "definition": "Cultured milk thickened by bacterial fermentation into a tangy creamy food."
+  },
+  {
+    "word": "buttermilk",
+    "definition": "Tangy cultured dairy liquid used in baking and marinades."
+  },
+  {
+    "word": "mascarpone",
+    "definition": "Rich soft Italian cream cheese used in desserts such as tiramisu."
+  },
+  {
+    "word": "rennet",
+    "definition": "Enzyme preparation used to coagulate milk in cheese making."
+  },
+  {
+    "word": "tallow",
+    "definition": "Rendered beef or mutton fat used for frying and soap making."
+  },
+  {
+    "word": "shortening",
+    "definition": "Solid fat used in baking to make pastries tender and flaky."
+  },
+  {
+    "word": "vinegar",
+    "definition": "Sour liquid produced by fermenting ethanol, used in dressings and pickling."
+  },
+  {
+    "word": "balsamic",
+    "definition": "Dark sweet-tart Italian vinegar aged in wooden barrels."
+  },
+  {
+    "word": "mayonnaise",
+    "definition": "Cold emulsion of oil, egg yolk, and vinegar or lemon juice."
+  },
+  {
+    "word": "dressing",
+    "definition": "Sauce such as vinaigrette poured over salads for flavor and moisture."
+  },
+  {
+    "word": "vinaigrette",
+    "definition": "Dressing made by emulsifying oil with vinegar and seasonings."
+  },
+  {
+    "word": "ferment",
+    "definition": "To transform food through microbial action, developing flavor and preserving it."
+  },
+  {
+    "word": "pickling",
+    "definition": "Preserving food in brine or vinegar with spices."
+  },
+  {
+    "word": "canning",
+    "definition": "Preserving food by sealing it in sterilized jars or cans and heating."
+  },
+  {
+    "word": "salting",
+    "definition": "Preserving or seasoning food with salt to inhibit spoilage microbes."
+  },
+  {
+    "word": "dehydrate",
+    "definition": "To remove moisture from food to inhibit spoilage and concentrate flavor."
+  },
+  {
+    "word": "freezing",
+    "definition": "Preserving food at subzero temperatures to stop microbial growth."
+  },
+  {
+    "word": "brining",
+    "definition": "Soaking food in saltwater solution before cooking or preservation."
+  },
+  {
+    "word": "marmalade",
+    "definition": "Sweet spread made from citrus peel and juice boiled with sugar."
+  },
+  {
+    "word": "compote",
+    "definition": "Dish of fruit cooked slowly in syrup, served warm or chilled."
+  },
+  {
+    "word": "confit",
+    "definition": "Meat cooked slowly and preserved in its own fat."
+  },
+  {
+    "word": "caramel",
+    "definition": "Brown sticky substance formed by heating sugar until it melts and browns."
+  },
+  {
+    "word": "toffee",
+    "definition": "Chewy sweet made by boiling sugar and butter until richly browned."
+  },
+  {
+    "word": "fudge",
+    "definition": "Soft rich chocolate confection made from sugar, butter, and milk."
+  },
+  {
+    "word": "icing",
+    "definition": "Sweet creamy coating spread over cakes, cookies, or pastries."
+  },
+  {
+    "word": "syrup",
+    "definition": "Thick sweet liquid made by dissolving sugar in water or fruit juice."
+  },
+  {
+    "word": "molasses",
+    "definition": "Dark viscous byproduct of sugar refining with a bittersweet flavor."
+  },
+  {
+    "word": "honey",
+    "definition": "Sweet viscous substance made by bees from flower nectar."
+  },
+  {
+    "word": "espresso",
+    "definition": "Strong concentrated coffee brewed by forcing hot water through finely ground beans."
+  },
+  {
+    "word": "latte",
+    "definition": "Coffee drink made with espresso and steamed milk."
+  },
+  {
+    "word": "cappuccino",
+    "definition": "Coffee of espresso, steamed milk, and thick milk foam."
+  },
+  {
+    "word": "matcha",
+    "definition": "Finely ground green tea powder whisked into hot water or milk."
+  },
+  {
+    "word": "cider",
+    "definition": "Fermented apple juice or a spiced hot apple drink."
+  },
+  {
+    "word": "vintage",
+    "definition": "Wine from a particular year's grape harvest, or its year of origin."
+  },
+  {
+    "word": "merlot",
+    "definition": "Medium-bodied red wine grape and wine with soft plum flavors."
+  },
+  {
+    "word": "sherry",
+    "definition": "Fortified Spanish wine aged in barrels with a nutty oxidized flavor."
+  },
+  {
+    "word": "chowder",
+    "definition": "Thick hearty soup made with seafood, potatoes, and cream or tomatoes."
+  },
+  {
+    "word": "bisque",
+    "definition": "Rich smooth soup made from shellfish or pureed vegetables and cream."
+  },
+  {
+    "word": "gazpacho",
+    "definition": "Chilled Spanish soup made from tomatoes, peppers, cucumbers, and bread."
+  },
+  {
+    "word": "cuisine",
+    "definition": "Distinctive style of cooking associated with a culture or region."
+  },
+  {
+    "word": "mediterranean",
+    "definition": "Cooking style of lands around the Mediterranean using olive oil, herbs, and seafood."
+  },
+  {
+    "word": "italian",
+    "definition": "Cuisine featuring pasta, olive oil, tomatoes, cheese, and regional sauces."
+  },
+  {
+    "word": "french",
+    "definition": "Cuisine known for refined sauces, pastry, wine, and classic techniques."
+  },
+  {
+    "word": "japanese",
+    "definition": "Cuisine emphasizing rice, seafood, raw fish, soy, and precise presentation."
+  },
+  {
+    "word": "mexican",
+    "definition": "Cuisine built on corn, beans, chilies, tortillas, and bold spices."
+  },
+  {
+    "word": "indian",
+    "definition": "Cuisine characterized by curries, lentils, rice, breads, and layered spices."
+  },
+  {
+    "word": "chinese",
+    "definition": "Cuisine featuring stir-frying, noodles, dumplings, rice, and balanced flavors."
+  },
+  {
+    "word": "persian",
+    "definition": "Cuisine of Iran featuring rice pilafs, stews, herbs, and sweet-sour flavors."
+  },
+  {
+    "word": "moroccan",
+    "definition": "Cuisine of slow-cooked tagines, couscous, dried fruit, and warm spices."
+  },
+  {
+    "word": "risotto",
+    "definition": "Italian rice dish cooked slowly in stock until creamy and tender."
+  },
+  {
+    "word": "paella",
+    "definition": "Spanish rice dish cooked with saffron, seafood, meats, and vegetables."
+  },
+  {
+    "word": "curry",
+    "definition": "Spiced dish of meat, vegetables, or legumes simmered in a rich sauce."
+  },
+  {
+    "word": "ragout",
+    "definition": "Rich slow-cooked meat stew with vegetables and savory sauce."
+  },
+  {
+    "word": "goulash",
+    "definition": "Hungarian stew of beef, onions, and paprika, often served with dumplings."
+  },
+  {
+    "word": "dumpling",
+    "definition": "Small rounded piece of dough boiled, steamed, or fried, often filled."
+  },
+  {
+    "word": "pierogi",
+    "definition": "Polish boiled or fried dumplings filled with potato, cheese, or meat."
+  },
+  {
+    "word": "falafel",
+    "definition": "Crisp fried balls of spiced ground chickpeas served in pita or salads."
+  },
+  {
+    "word": "hummus",
+    "definition": "Creamy dip made from pureed chickpeas, tahini, lemon, and garlic."
+  },
+  {
+    "word": "tahini",
+    "definition": "Sesame paste used in dips, dressings, and Middle Eastern dishes."
+  },
+  {
+    "word": "skillet",
+    "definition": "Shallow heavy frying pan with sloped sides for searing and sauteing."
+  },
+  {
+    "word": "saucepan",
+    "definition": "Deep cooking pot with a long handle and lid for sauces and boiling."
+  },
+  {
+    "word": "colander",
+    "definition": "Perforated bowl used to drain pasta or rinse vegetables."
+  },
+  {
+    "word": "strainer",
+    "definition": "Mesh or perforated tool used to separate solids from liquids."
+  },
+  {
+    "word": "spatula",
+    "definition": "Flat flexible tool for lifting, turning, or spreading food."
+  },
+  {
+    "word": "ladle",
+    "definition": "Deep-bowled spoon with a long handle for serving soup or sauce."
+  },
+  {
+    "word": "tongs",
+    "definition": "Hinged gripping tool used to turn or lift hot food."
+  },
+  {
+    "word": "grater",
+    "definition": "Tool with sharp perforated surface for shredding cheese or zest."
+  },
+  {
+    "word": "mortar",
+    "definition": "Heavy bowl used with a pestle to crush spices and herbs."
+  },
+  {
+    "word": "pestle",
+    "definition": "Club-shaped tool used in a mortar to grind spices into paste."
+  },
+  {
+    "word": "cleaver",
+    "definition": "Heavy rectangular knife used for chopping meat and bones."
+  },
+  {
+    "word": "paring",
+    "definition": "Peeling or trimming fruit and vegetables with a small sharp knife."
+  },
+  {
+    "word": "zester",
+    "definition": "Small tool with sharp holes for scraping citrus peel into fine strands."
+  },
+  {
+    "word": "trivet",
+    "definition": "Heat-resistant pad placed on a table beneath hot pots or dishes."
+  },
+  {
+    "word": "trussing",
+    "definition": "Tying poultry with string so it cooks evenly and holds its shape."
+  },
+  {
+    "word": "carving",
+    "definition": "Slicing cooked meat neatly into portions for serving."
+  },
+  {
+    "word": "plating",
+    "definition": "Arranging cooked food attractively on a plate before serving."
+  },
+  {
+    "word": "garnish",
+    "definition": "Edible decoration such as herbs or sauce added to finish a dish."
+  },
+  {
+    "word": "leftover",
+    "definition": "Food remaining after a meal, often reheated or repurposed."
+  },
+  {
+    "word": "appetizer",
+    "definition": "Small savory dish served before the main course to stimulate appetite."
+  }
+]

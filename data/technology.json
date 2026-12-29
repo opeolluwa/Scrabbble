@@ -1,0 +1,802 @@
+[
+  {
+    "word": "processor",
+    "definition": "Hardware unit that executes program instructions by performing arithmetic, logic, and control operations."
+  },
+  {
+    "word": "pipeline",
+    "definition": "Technique overlapping execution stages of multiple instructions to increase processor throughput."
+  },
+  {
+    "word": "cache",
+    "definition": "Small high-speed memory storing frequently accessed instructions or data near the processor."
+  },
+  {
+    "word": "backplane",
+    "definition": "Physical or logical backbone connecting circuit boards or modules for high-speed communication."
+  },
+  {
+    "word": "chipset",
+    "definition": "Set of integrated circuits managing data flow between processor, memory, and peripheral devices."
+  },
+  {
+    "word": "interrupt",
+    "definition": "Signal temporarily diverting processor execution to handle a higher-priority event or device request."
+  },
+  {
+    "word": "microcode",
+    "definition": "Low-level control instructions embedded in processor hardware that implement machine instructions."
+  },
+  {
+    "word": "superscalar",
+    "definition": "Describing processor architecture issuing multiple independent instructions per clock cycle."
+  },
+  {
+    "word": "parallelism",
+    "definition": "Property or technique of executing multiple computations simultaneously to improve performance."
+  },
+  {
+    "word": "throughput",
+    "definition": "Rate at which a computing system processes data, instructions, or transactions per unit time."
+  },
+  {
+    "word": "register",
+    "definition": "Small, fast storage location inside a processor holding operands or intermediate results."
+  },
+  {
+    "word": "operand",
+    "definition": "Data value on which a processor instruction performs an operation."
+  },
+  {
+    "word": "instruction",
+    "definition": "Encoded command telling a processor which operation to perform and on which operands."
+  },
+  {
+    "word": "opcode",
+    "definition": "Portion of a machine-language instruction specifying the operation to be performed."
+  },
+  {
+    "word": "bitwise",
+    "definition": "Describing operations performed directly on individual bits of binary data words."
+  },
+  {
+    "word": "endianness",
+    "definition": "Byte ordering convention used to store multi-byte data values in computer memory."
+  },
+  {
+    "word": "nibble",
+    "definition": "Four-bit aggregation of binary digits representing half of an eight-bit byte."
+  },
+  {
+    "word": "octet",
+    "definition": "Group of eight binary bits often corresponding to one addressable memory byte."
+  },
+  {
+    "word": "addressing",
+    "definition": "Scheme determining how memory locations or device registers are identified and accessed."
+  },
+  {
+    "word": "volatile",
+    "definition": "Describing memory that loses stored information when electrical power is removed."
+  },
+  {
+    "word": "kernel",
+    "definition": "Core operating system component managing hardware resources, memory, processes, and system calls."
+  },
+  {
+    "word": "syscall",
+    "definition": "Programmatic request made by an application for a service provided by the operating system kernel."
+  },
+  {
+    "word": "scheduler",
+    "definition": "Operating system component deciding which ready task receives processor time and when."
+  },
+  {
+    "word": "semaphore",
+    "definition": "Synchronization variable controlling access to shared resources using atomic signal and wait operations."
+  },
+  {
+    "word": "mutex",
+    "definition": "Locking mechanism enforcing mutually exclusive access to a shared resource by concurrent threads."
+  },
+  {
+    "word": "deadlock",
+    "definition": "Condition where two or more processes indefinitely wait for resources held by each other."
+  },
+  {
+    "word": "starvation",
+    "definition": "Condition where a process never receives required resources because of scheduling priorities or contention."
+  },
+  {
+    "word": "daemon",
+    "definition": "Background process running without direct interactive control, often providing system or network services."
+  },
+  {
+    "word": "shell",
+    "definition": "Command-line interpreter providing users an interface to operating system services and scripts."
+  },
+  {
+    "word": "mounting",
+    "definition": "Attaching a storage device filesystem into an operating system's directory hierarchy."
+  },
+  {
+    "word": "process",
+    "definition": "Independent executing program instance with its own address space and system resources."
+  },
+  {
+    "word": "thread",
+    "definition": "Lightweight execution sequence within a process sharing memory and resources with sibling threads."
+  },
+  {
+    "word": "preemption",
+    "definition": "Act of temporarily suspending a running task so the processor can execute another task."
+  },
+  {
+    "word": "concurrency",
+    "definition": "Property of multiple tasks making progress during overlapping periods within a computing system."
+  },
+  {
+    "word": "multithreading",
+    "definition": "Technique of executing multiple threads concurrently within a single process to improve responsiveness."
+  },
+  {
+    "word": "synchronization",
+    "definition": "Coordination of concurrent tasks or threads to ensure correct ordering and shared data consistency."
+  },
+  {
+    "word": "rendezvous",
+    "definition": "Synchronization point where concurrent tasks meet and exchange data or signals."
+  },
+  {
+    "word": "coroutine",
+    "definition": "Subroutine supporting cooperative suspension and resumption at designated points without operating system scheduling."
+  },
+  {
+    "word": "fiber",
+    "definition": "User-space lightweight thread scheduled cooperatively or by a runtime rather than kernel scheduler."
+  },
+  {
+    "word": "livelock",
+    "definition": "Concurrency failure where processes repeatedly change state in response to each other without useful progress."
+  },
+  {
+    "word": "allocation",
+    "definition": "Assignment of memory blocks to programs or data structures at runtime or load time."
+  },
+  {
+    "word": "deallocation",
+    "definition": "Release of previously allocated memory back to a memory manager for reuse."
+  },
+  {
+    "word": "paging",
+    "definition": "Memory management technique transferring fixed-size blocks between main memory and secondary storage."
+  },
+  {
+    "word": "segmentation",
+    "definition": "Memory management scheme dividing program address space into logical variable-size segments."
+  },
+  {
+    "word": "fragmentation",
+    "definition": "Condition where memory is broken into small unusable blocks reducing effective available space."
+  },
+  {
+    "word": "compaction",
+    "definition": "Memory management technique relocating allocated blocks to consolidate scattered free space into contiguous regions."
+  },
+  {
+    "word": "swapping",
+    "definition": "Moving inactive processes or memory pages between main memory and disk storage."
+  },
+  {
+    "word": "thrashing",
+    "definition": "Severe performance degradation caused by excessive paging or swapping between memory and disk."
+  },
+  {
+    "word": "dereference",
+    "definition": "Operation of accessing the memory location or object pointed to by a reference or pointer."
+  },
+  {
+    "word": "pointer",
+    "definition": "Programming variable storing the memory address of another value, object, or function."
+  },
+  {
+    "word": "array",
+    "definition": "Indexed collection of elements stored in contiguous memory locations of uniform type."
+  },
+  {
+    "word": "vector",
+    "definition": "Dynamic array data structure providing contiguous storage with automatically resizable capacity."
+  },
+  {
+    "word": "stack",
+    "definition": "Linear data structure following last-in-first-out order for insertion and removal."
+  },
+  {
+    "word": "queue",
+    "definition": "Linear data structure following first-in-first-out order for insertion and removal."
+  },
+  {
+    "word": "deque",
+    "definition": "Double-ended queue supporting insertion and removal at both front and rear ends."
+  },
+  {
+    "word": "heapify",
+    "definition": "Algorithm rearranging elements of a binary tree to satisfy min-heap or max-heap ordering."
+  },
+  {
+    "word": "subtree",
+    "definition": "Portion of a tree consisting of a node and all its descendants."
+  },
+  {
+    "word": "graph",
+    "definition": "Nonlinear data structure consisting of vertices connected by edges representing pairwise relationships."
+  },
+  {
+    "word": "skiplist",
+    "definition": "Probabilistic data structure maintaining sorted linked levels for fast search and insertion."
+  },
+  {
+    "word": "bitmap",
+    "definition": "Compact data structure representing a set or array of flags using individual bits."
+  },
+  {
+    "word": "algorithm",
+    "definition": "Finite sequence of unambiguous instructions solving a specific computational problem or task."
+  },
+  {
+    "word": "recursion",
+    "definition": "Programming technique where a function solves a problem by calling itself on smaller inputs."
+  },
+  {
+    "word": "heuristic",
+    "definition": "Practical problem-solving method producing approximate or good-enough solutions when optimal methods are costly."
+  },
+  {
+    "word": "backtracking",
+    "definition": "Algorithmic technique exploring solution candidates recursively and abandoning partial solutions that fail constraints."
+  },
+  {
+    "word": "memoization",
+    "definition": "Optimization technique caching results of expensive function calls to avoid redundant computation."
+  },
+  {
+    "word": "tabulation",
+    "definition": "Dynamic programming approach iteratively filling a table of solved subproblem values in dependency order."
+  },
+  {
+    "word": "greedy",
+    "definition": "Algorithmic paradigm building solutions by repeatedly choosing the locally optimal available option."
+  },
+  {
+    "word": "complexity",
+    "definition": "Measure of resources such as time or memory required by an algorithm as input grows."
+  },
+  {
+    "word": "asymptotic",
+    "definition": "Relating to algorithm performance bounds as input size approaches infinity."
+  },
+  {
+    "word": "invariant",
+    "definition": "Condition that remains true throughout execution of an algorithm loop or program procedure."
+  },
+  {
+    "word": "mergesort",
+    "definition": "Comparison-based sorting algorithm recursively dividing sequences and merging sorted halves into ordered output."
+  },
+  {
+    "word": "quicksort",
+    "definition": "Efficient comparison sorting algorithm partitioning elements around a pivot and recursively sorting subsets."
+  },
+  {
+    "word": "heapsort",
+    "definition": "In-place comparison sorting algorithm using a binary heap structure to select successive extreme elements."
+  },
+  {
+    "word": "radixsort",
+    "definition": "Non-comparative sorting algorithm ordering keys by processing individual digits or character positions."
+  },
+  {
+    "word": "hashing",
+    "definition": "Process of transforming arbitrary input data into fixed-size values using a mathematical hash function."
+  },
+  {
+    "word": "traversal",
+    "definition": "Systematic method of visiting every node in a tree or graph data structure."
+  },
+  {
+    "word": "pathfinding",
+    "definition": "Computational process of finding a route between nodes in a graph or spatial map."
+  },
+  {
+    "word": "connectivity",
+    "definition": "Measure or condition describing how vertices in a graph are linked by paths."
+  },
+  {
+    "word": "matching",
+    "definition": "Graph optimization problem selecting edges without shared endpoints to maximize coverage or weight."
+  },
+  {
+    "word": "cutset",
+    "definition": "Minimal set of graph edges whose removal disconnects two specified vertex sets."
+  },
+  {
+    "word": "database",
+    "definition": "Organized collection of structured data stored and managed electronically for querying and updates."
+  },
+  {
+    "word": "relation",
+    "definition": "Table-like structure of tuples and attributes within the relational database model."
+  },
+  {
+    "word": "tuple",
+    "definition": "Ordered row of attribute values representing a single record in a relational database."
+  },
+  {
+    "word": "schema",
+    "definition": "Formal structure defining tables, columns, data types, constraints, and relationships in a database."
+  },
+  {
+    "word": "query",
+    "definition": "Structured request retrieving, filtering, modifying, or aggregating data from a database."
+  },
+  {
+    "word": "index",
+    "definition": "Auxiliary database structure speeding data retrieval without scanning every table row."
+  },
+  {
+    "word": "transaction",
+    "definition": "Logical unit of database operations executed completely or not at all under atomicity guarantees."
+  },
+  {
+    "word": "commit",
+    "definition": "Database operation permanently applying all changes made within the current transaction."
+  },
+  {
+    "word": "rollback",
+    "definition": "Database operation undoing uncommitted changes and restoring data to a previous consistent state."
+  },
+  {
+    "word": "normalization",
+    "definition": "Database design process organizing tables and attributes to reduce redundancy and update anomalies."
+  },
+  {
+    "word": "packet",
+    "definition": "Formatted unit of data transmitted independently across packet-switched computer networks."
+  },
+  {
+    "word": "datagram",
+    "definition": "Self-contained network message unit carrying destination addressing and payload without guaranteed delivery."
+  },
+  {
+    "word": "protocol",
+    "definition": "Agreed set of rules governing data formatting, transmission, and interpretation between communicating devices."
+  },
+  {
+    "word": "socket",
+    "definition": "Logical endpoint identifying one end of a network communication channel between processes."
+  },
+  {
+    "word": "gateway",
+    "definition": "Network node forwarding data between different networks while translating addressing or protocols."
+  },
+  {
+    "word": "router",
+    "definition": "Network device forwarding packets between networks by selecting paths based on destination addresses."
+  },
+  {
+    "word": "routing",
+    "definition": "Process of selecting network paths along which packets travel from source to destination."
+  },
+  {
+    "word": "latency",
+    "definition": "Time delay between initiating a network request or transmission and receiving response or completion."
+  },
+  {
+    "word": "jitter",
+    "definition": "Variation in packet arrival times caused by network congestion or variable queuing delays."
+  },
+  {
+    "word": "handshake",
+    "definition": "Preliminary exchange of messages establishing protocol parameters and session state between communicating endpoints."
+  },
+  {
+    "word": "encryption",
+    "definition": "Process of transforming readable plaintext into ciphertext to prevent unauthorized disclosure of information."
+  },
+  {
+    "word": "decryption",
+    "definition": "Process of recovering original plaintext from ciphertext using appropriate keys or algorithms."
+  },
+  {
+    "word": "cipher",
+    "definition": "Algorithm performing encryption and decryption of information according to a secret key."
+  },
+  {
+    "word": "plaintext",
+    "definition": "Unencrypted readable data input to an encryption algorithm or recovered by decryption."
+  },
+  {
+    "word": "ciphertext",
+    "definition": "Encrypted output produced by applying an encryption algorithm to readable plaintext."
+  },
+  {
+    "word": "keypair",
+    "definition": "Matched public and private cryptographic keys used together for asymmetric encryption or digital signatures."
+  },
+  {
+    "word": "signature",
+    "definition": "Cryptographic value verifying message authenticity, integrity, and signer identity using private-key computation."
+  },
+  {
+    "word": "certificate",
+    "definition": "Digitally signed electronic document binding a public key to an entity identity."
+  },
+  {
+    "word": "firewall",
+    "definition": "Security system monitoring and controlling incoming and outgoing network traffic according to rules."
+  },
+  {
+    "word": "sandboxing",
+    "definition": "Security technique isolating untrusted programs or processes within restricted execution environments."
+  },
+  {
+    "word": "abstraction",
+    "definition": "Software design principle exposing essential behavior while hiding unnecessary implementation details."
+  },
+  {
+    "word": "encapsulation",
+    "definition": "Object-oriented principle bundling data with methods and restricting direct access to internal state."
+  },
+  {
+    "word": "polymorphism",
+    "definition": "Object-oriented capability allowing objects of different classes to respond to the same method interface."
+  },
+  {
+    "word": "inheritance",
+    "definition": "Mechanism by which a derived class acquires properties and behaviors of a base class."
+  },
+  {
+    "word": "coupling",
+    "definition": "Degree of interdependence between software modules indicating how strongly changes affect each other."
+  },
+  {
+    "word": "cohesion",
+    "definition": "Degree to which elements within a software module belong together and serve one responsibility."
+  },
+  {
+    "word": "refactoring",
+    "definition": "Restructuring existing source code internally without changing its externally observable behavior."
+  },
+  {
+    "word": "singleton",
+    "definition": "Design pattern ensuring a class has only one instance and provides global access to it."
+  },
+  {
+    "word": "observer",
+    "definition": "Design pattern notifying dependent objects automatically whenever state of a subject object changes."
+  },
+  {
+    "word": "facade",
+    "definition": "Structural design pattern providing a simplified unified interface to a complex subsystem."
+  },
+  {
+    "word": "compiler",
+    "definition": "Program that translates source code written in a high-level language into machine code."
+  },
+  {
+    "word": "interpreter",
+    "definition": "Program executing source code instructions directly without producing a standalone machine-code executable beforehand."
+  },
+  {
+    "word": "parser",
+    "definition": "Program component analyzing token sequences according to grammar rules to build a syntax tree."
+  },
+  {
+    "word": "lexer",
+    "definition": "Program or compiler phase converting raw source characters into a stream of classified tokens."
+  },
+  {
+    "word": "token",
+    "definition": "Smallest categorized lexical unit recognized by a compiler or parser from source text."
+  },
+  {
+    "word": "grammar",
+    "definition": "Formal set of production rules defining syntactically valid sentences of a programming or formal language."
+  },
+  {
+    "word": "syntax",
+    "definition": "Set of structural rules governing arrangement of symbols and statements in a programming language."
+  },
+  {
+    "word": "semantics",
+    "definition": "Meaning assigned to syntactically valid constructs and programs in a programming language."
+  },
+  {
+    "word": "bytecode",
+    "definition": "Portable intermediate instruction representation executed by a virtual machine rather than directly by hardware."
+  },
+  {
+    "word": "optimizer",
+    "definition": "Compiler phase transforming intermediate code to improve execution speed, code size, or resource use."
+  },
+  {
+    "word": "virtualization",
+    "definition": "Technology creating abstract software representations of hardware, operating systems, or storage resources."
+  },
+  {
+    "word": "hypervisor",
+    "definition": "Software or firmware layer creating and managing virtual machines on physical hardware."
+  },
+  {
+    "word": "container",
+    "definition": "Lightweight isolated runtime package bundling application code with its dependencies and environment configuration."
+  },
+  {
+    "word": "orchestration",
+    "definition": "Automated coordination, deployment, scaling, and management of containerized applications across computing infrastructure."
+  },
+  {
+    "word": "cluster",
+    "definition": "Group of connected servers or nodes working together as a coordinated computing resource."
+  },
+  {
+    "word": "workload",
+    "definition": "Computational task, application, or service deployed and executed on computing infrastructure."
+  },
+  {
+    "word": "scaling",
+    "definition": "Increasing or decreasing computing capacity of an application or system to handle changing demand."
+  },
+  {
+    "word": "redundancy",
+    "definition": "Duplication of critical components, services, or data to maintain availability after failures."
+  },
+  {
+    "word": "serverless",
+    "definition": "Cloud execution model where providers dynamically allocate compute resources and operators manage servers."
+  },
+  {
+    "word": "microservice",
+    "definition": "Independently deployable application component organized around a specific business capability in a distributed architecture."
+  },
+  {
+    "word": "inference",
+    "definition": "Process of using a trained machine learning model to make predictions on unseen input data."
+  },
+  {
+    "word": "training",
+    "definition": "Process of adjusting model parameters using example data to minimize prediction error."
+  },
+  {
+    "word": "epoch",
+    "definition": "Complete pass through the entire training dataset during iterative model training."
+  },
+  {
+    "word": "overfitting",
+    "definition": "Modeling failure where a model learns training noise too closely and generalizes poorly."
+  },
+  {
+    "word": "underfitting",
+    "definition": "Modeling failure where a model is too simple to capture underlying patterns in data."
+  },
+  {
+    "word": "regularization",
+    "definition": "Technique constraining model complexity or penalizing large weights to reduce overfitting and improve generalization."
+  },
+  {
+    "word": "gradient",
+    "definition": "Vector of partial derivatives indicating direction of steepest increase of a loss function."
+  },
+  {
+    "word": "backpropagation",
+    "definition": "Algorithm computing gradients of a neural network loss by propagating errors backward through layers."
+  },
+  {
+    "word": "activation",
+    "definition": "Nonlinear mathematical function applied to neuron outputs within an artificial neural network layer."
+  },
+  {
+    "word": "perceptron",
+    "definition": "Simple artificial neuron model computing weighted input sum and applying a threshold activation."
+  },
+  {
+    "word": "neuron",
+    "definition": "Mathematical unit receiving weighted inputs, applying a transformation, and producing an output signal."
+  },
+  {
+    "word": "layer",
+    "definition": "Structured stage of computational units transforming input representations inside an artificial neural network."
+  },
+  {
+    "word": "embedding",
+    "definition": "Dense vector representation mapping discrete items such as words into a continuous vector space."
+  },
+  {
+    "word": "tokenization",
+    "definition": "Process of splitting raw text or data into smaller units for processing by language models."
+  },
+  {
+    "word": "pretraining",
+    "definition": "Initial training of a model on broad data before adapting it to specific tasks."
+  },
+  {
+    "word": "pooling",
+    "definition": "Operation reducing spatial dimensions of feature maps by aggregating local values such as maxima."
+  },
+  {
+    "word": "attention",
+    "definition": "Neural network mechanism weighting relevance of different input tokens when constructing contextual representations."
+  },
+  {
+    "word": "clustering",
+    "definition": "Unsupervised machine learning task grouping data points so similar items belong to same cluster."
+  },
+  {
+    "word": "classification",
+    "definition": "Supervised machine learning task assigning input samples to predefined categorical labels."
+  },
+  {
+    "word": "regression",
+    "definition": "Supervised machine learning task predicting continuous numerical output values from input features."
+  },
+  {
+    "word": "microchip",
+    "definition": "Miniaturized integrated circuit fabricated on a semiconductor wafer containing electronic components."
+  },
+  {
+    "word": "semiconductor",
+    "definition": "Material whose electrical conductivity lies between conductors and insulators and varies with doping or temperature."
+  },
+  {
+    "word": "microprocessor",
+    "definition": "Single integrated circuit containing all functions of a computer central processing unit."
+  },
+  {
+    "word": "firmware",
+    "definition": "Low-level software permanently or semi-permanently programmed into hardware to control device operation."
+  },
+  {
+    "word": "relay",
+    "definition": "Electrically operated switch using electromagnetism to open or close one or more circuits."
+  },
+  {
+    "word": "breadboard",
+    "definition": "Reusable solderless platform for prototyping and testing temporary electronic circuits."
+  },
+  {
+    "word": "multimeter",
+    "definition": "Portable measuring instrument combining voltage, current, and resistance measurements in one device."
+  },
+  {
+    "word": "oscilloscope",
+    "definition": "Electronic instrument displaying signal voltage waveforms visually as a function of time."
+  },
+  {
+    "word": "potentiometer",
+    "definition": "Three-terminal variable resistor whose adjustable contact forms a voltage divider."
+  },
+  {
+    "word": "thermistor",
+    "definition": "Temperature-sensitive resistor whose electrical resistance changes predictably with temperature variations."
+  },
+  {
+    "word": "accelerometer",
+    "definition": "Sensor measuring proper acceleration or vibration along one or more spatial axes."
+  },
+  {
+    "word": "gyroscope",
+    "definition": "Device measuring or maintaining orientation and angular velocity using rotation or vibrating structures."
+  },
+  {
+    "word": "magnetometer",
+    "definition": "Instrument measuring magnetic field strength and direction for navigation or sensing applications."
+  },
+  {
+    "word": "photodiode",
+    "definition": "Semiconductor light detector converting incoming optical photons into electrical current."
+  },
+  {
+    "word": "optocoupler",
+    "definition": "Electronic component transferring electrical signals between isolated circuits using light to prevent interference."
+  },
+  {
+    "word": "lidar",
+    "definition": "Remote sensing method determining distances by measuring return times of reflected laser pulses."
+  },
+  {
+    "word": "ultrasonic",
+    "definition": "Relating to sound waves above human hearing frequency used for ranging and object detection."
+  },
+  {
+    "word": "odometry",
+    "definition": "Technique estimating position and orientation changes by integrating motion sensor or wheel rotation measurements."
+  },
+  {
+    "word": "manipulator",
+    "definition": "Programmable mechanical arm or linkage system performing tasks such as grasping, welding, or positioning."
+  },
+  {
+    "word": "gripper",
+    "definition": "End-of-arm robotic mechanism designed to grasp, hold, and release objects during manipulation."
+  },
+  {
+    "word": "telemetry",
+    "definition": "Automated collection and transmission of measurements and status data from remote devices to monitoring systems."
+  },
+  {
+    "word": "checksum",
+    "definition": "Small value computed from data used to detect accidental errors introduced during transmission or storage."
+  },
+  {
+    "word": "parity",
+    "definition": "Error-detection property adding a check bit to make total set bits odd or even."
+  },
+  {
+    "word": "encoding",
+    "definition": "Process converting data from one format or representation into another according to specified rules."
+  },
+  {
+    "word": "compression",
+    "definition": "Process reducing data size by removing redundancy or encoding information more efficiently."
+  },
+  {
+    "word": "cryptography",
+    "definition": "Science and practice of securing information through mathematical techniques for confidentiality, integrity, and authentication."
+  },
+  {
+    "word": "authentication",
+    "definition": "Process of verifying identity of a user, device, or system before granting access."
+  },
+  {
+    "word": "authorization",
+    "definition": "Process of determining permissions granted to an authenticated user or process for specific resources."
+  },
+  {
+    "word": "failover",
+    "definition": "Automatic switching to a backup system, component, or network upon failure of the primary resource."
+  },
+  {
+    "word": "sharding",
+    "definition": "Database scaling technique horizontally partitioning data across multiple independent servers or instances."
+  },
+  {
+    "word": "determinism",
+    "definition": "Computational property where identical inputs and initial states always produce identical execution outcomes."
+  },
+  {
+    "word": "computability",
+    "definition": "Property describing whether a mathematical function or problem can be solved by an algorithm."
+  },
+  {
+    "word": "decidability",
+    "definition": "Logical property indicating whether an algorithm can always decide truth of statements in finite time."
+  },
+  {
+    "word": "nondeterminism",
+    "definition": "Property of a computational model allowing multiple possible next states for a given configuration."
+  },
+  {
+    "word": "automaton",
+    "definition": "Abstract mathematical machine processing input symbols according to states and transition rules."
+  },
+  {
+    "word": "queueing",
+    "definition": "Study or modeling of waiting lines and resource contention in service and computer systems."
+  },
+  {
+    "word": "profiling",
+    "definition": "Dynamic software analysis measuring program execution time, memory usage, or function call frequencies."
+  },
+  {
+    "word": "debugging",
+    "definition": "Systematic process locating, analyzing, and correcting defects within computer programs or hardware."
+  },
+  {
+    "word": "deployment",
+    "definition": "Process releasing, installing, and configuring software versions into target runtime environments for use."
+  },
+  {
+    "word": "observability",
+    "definition": "Software system property enabling understanding of internal states from external outputs, metrics, and traces."
+  }
+]

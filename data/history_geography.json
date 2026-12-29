@@ -1,0 +1,802 @@
+[
+  {
+    "word": "dynasty",
+    "definition": "Line of rulers from the same family succeeding one another over generations."
+  },
+  {
+    "word": "imperium",
+    "definition": "Supreme authority or territorial domain of an empire or sovereign power."
+  },
+  {
+    "word": "kingdom",
+    "definition": "Territory governed by a monarch such as a king or queen."
+  },
+  {
+    "word": "empire",
+    "definition": "Large political unit ruling over many peoples and distant territories."
+  },
+  {
+    "word": "republic",
+    "definition": "State without a monarch where authority rests with elected representatives."
+  },
+  {
+    "word": "monarchy",
+    "definition": "System of government in which a hereditary ruler holds supreme power."
+  },
+  {
+    "word": "oligarchy",
+    "definition": "Government by a small group holding concentrated political power."
+  },
+  {
+    "word": "democracy",
+    "definition": "System of government in which political authority derives from the people."
+  },
+  {
+    "word": "theocracy",
+    "definition": "Government controlled by religious leaders or claimed divine law."
+  },
+  {
+    "word": "aristocracy",
+    "definition": "Ruling class composed of hereditary nobles or privileged elites."
+  },
+  {
+    "word": "bureaucracy",
+    "definition": "Administrative system conducted by appointed officials and fixed procedures."
+  },
+  {
+    "word": "feudalism",
+    "definition": "Medieval social order based on land grants and reciprocal military obligations."
+  },
+  {
+    "word": "vassal",
+    "definition": "Holder of land who owed military service and homage to a superior lord."
+  },
+  {
+    "word": "manor",
+    "definition": "Large landed estate controlled by a lord in medieval society."
+  },
+  {
+    "word": "serfdom",
+    "definition": "Condition of peasants legally bound to work a lord's estate."
+  },
+  {
+    "word": "liege",
+    "definition": "Superior lord entitled to service and allegiance from vassals."
+  },
+  {
+    "word": "homage",
+    "definition": "Formal ceremony acknowledging allegiance and fealty to a feudal lord."
+  },
+  {
+    "word": "chivalry",
+    "definition": "Medieval code of honorable conduct expected of knights and nobles."
+  },
+  {
+    "word": "crusade",
+    "definition": "Medieval military expedition undertaken for declared religious objectives."
+  },
+  {
+    "word": "pilgrim",
+    "definition": "Traveler journeying to a sacred place for religious devotion."
+  },
+  {
+    "word": "guild",
+    "definition": "Medieval association of craftspeople regulating a trade and its standards."
+  },
+  {
+    "word": "apprenticeship",
+    "definition": "Period of practical training served under a master in a craft."
+  },
+  {
+    "word": "renaissance",
+    "definition": "European cultural revival of classical learning beginning in the fourteenth century."
+  },
+  {
+    "word": "reformation",
+    "definition": "Sixteenth-century religious movement that transformed Western Christianity."
+  },
+  {
+    "word": "enlightenment",
+    "definition": "Eighteenth-century intellectual movement emphasizing reason and empirical inquiry."
+  },
+  {
+    "word": "industrialism",
+    "definition": "Social and economic system founded on mechanized factory production."
+  },
+  {
+    "word": "revolution",
+    "definition": "Sudden sweeping overthrow of an established political or social order."
+  },
+  {
+    "word": "colonization",
+    "definition": "Establishment and control of settlements by an outside ruling power."
+  },
+  {
+    "word": "decolonization",
+    "definition": "Process through which colonies achieve independence from imperial rule."
+  },
+  {
+    "word": "mercantilism",
+    "definition": "Early modern doctrine favoring state control of trade and accumulated bullion."
+  },
+  {
+    "word": "capitalism",
+    "definition": "Economic order based on private property and competitive market exchange."
+  },
+  {
+    "word": "socialism",
+    "definition": "Doctrine advocating collective or public ownership of productive assets."
+  },
+  {
+    "word": "absolutism",
+    "definition": "Doctrine and practice of unlimited centralized royal authority."
+  },
+  {
+    "word": "suffrage",
+    "definition": "Legal right to vote in public elections and political referendums."
+  },
+  {
+    "word": "nationalism",
+    "definition": "Ideology stressing loyalty to a nation and its independent sovereignty."
+  },
+  {
+    "word": "imperialism",
+    "definition": "Policy of extending a state's domination over other territories or peoples."
+  },
+  {
+    "word": "expansionism",
+    "definition": "Policy of aggressively enlarging a state's territory or sphere of influence."
+  },
+  {
+    "word": "isolationism",
+    "definition": "Policy of avoiding involvement in foreign political and military affairs."
+  },
+  {
+    "word": "diplomacy",
+    "definition": "Practice of managing relations between states through negotiation."
+  },
+  {
+    "word": "treaty",
+    "definition": "Formal written agreement concluded between sovereign states."
+  },
+  {
+    "word": "alliance",
+    "definition": "Association of states joined for mutual defense or shared advantage."
+  },
+  {
+    "word": "armistice",
+    "definition": "Agreement halting active fighting before a permanent peace settlement."
+  },
+  {
+    "word": "secession",
+    "definition": "Formal withdrawal of a region from a larger political entity."
+  },
+  {
+    "word": "annexation",
+    "definition": "Incorporation of territory into an existing state by force or treaty."
+  },
+  {
+    "word": "partition",
+    "definition": "Division of a territory or state into separate political parts."
+  },
+  {
+    "word": "unification",
+    "definition": "Process of joining separate territories into one political entity."
+  },
+  {
+    "word": "succession",
+    "definition": "Order or act of inheriting a throne, title, or office."
+  },
+  {
+    "word": "regency",
+    "definition": "Period when a regent governs on behalf of a minor or absent monarch."
+  },
+  {
+    "word": "liberalism",
+    "definition": "Political philosophy stressing individual liberty and limited government."
+  },
+  {
+    "word": "conservatism",
+    "definition": "Political outlook favoring established traditions and social continuity."
+  },
+  {
+    "word": "radicalism",
+    "definition": "Advocacy of sweeping and fundamental political or social change."
+  },
+  {
+    "word": "secularism",
+    "definition": "Principle separating religious institutions from civil government."
+  },
+  {
+    "word": "abolition",
+    "definition": "Formal termination of an entrenched institution such as slavery."
+  },
+  {
+    "word": "emancipation",
+    "definition": "Liberation of a group from bondage, restriction, or legal disability."
+  },
+  {
+    "word": "caravan",
+    "definition": "Group of merchants or travelers crossing deserts and steppes together."
+  },
+  {
+    "word": "nomad",
+    "definition": "Member of a mobile community moving seasonally with livestock or resources."
+  },
+  {
+    "word": "pastoral",
+    "definition": "Relating to livestock herding and mobile grazing ways of life."
+  },
+  {
+    "word": "agrarian",
+    "definition": "Relating to agriculture, farmland, and rural patterns of landholding."
+  },
+  {
+    "word": "urbanize",
+    "definition": "To increase the share of a population residing in towns and cities."
+  },
+  {
+    "word": "migration",
+    "definition": "Movement of people from one region or country to settle in another."
+  },
+  {
+    "word": "diaspora",
+    "definition": "Dispersion of a people away from their ancestral homeland."
+  },
+  {
+    "word": "pioneer",
+    "definition": "Early settler or explorer opening up a new region for occupation."
+  },
+  {
+    "word": "explorer",
+    "definition": "Traveler who investigates and charts unfamiliar lands or seas."
+  },
+  {
+    "word": "conquest",
+    "definition": "Subjugation of a territory or people through military force."
+  },
+  {
+    "word": "invasion",
+    "definition": "Entry of armed forces into another territory by force."
+  },
+  {
+    "word": "occupation",
+    "definition": "Control of a territory by foreign military forces."
+  },
+  {
+    "word": "rebellion",
+    "definition": "Armed challenge to an established ruler or governing authority."
+  },
+  {
+    "word": "uprising",
+    "definition": "Sudden organized revolt against a government or ruling elite."
+  },
+  {
+    "word": "insurrection",
+    "definition": "Violent revolt against established civil or military authority."
+  },
+  {
+    "word": "civilwar",
+    "definition": "Armed conflict between rival factions within the same state."
+  },
+  {
+    "word": "guerrilla",
+    "definition": "Irregular fighter employing ambushes and rapid hit-and-run tactics."
+  },
+  {
+    "word": "mercenary",
+    "definition": "Soldier serving for pay rather than out of loyalty or conviction."
+  },
+  {
+    "word": "conscription",
+    "definition": "Compulsory enrollment of civilians into state military service."
+  },
+  {
+    "word": "fortification",
+    "definition": "Defensive structure or system erected to protect a strategic position."
+  },
+  {
+    "word": "bastion",
+    "definition": "Strong projecting work in a fortification giving wide defensive fire."
+  },
+  {
+    "word": "citadel",
+    "definition": "Strong fortified keep commanding a city or strategic height."
+  },
+  {
+    "word": "siege",
+    "definition": "Military encirclement of a fortified place to compel surrender."
+  },
+  {
+    "word": "blockade",
+    "definition": "Military restriction preventing supplies from reaching a territory."
+  },
+  {
+    "word": "armada",
+    "definition": "Large fleet of warships gathered for a naval expedition."
+  },
+  {
+    "word": "historiography",
+    "definition": "Study of how accounts of the past are written and interpreted."
+  },
+  {
+    "word": "archaeology",
+    "definition": "Study of past human societies through excavation of material remains."
+  },
+  {
+    "word": "excavation",
+    "definition": "Systematic digging to uncover buried artifacts and ancient structures."
+  },
+  {
+    "word": "artifact",
+    "definition": "Object made or modified by people in an earlier period."
+  },
+  {
+    "word": "ruins",
+    "definition": "Remaining fragments of decayed buildings or abandoned settlements."
+  },
+  {
+    "word": "inscription",
+    "definition": "Text carved or written onto a durable surface such as stone."
+  },
+  {
+    "word": "manuscript",
+    "definition": "Handwritten book or document produced before mechanical printing."
+  },
+  {
+    "word": "chronicle",
+    "definition": "Detailed record of historical events arranged in time order."
+  },
+  {
+    "word": "archive",
+    "definition": "Collection of preserved documents and records of historical value."
+  },
+  {
+    "word": "paleography",
+    "definition": "Study and decipherment of historical handwriting and scripts."
+  },
+  {
+    "word": "epigraphy",
+    "definition": "Study of ancient inscriptions carved on stone or metal."
+  },
+  {
+    "word": "numismatics",
+    "definition": "Study of coins and tokens as evidence of past economies."
+  },
+  {
+    "word": "radiocarbon",
+    "definition": "Dating method measuring radioactive carbon decay in organic remains."
+  },
+  {
+    "word": "stratigraphy",
+    "definition": "Study of layered deposits to establish their relative age order."
+  },
+  {
+    "word": "antiquity",
+    "definition": "The remote past, especially the ancient classical civilizations."
+  },
+  {
+    "word": "medieval",
+    "definition": "Relating to the Middle Ages in European historical chronology."
+  },
+  {
+    "word": "prehistoric",
+    "definition": "Relating to the period before the invention of written records."
+  },
+  {
+    "word": "paleolithic",
+    "definition": "Relating to the early Stone Age and chipped stone tool industries."
+  },
+  {
+    "word": "neolithic",
+    "definition": "Relating to the later Stone Age marked by farming and polished tools."
+  },
+  {
+    "word": "bronzeage",
+    "definition": "Historical era characterized by bronze metallurgy and bronze tools."
+  },
+  {
+    "word": "ironage",
+    "definition": "Historical period distinguished by widespread iron tools and weapons."
+  },
+  {
+    "word": "stoneage",
+    "definition": "Early prehistoric era when stone was the principal tool material."
+  },
+  {
+    "word": "classical",
+    "definition": "Relating to ancient Greek and Roman civilization and its traditions."
+  },
+  {
+    "word": "gothic",
+    "definition": "Medieval architectural style featuring pointed arches and buttresses."
+  },
+  {
+    "word": "baroque",
+    "definition": "Seventeenth-century European style noted for ornate dramatic detail."
+  },
+  {
+    "word": "romanticism",
+    "definition": "Nineteenth-century cultural movement prizing emotion and imagination."
+  },
+  {
+    "word": "modernism",
+    "definition": "Early twentieth-century movement breaking with conventional artistic forms."
+  },
+  {
+    "word": "cartography",
+    "definition": "Science and craft of designing, compiling, and producing maps."
+  },
+  {
+    "word": "cartographer",
+    "definition": "Specialist who surveys and draws maps of places and regions."
+  },
+  {
+    "word": "projection",
+    "definition": "Mathematical way of representing the curved Earth on a flat surface."
+  },
+  {
+    "word": "azimuthal",
+    "definition": "Relating to a map projection preserving direction from a central point."
+  },
+  {
+    "word": "conic",
+    "definition": "Relating to a projection made onto an imaginary cone."
+  },
+  {
+    "word": "cylindrical",
+    "definition": "Relating to a projection made onto an imaginary cylinder."
+  },
+  {
+    "word": "topography",
+    "definition": "Detailed depiction of the natural and built features of a place."
+  },
+  {
+    "word": "contour",
+    "definition": "Map line joining points of equal elevation above a reference level."
+  },
+  {
+    "word": "isobar",
+    "definition": "Line on a weather chart connecting places of equal air pressure."
+  },
+  {
+    "word": "legend",
+    "definition": "Key explaining the symbols and colors used on a map."
+  },
+  {
+    "word": "latitude",
+    "definition": "Angular distance of a place north or south of the equator."
+  },
+  {
+    "word": "longitude",
+    "definition": "Angular distance of a place east or west of the prime meridian."
+  },
+  {
+    "word": "meridian",
+    "definition": "Imaginary north-south line running between the Earth's poles."
+  },
+  {
+    "word": "equator",
+    "definition": "Imaginary great circle midway between the Earth's two poles."
+  },
+  {
+    "word": "elevation",
+    "definition": "Height of a location above a datum such as mean sea level."
+  },
+  {
+    "word": "coordinates",
+    "definition": "Pair of numbers specifying a position on a map or globe."
+  },
+  {
+    "word": "landform",
+    "definition": "Natural physical feature of the Earth's surface such as a valley."
+  },
+  {
+    "word": "mountain",
+    "definition": "Large natural elevation of land with steep sides and significant relief."
+  },
+  {
+    "word": "summit",
+    "definition": "Highest point at the top of a mountain or hill."
+  },
+  {
+    "word": "ridge",
+    "definition": "Long narrow crest of elevated land or connected mountain peaks."
+  },
+  {
+    "word": "valley",
+    "definition": "Low-lying stretch of land between hills or mountains."
+  },
+  {
+    "word": "canyon",
+    "definition": "Deep narrow valley with steep rocky walls carved by erosion."
+  },
+  {
+    "word": "plateau",
+    "definition": "Broad flat-topped upland raised sharply above its surroundings."
+  },
+  {
+    "word": "butte",
+    "definition": "Isolated flat-topped hill with steep sides rising from a plain."
+  },
+  {
+    "word": "plain",
+    "definition": "Broad expanse of comparatively flat and low-lying land."
+  },
+  {
+    "word": "prairie",
+    "definition": "Wide temperate grassland with fertile soils and few trees."
+  },
+  {
+    "word": "steppe",
+    "definition": "Vast dry treeless grassland characteristic of continental interiors."
+  },
+  {
+    "word": "savanna",
+    "definition": "Tropical grassland with scattered trees and seasonal rainfall."
+  },
+  {
+    "word": "tundra",
+    "definition": "Cold treeless region with frozen subsoil and a brief growing season."
+  },
+  {
+    "word": "desert",
+    "definition": "Arid region receiving very little rainfall and supporting sparse life."
+  },
+  {
+    "word": "oasis",
+    "definition": "Fertile area with a water source surrounded by arid desert."
+  },
+  {
+    "word": "river",
+    "definition": "Natural stream of fresh water flowing along a channel toward a larger body."
+  },
+  {
+    "word": "delta",
+    "definition": "Low-lying landform where a river divides before entering a larger water body."
+  },
+  {
+    "word": "estuary",
+    "definition": "Coastal water body where river freshwater mixes with incoming seawater."
+  },
+  {
+    "word": "tributary",
+    "definition": "Stream or smaller river flowing into a main river channel."
+  },
+  {
+    "word": "watershed",
+    "definition": "Land area whose runoff drains into one river, lake, or sea."
+  },
+  {
+    "word": "basin",
+    "definition": "Depressed region of land drained by a river or holding water."
+  },
+  {
+    "word": "glacier",
+    "definition": "Large persistent mass of compacted ice slowly flowing over land."
+  },
+  {
+    "word": "iceberg",
+    "definition": "Floating mass of freshwater ice calved from a glacier or ice shelf."
+  },
+  {
+    "word": "moraine",
+    "definition": "Ridge or accumulation of rock debris deposited by glacial ice."
+  },
+  {
+    "word": "fjord",
+    "definition": "Deep narrow sea inlet with steep sides carved by glaciers."
+  },
+  {
+    "word": "coastline",
+    "definition": "Outline formed where a landmass meets a sea or ocean."
+  },
+  {
+    "word": "shoreline",
+    "definition": "Moving line where water meets the land along a shore."
+  },
+  {
+    "word": "peninsula",
+    "definition": "Narrow land projection nearly surrounded by water on three sides."
+  },
+  {
+    "word": "isthmus",
+    "definition": "Narrow strip of land joining two larger areas of land."
+  },
+  {
+    "word": "archipelago",
+    "definition": "Group or chain of islands clustered together in a sea."
+  },
+  {
+    "word": "atoll",
+    "definition": "Ring-shaped coral reef or island enclosing a shallow lagoon."
+  },
+  {
+    "word": "lagoon",
+    "definition": "Shallow coastal water body separated from the open sea by a barrier."
+  },
+  {
+    "word": "shoal",
+    "definition": "Shallow area of sand or rock beneath navigable water."
+  },
+  {
+    "word": "trench",
+    "definition": "Very deep narrow depression in the ocean floor from plate subduction."
+  },
+  {
+    "word": "tectonic",
+    "definition": "Relating to large-scale motion and deformation of the Earth's crust."
+  },
+  {
+    "word": "faultline",
+    "definition": "Fracture zone in the crust along which rock masses have shifted."
+  },
+  {
+    "word": "volcano",
+    "definition": "Vent in the crust through which molten rock, ash, and gases erupt."
+  },
+  {
+    "word": "crater",
+    "definition": "Bowl-shaped depression made by a volcanic blast or meteor impact."
+  },
+  {
+    "word": "seismic",
+    "definition": "Relating to earthquakes and shock waves traveling through the Earth."
+  },
+  {
+    "word": "erosion",
+    "definition": "Gradual wearing away and transport of soil or rock by natural agents."
+  },
+  {
+    "word": "weathering",
+    "definition": "Breakdown of exposed rock through physical or chemical processes."
+  },
+  {
+    "word": "sediment",
+    "definition": "Loose particles of rock or organic matter deposited by wind or water."
+  },
+  {
+    "word": "alluvium",
+    "definition": "Fertile sediment laid down by flowing water on floodplains."
+  },
+  {
+    "word": "floodplain",
+    "definition": "Flat riverside land subject to periodic flooding and sediment deposition."
+  },
+  {
+    "word": "karst",
+    "definition": "Limestone terrain shaped by dissolution into caves and sinkholes."
+  },
+  {
+    "word": "cavern",
+    "definition": "Large underground chamber or cave formed in soluble rock."
+  },
+  {
+    "word": "climate",
+    "definition": "Long-term average pattern of weather conditions in a region."
+  },
+  {
+    "word": "monsoon",
+    "definition": "Seasonal shifting wind system bringing heavy rains to parts of Asia."
+  },
+  {
+    "word": "cyclone",
+    "definition": "Large rotating low-pressure storm with powerful sustained winds."
+  },
+  {
+    "word": "hurricane",
+    "definition": "Violent tropical cyclone forming over warm ocean waters."
+  },
+  {
+    "word": "tornado",
+    "definition": "Violent spinning column of air reaching from a storm to the ground."
+  },
+  {
+    "word": "meteorology",
+    "definition": "Scientific study of the atmosphere, weather processes, and forecasting."
+  },
+  {
+    "word": "atmosphere",
+    "definition": "Envelope of gases surrounding the Earth that sustains weather."
+  },
+  {
+    "word": "humidity",
+    "definition": "Quantity of water vapor present in the surrounding air."
+  },
+  {
+    "word": "precipitation",
+    "definition": "Water falling from clouds as rain, snow, sleet, or hail."
+  },
+  {
+    "word": "drought",
+    "definition": "Extended period of unusually low rainfall and water scarcity."
+  },
+  {
+    "word": "biome",
+    "definition": "Broad ecological region defined by climate and dominant vegetation."
+  },
+  {
+    "word": "border",
+    "definition": "Line separating the territory or jurisdiction of two political entities."
+  },
+  {
+    "word": "frontier",
+    "definition": "Outer zone of settlement or boundary between rival polities."
+  },
+  {
+    "word": "enclave",
+    "definition": "Territory completely surrounded by the land of another state."
+  },
+  {
+    "word": "exclave",
+    "definition": "Part of a state cut off from its main body by foreign territory."
+  },
+  {
+    "word": "protectorate",
+    "definition": "Territory controlled and defended by a stronger outside state."
+  },
+  {
+    "word": "dominion",
+    "definition": "Self-governing territory acknowledging allegiance to a sovereign power."
+  },
+  {
+    "word": "colony",
+    "definition": "Settled territory ruled by a distant outside power."
+  },
+  {
+    "word": "metropole",
+    "definition": "Home country or principal city from which colonies are governed."
+  },
+  {
+    "word": "demography",
+    "definition": "Statistical study of human populations and their composition."
+  },
+  {
+    "word": "census",
+    "definition": "Official systematic enumeration of a population and its traits."
+  },
+  {
+    "word": "fertility",
+    "definition": "Birth rate within a population, commonly measured per woman."
+  },
+  {
+    "word": "urbanization",
+    "definition": "Growth of city populations and the urban share of society."
+  },
+  {
+    "word": "metropolis",
+    "definition": "Very large city serving as a major economic and cultural center."
+  },
+  {
+    "word": "megalopolis",
+    "definition": "Vast urban region formed by merging neighboring metropolitan areas."
+  },
+  {
+    "word": "suburb",
+    "definition": "Residential district lying on the outskirts of a city."
+  },
+  {
+    "word": "sprawl",
+    "definition": "Unplanned spread of urban development into surrounding countryside."
+  },
+  {
+    "word": "corridor",
+    "definition": "Narrow geographic strip linking regions and channeling movement."
+  },
+  {
+    "word": "entrepot",
+    "definition": "Port or trading center that re-exports imported goods."
+  },
+  {
+    "word": "seaport",
+    "definition": "Harbor facility where ocean vessels load and unload cargo."
+  },
+  {
+    "word": "harbor",
+    "definition": "Sheltered coastal water where ships can anchor safely."
+  },
+  {
+    "word": "strait",
+    "definition": "Narrow waterway connecting two larger bodies of water."
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "word": "cereal",
+    "definition": "Edible grain harvested from cultivated grasses such as wheat, barley, or oats."
+  },
+  {
+    "word": "wheat",
+    "definition": "Cereal grass grown widely for grain milled into flour for bread and pasta."
+  },
+  {
+    "word": "barley",
+    "definition": "Hardy cereal grain used for malt, animal feed, and hearty soups."
+  },
+  {
+    "word": "millet",
+    "definition": "Small-seeded cereal grain cultivated for food and fodder in dry regions."
+  },
+  {
+    "word": "sorghum",
+    "definition": "Drought-tolerant cereal grass grown for grain, syrup, and forage."
+  },
+  {
+    "word": "maize",
+    "definition": "Tall cereal crop producing large kernels on ears for food and feed."
+  },
+  {
+    "word": "legume",
+    "definition": "Pod-bearing plant whose roots fix atmospheric nitrogen through bacterial nodules."
+  },
+  {
+    "word": "pulse",
+    "definition": "Edible dried seed of a legume crop such as lentils or chickpeas."
+  },
+  {
+    "word": "lentil",
+    "definition": "Small lens-shaped legume seed grown for soups, stews, and dal."
+  },
+  {
+    "word": "chickpea",
+    "definition": "Legume crop with round beige seeds used in curries and salads."
+  },
+  {
+    "word": "soybean",
+    "definition": "Oil-rich legume cultivated for beans, oil, meal, and nitrogen fixation."
+  },
+  {
+    "word": "cowpea",
+    "definition": "Warm-season legume grown for edible seeds, pods, and livestock forage."
+  },
+  {
+    "word": "canola",
+    "definition": "Oilseed variety of rapeseed grown for edible oil and protein meal."
+  },
+  {
+    "word": "rapeseed",
+    "definition": "Oilseed crop whose seeds are pressed for oil and processed into meal."
+  },
+  {
+    "word": "sunflower",
+    "definition": "Tall oilseed crop with broad yellow flower heads and oily seeds."
+  },
+  {
+    "word": "sesame",
+    "definition": "Oilseed herb whose tiny seeds yield oil and top baked goods."
+  },
+  {
+    "word": "safflower",
+    "definition": "Thistle-like oilseed crop grown for edible oil and birdseed."
+  },
+  {
+    "word": "cassava",
+    "definition": "Tropical root crop cultivated for starchy tubers used as food and starch."
+  },
+  {
+    "word": "potato",
+    "definition": "Tuber crop grown for its starchy edible underground stems."
+  },
+  {
+    "word": "turnip",
+    "definition": "Root vegetable grown for its swollen edible root and leafy greens."
+  },
+  {
+    "word": "beetroot",
+    "definition": "Root crop grown for its sweet reddish taproot used as food and sugar source."
+  },
+  {
+    "word": "carrot",
+    "definition": "Root crop cultivated for its crisp orange edible taproot."
+  },
+  {
+    "word": "radish",
+    "definition": "Fast-growing root vegetable with a pungent crisp edible root."
+  },
+  {
+    "word": "parsnip",
+    "definition": "Root vegetable with a sweet creamy white taproot harvested in autumn."
+  },
+  {
+    "word": "onion",
+    "definition": "Bulb crop grown for its layered pungent edible bulb."
+  },
+  {
+    "word": "garlic",
+    "definition": "Bulb crop whose aromatic cloves are used for seasoning and remedies."
+  },
+  {
+    "word": "shallot",
+    "definition": "Small bulb crop with a mild onion-like flavor prized in cooking."
+  },
+  {
+    "word": "cabbage",
+    "definition": "Leafy brassica crop grown for its dense rounded head of leaves."
+  },
+  {
+    "word": "broccoli",
+    "definition": "Brassica crop harvested for its green flower clusters and tender stalks."
+  },
+  {
+    "word": "cauliflower",
+    "definition": "Brassica crop grown for its compact white edible flower head."
+  },
+  {
+    "word": "lettuce",
+    "definition": "Leafy salad crop harvested for its tender crisp foliage."
+  },
+  {
+    "word": "spinach",
+    "definition": "Leafy green crop cultivated for its edible leaves and stems."
+  },
+  {
+    "word": "tomato",
+    "definition": "Warm-season fruiting crop grown for its juicy red fruits."
+  },
+  {
+    "word": "cucumber",
+    "definition": "Vining crop harvested for its crisp edible green fruits."
+  },
+  {
+    "word": "squash",
+    "definition": "Vining crop producing edible fruits eaten fresh or stored for winter."
+  },
+  {
+    "word": "pumpkin",
+    "definition": "Large orange winter squash grown for flesh, seeds, and decoration."
+  },
+  {
+    "word": "melon",
+    "definition": "Vining crop grown for sweet juicy fruits such as cantaloupe."
+  },
+  {
+    "word": "strawberry",
+    "definition": "Low-growing perennial berry crop producing soft red aggregate fruits."
+  },
+  {
+    "word": "raspberry",
+    "definition": "Cane fruit crop bearing delicate clustered drupelets on thorny canes."
+  },
+  {
+    "word": "blueberry",
+    "definition": "Acid-soil shrub crop producing small blue berries with a powdery bloom."
+  },
+  {
+    "word": "cranberry",
+    "definition": "Bog-grown evergreen shrub valued for tart red berries and juice."
+  },
+  {
+    "word": "grapevine",
+    "definition": "Woody vine cultivated for wine grapes, table fruit, and raisins."
+  },
+  {
+    "word": "orchard",
+    "definition": "Land planted with fruit or nut trees managed for commercial harvest."
+  },
+  {
+    "word": "citrus",
+    "definition": "Genus of fruit trees producing oranges, lemons, limes, and grapefruit."
+  },
+  {
+    "word": "olive",
+    "definition": "Mediterranean tree cultivated for olives and pressed olive oil."
+  },
+  {
+    "word": "almond",
+    "definition": "Tree nut crop grown for edible kernels and oil extraction."
+  },
+  {
+    "word": "walnut",
+    "definition": "Deciduous nut tree valued for timber and edible oily nuts."
+  },
+  {
+    "word": "hazelnut",
+    "definition": "Shrub or small tree producing small round edible nuts in husks."
+  },
+  {
+    "word": "pistachio",
+    "definition": "Dry-climate tree yielding split green kernels within fragile shells."
+  },
+  {
+    "word": "pecan",
+    "definition": "Hickory tree grown for sweet oily nuts and hardwood timber."
+  },
+  {
+    "word": "coffee",
+    "definition": "Shrub crop cultivated for roasted seeds brewed as a beverage."
+  },
+  {
+    "word": "cocoa",
+    "definition": "Tropical tree whose fermented seeds are processed into chocolate."
+  },
+  {
+    "word": "tobacco",
+    "definition": "Leaf crop cured and processed for smoking or chewing."
+  },
+  {
+    "word": "cotton",
+    "definition": "Fiber crop grown for lint surrounding the seeds of its bolls."
+  },
+  {
+    "word": "sugarcane",
+    "definition": "Tall tropical grass crushed to extract juice for sugar and molasses."
+  },
+  {
+    "word": "sugarbeet",
+    "definition": "Root crop cultivated for sucrose extracted into refined sugar."
+  },
+  {
+    "word": "sandy",
+    "definition": "Soil texture dominated by coarse sand particles with rapid water drainage."
+  },
+  {
+    "word": "loamy",
+    "definition": "Having the crumbly balanced texture and fertility associated with loam."
+  },
+  {
+    "word": "clayey",
+    "definition": "Describing soil dominated by fine particles that becomes sticky when wet."
+  },
+  {
+    "word": "silty",
+    "definition": "Describing fine-textured soil that feels smooth and retains moisture well."
+  },
+  {
+    "word": "humus",
+    "definition": "Decomposed organic matter that improves soil structure and fertility."
+  },
+  {
+    "word": "topsoil",
+    "definition": "Upper fertile soil horizon rich in organic matter and root activity."
+  },
+  {
+    "word": "subsoil",
+    "definition": "Lower soil horizon accumulating clay, minerals, and leached nutrients."
+  },
+  {
+    "word": "bedrock",
+    "definition": "Solid underlying rock from which soils gradually weather."
+  },
+  {
+    "word": "acidity",
+    "definition": "Measure of soil hydrogen ion concentration affecting nutrient availability."
+  },
+  {
+    "word": "alkaline",
+    "definition": "Describing soil with high pH that can limit iron and phosphorus uptake."
+  },
+  {
+    "word": "salinity",
+    "definition": "Accumulation of dissolved salts in soil that hinders crop growth."
+  },
+  {
+    "word": "leaching",
+    "definition": "Downward movement of soluble nutrients through soil by percolating water."
+  },
+  {
+    "word": "erosion",
+    "definition": "Wearing away of topsoil by wind, water, or careless tillage."
+  },
+  {
+    "word": "compact",
+    "definition": "To press soil into denser layers that restrict roots and water movement."
+  },
+  {
+    "word": "crusting",
+    "definition": "Formation of a hard surface layer that impedes seedling emergence."
+  },
+  {
+    "word": "porosity",
+    "definition": "Proportion of soil pore space available for air and water storage."
+  },
+  {
+    "word": "aggregate",
+    "definition": "Cluster of soil particles bound together indicating stable soil structure."
+  },
+  {
+    "word": "tilth",
+    "definition": "Physical condition of soil describing its fitness for seeding and growth."
+  },
+  {
+    "word": "mulch",
+    "definition": "Protective layer of straw, compost, or film spread over the soil surface."
+  },
+  {
+    "word": "compost",
+    "definition": "Decayed organic matter applied to soil to improve fertility and structure."
+  },
+  {
+    "word": "manure",
+    "definition": "Animal excreta and bedding used as organic fertilizer and soil amendment."
+  },
+  {
+    "word": "nitrogen",
+    "definition": "Essential plant nutrient driving leafy growth and protein synthesis."
+  },
+  {
+    "word": "phosphorus",
+    "definition": "Essential nutrient supporting root growth, flowering, and energy transfer."
+  },
+  {
+    "word": "potassium",
+    "definition": "Essential nutrient regulating water balance, enzymes, and stalk strength."
+  },
+  {
+    "word": "micronutrient",
+    "definition": "Trace element such as zinc or boron required in minute quantities."
+  },
+  {
+    "word": "fertilizer",
+    "definition": "Material applied to supply crop nutrients and boost field productivity."
+  },
+  {
+    "word": "liming",
+    "definition": "Application of crushed limestone to raise acidic soil pH."
+  },
+  {
+    "word": "gypsum",
+    "definition": "Mineral amendment used to reclaim sodic soils and supply calcium."
+  },
+  {
+    "word": "inoculation",
+    "definition": "Applying beneficial microbes such as rhizobia to seeds or soil."
+  },
+  {
+    "word": "rhizobia",
+    "definition": "Nitrogen-fixing bacteria forming nodules on legume roots."
+  },
+  {
+    "word": "mycorrhiza",
+    "definition": "Symbiotic association between fungi and roots aiding nutrient uptake."
+  },
+  {
+    "word": "earthworm",
+    "definition": "Burrowing annelid that aerates soil and converts debris into nutrient-rich casts."
+  },
+  {
+    "word": "nutrient",
+    "definition": "Substance absorbed by plants to support growth and reproduction."
+  },
+  {
+    "word": "deficiency",
+    "definition": "Shortage of an essential nutrient producing characteristic crop symptoms."
+  },
+  {
+    "word": "tillage",
+    "definition": "Mechanical working of soil to prepare a seedbed and control weeds."
+  },
+  {
+    "word": "plowing",
+    "definition": "Turning and breaking soil with a plow to bury residues and weeds."
+  },
+  {
+    "word": "plough",
+    "definition": "Implement with a blade or moldboard that cuts and turns soil."
+  },
+  {
+    "word": "harrowing",
+    "definition": "Breaking and smoothing soil clods after plowing to create a fine seedbed."
+  },
+  {
+    "word": "cultivate",
+    "definition": "To loosen soil and destroy weeds around growing crops."
+  },
+  {
+    "word": "discing",
+    "definition": "Cutting and mixing crop residue into soil using a disk harrow."
+  },
+  {
+    "word": "subsoiling",
+    "definition": "Deep loosening of compacted soil layers without inverting the topsoil."
+  },
+  {
+    "word": "ridging",
+    "definition": "Forming raised soil ridges to improve drainage and root warmth."
+  },
+  {
+    "word": "furrow",
+    "definition": "Narrow trench made by a plow for sowing seed or carrying water."
+  },
+  {
+    "word": "seedbed",
+    "definition": "Prepared soil layer with fine texture and firm contact for germination."
+  },
+  {
+    "word": "sowing",
+    "definition": "Placing seeds into prepared soil at the proper depth and spacing."
+  },
+  {
+    "word": "drill",
+    "definition": "To sow seeds in neat rows using a mechanical seed drill."
+  },
+  {
+    "word": "transplant",
+    "definition": "Moving a young seedling from a nursery into the field or greenhouse."
+  },
+  {
+    "word": "rotation",
+    "definition": "Growing different crops in sequence on one field to sustain fertility."
+  },
+  {
+    "word": "fallow",
+    "definition": "Leaving land unplanted for a season to conserve moisture and restore fertility."
+  },
+  {
+    "word": "intercrop",
+    "definition": "Growing two or more compatible crops together in the same field."
+  },
+  {
+    "word": "agroforestry",
+    "definition": "Integrating trees or shrubs with crops or livestock on the same land."
+  },
+  {
+    "word": "residue",
+    "definition": "Leftover stalks, leaves, and husks remaining in a field after harvest."
+  },
+  {
+    "word": "stubble",
+    "definition": "Short cut stalks left standing in a field after reaping."
+  },
+  {
+    "word": "pruning",
+    "definition": "Cutting away dead or excess branches to improve plant form and fruiting."
+  },
+  {
+    "word": "grafting",
+    "definition": "Joining a shoot or bud onto a rootstock so both grow as one plant."
+  },
+  {
+    "word": "pinching",
+    "definition": "Removing shoot tips to encourage branching and bushier plant growth."
+  },
+  {
+    "word": "trellis",
+    "definition": "Support framework of stakes and wires for climbing crops such as vines."
+  },
+  {
+    "word": "greenhouse",
+    "definition": "Enclosed structure with transparent covering for growing plants in controlled conditions."
+  },
+  {
+    "word": "hydroponic",
+    "definition": "Relating to growing plants in nutrient solution without soil."
+  },
+  {
+    "word": "irrigation",
+    "definition": "Application of water to soil by artificial means to assist crop growth."
+  },
+  {
+    "word": "sprinkler",
+    "definition": "Device spraying pressurized water over crops in a patterned radius."
+  },
+  {
+    "word": "trickle",
+    "definition": "Slow application of water through emitters directly to the root zone."
+  },
+  {
+    "word": "pivot",
+    "definition": "Center-pivot machine rotating a sprinkler line across a circular field."
+  },
+  {
+    "word": "canal",
+    "definition": "Artificial waterway conveying irrigation water from a river or reservoir."
+  },
+  {
+    "word": "ditch",
+    "definition": "Open channel dug to carry irrigation or drainage water across farmland."
+  },
+  {
+    "word": "levee",
+    "definition": "Raised embankment built to contain floodwater or canal flow."
+  },
+  {
+    "word": "drainage",
+    "definition": "Removal of excess surface or subsurface water from agricultural land."
+  },
+  {
+    "word": "subsurface",
+    "definition": "Below-ground drainage layer or irrigation delivery zone."
+  },
+  {
+    "word": "waterlog",
+    "definition": "To saturate soil so thoroughly that roots lack oxygen and decline."
+  },
+  {
+    "word": "catchment",
+    "definition": "Area of land collecting rainfall and runoff into a shared water source."
+  },
+  {
+    "word": "watershed",
+    "definition": "Land area draining rainfall into a common stream or river system."
+  },
+  {
+    "word": "reservoir",
+    "definition": "Stored water body supplying irrigation during dry periods."
+  },
+  {
+    "word": "aqueduct",
+    "definition": "Channel or pipe conveying irrigation water over long distances."
+  },
+  {
+    "word": "drought",
+    "definition": "Extended period of low rainfall causing soil moisture deficits for crops."
+  },
+  {
+    "word": "fertigation",
+    "definition": "Applying dissolved fertilizers through an irrigation system."
+  },
+  {
+    "word": "foliar",
+    "definition": "Relating to nutrients or sprays applied directly to plant leaves."
+  },
+  {
+    "word": "blight",
+    "definition": "Rapid destruction of plant tissue caused by fungal or bacterial pathogens."
+  },
+  {
+    "word": "mildew",
+    "definition": "Fungal disease forming powdery or downy growth on leaves and fruit."
+  },
+  {
+    "word": "anthracnose",
+    "definition": "Fungal disease causing dark sunken lesions on leaves, stems, and fruit."
+  },
+  {
+    "word": "fusarium",
+    "definition": "Soilborne fungal genus causing vascular wilt and root rot in crops."
+  },
+  {
+    "word": "aphid",
+    "definition": "Small sap-sucking insect clustering on shoots and transmitting plant viruses."
+  },
+  {
+    "word": "weevil",
+    "definition": "Snouted beetle whose larvae bore into seeds, roots, or stems."
+  },
+  {
+    "word": "locust",
+    "definition": "Migratory grasshopper that swarms and strips fields of vegetation."
+  },
+  {
+    "word": "caterpillar",
+    "definition": "Larval stage of moths and butterflies that chews crop foliage."
+  },
+  {
+    "word": "beetle",
+    "definition": "Insect with hardened wing covers, often a crop pest or predator."
+  },
+  {
+    "word": "nematode",
+    "definition": "Microscopic roundworm that may parasitize plant roots and reduce yields."
+  },
+  {
+    "word": "parasitoid",
+    "definition": "Insect whose larvae develop on another insect, aiding natural pest control."
+  },
+  {
+    "word": "herbicide",
+    "definition": "Chemical applied to kill or suppress unwanted plants in a crop field."
+  },
+  {
+    "word": "pesticide",
+    "definition": "Chemical substance used to kill or control agricultural pests."
+  },
+  {
+    "word": "fungicide",
+    "definition": "Agent applied to prevent or control fungal diseases of crops."
+  },
+  {
+    "word": "insecticide",
+    "definition": "Chemical agent used to kill or repel insect pests of crops."
+  },
+  {
+    "word": "nematicide",
+    "definition": "Chemical or biological agent used to control plant-parasitic nematodes."
+  },
+  {
+    "word": "phytosanitary",
+    "definition": "Relating to plant health measures preventing pest spread in trade."
+  },
+  {
+    "word": "quarantine",
+    "definition": "Regulatory isolation preventing the spread of plant pests across regions."
+  },
+  {
+    "word": "livestock",
+    "definition": "Farm animals raised for meat, milk, eggs, wool, or draft power."
+  },
+  {
+    "word": "cattle",
+    "definition": "Domesticated bovine animals raised for beef, milk, and hides."
+  },
+  {
+    "word": "bovine",
+    "definition": "Relating to cattle or animals of the genus Bos."
+  },
+  {
+    "word": "heifer",
+    "definition": "Young female cow that has not yet borne a calf."
+  },
+  {
+    "word": "calving",
+    "definition": "Birth of a calf, often managed for timing and maternal health."
+  },
+  {
+    "word": "steer",
+    "definition": "Castrated male cattle raised primarily for beef production."
+  },
+  {
+    "word": "breeding",
+    "definition": "Managed mating of animals to pass desirable genetic traits to offspring."
+  },
+  {
+    "word": "ovine",
+    "definition": "Relating to sheep, including wool and meat production."
+  },
+  {
+    "word": "lambing",
+    "definition": "Seasonal birth of lambs, a key event in sheep husbandry."
+  },
+  {
+    "word": "shearing",
+    "definition": "Removing the fleece from sheep using hand clippers or machine blades."
+  },
+  {
+    "word": "fleece",
+    "definition": "Woolly coat of a sheep shorn for textile production."
+  },
+  {
+    "word": "porcine",
+    "definition": "Relating to pigs or swine raised for pork and lard."
+  },
+  {
+    "word": "farrow",
+    "definition": "To give birth to piglets in swine husbandry."
+  },
+  {
+    "word": "piglet",
+    "definition": "Young pig, especially one still nursing or recently weaned."
+  },
+  {
+    "word": "weaning",
+    "definition": "Gradually separating young livestock from their mothers' milk."
+  },
+  {
+    "word": "poultry",
+    "definition": "Domesticated birds such as chickens, turkeys, and ducks raised for meat or eggs."
+  },
+  {
+    "word": "broiler",
+    "definition": "Young chicken raised specifically for tender meat production."
+  },
+  {
+    "word": "pullet",
+    "definition": "Young female chicken before she begins laying eggs."
+  },
+  {
+    "word": "hatchery",
+    "definition": "Facility where eggs are incubated and chicks are hatched."
+  },
+  {
+    "word": "incubation",
+    "definition": "Maintaining eggs under controlled warmth and humidity until hatching."
+  },
+  {
+    "word": "brooding",
+    "definition": "Providing warmth and shelter for newly hatched chicks or young piglets."
+  },
+  {
+    "word": "dairy",
+    "definition": "Branch of farming concerned with milk production and processing."
+  },
+  {
+    "word": "milking",
+    "definition": "Extracting milk from dairy cows, goats, or sheep by hand or machine."
+  },
+  {
+    "word": "lactation",
+    "definition": "Period during which a female mammal produces milk after giving birth."
+  },
+  {
+    "word": "butterfat",
+    "definition": "Fat component of milk used to grade dairy quality and make butter."
+  },
+  {
+    "word": "pasteurize",
+    "definition": "To heat milk to kill harmful microbes and extend its shelf life."
+  },
+  {
+    "word": "forage",
+    "definition": "Vegetative feed such as grass, hay, or silage eaten by grazing animals."
+  },
+  {
+    "word": "pasture",
+    "definition": "Field of grasses or legumes grazed directly by livestock."
+  },
+  {
+    "word": "grazing",
+    "definition": "Animals feeding on growing forage in a field or rangeland."
+  },
+  {
+    "word": "rangeland",
+    "definition": "Extensive unfenced grassland used for extensive livestock grazing."
+  },
+  {
+    "word": "haymaking",
+    "definition": "Cutting, drying, and storing forage grass as hay for winter feed."
+  },
+  {
+    "word": "silage",
+    "definition": "Fermented green forage preserved in a silo or bale for animal feed."
+  },
+  {
+    "word": "fodder",
+    "definition": "Coarse feed such as hay, straw, or cornstalks given to livestock."
+  },
+  {
+    "word": "baling",
+    "definition": "Compressing dried hay or straw into bound packages for storage."
+  },
+  {
+    "word": "feedlot",
+    "definition": "Enclosed facility where cattle are fattened on concentrated feed before slaughter."
+  },
+  {
+    "word": "ranching",
+    "definition": "Raising cattle or sheep on large open ranges."
+  },
+  {
+    "word": "husbandry",
+    "definition": "Practice of breeding, feeding, and caring for farm animals."
+  },
+  {
+    "word": "vaccinate",
+    "definition": "To administer a vaccine protecting livestock against infectious disease."
+  },
+  {
+    "word": "dehorning",
+    "definition": "Removal of horns from cattle to reduce injuries to handlers and herd mates."
+  },
+  {
+    "word": "branding",
+    "definition": "Marking livestock with a heated iron or ear tag for identification."
+  },
+  {
+    "word": "slaughter",
+    "definition": "Killing livestock for meat under regulated hygienic conditions."
+  },
+  {
+    "word": "harvest",
+    "definition": "Gathering mature crops from the field for storage, processing, or sale."
+  },
+  {
+    "word": "reaping",
+    "definition": "Cutting mature grain crops or forage close to the ground."
+  },
+  {
+    "word": "threshing",
+    "definition": "Separating grain kernels from heads, pods, or husks after cutting."
+  },
+  {
+    "word": "winnowing",
+    "definition": "Using wind or air to blow light chaff away from threshed grain."
+  },
+  {
+    "word": "combine",
+    "definition": "Harvesting machine that reaps, threshes, and cleans grain in one pass."
+  },
+  {
+    "word": "tractor",
+    "definition": "Powerful farm vehicle pulling implements and supplying hydraulic power."
+  },
+  {
+    "word": "harrow",
+    "definition": "Implement with teeth or disks that breaks clods and smooths soil."
+  },
+  {
+    "word": "cultivator",
+    "definition": "Implement with tines or blades used to loosen soil and uproot weeds."
+  },
+  {
+    "word": "agronomy",
+    "definition": "Science of crop production and soil management for sustainable yields."
+  }
+]

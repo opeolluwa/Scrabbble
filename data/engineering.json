@@ -1,0 +1,802 @@
+[
+  {
+    "word": "torque",
+    "definition": "Rotational force that tends to cause an object to rotate about an axis."
+  },
+  {
+    "word": "moment",
+    "definition": "Rotational effect of a force measured as force multiplied by perpendicular distance."
+  },
+  {
+    "word": "inertia",
+    "definition": "Resistance of a body to changes in its linear or rotational state of motion."
+  },
+  {
+    "word": "momentum",
+    "definition": "Product of a body's mass and velocity describing quantity of translational motion."
+  },
+  {
+    "word": "impulse",
+    "definition": "Integral of force over time that produces a change in linear momentum."
+  },
+  {
+    "word": "friction",
+    "definition": "Resistive force opposing relative motion between contacting surfaces."
+  },
+  {
+    "word": "traction",
+    "definition": "Adhesive friction between a wheel or track and a surface enabling grip."
+  },
+  {
+    "word": "kinematics",
+    "definition": "Branch of mechanics describing motion without considering its causes or forces."
+  },
+  {
+    "word": "dynamics",
+    "definition": "Branch of mechanics studying forces and their effects on motion."
+  },
+  {
+    "word": "statics",
+    "definition": "Branch of mechanics analyzing forces on bodies at rest or in equilibrium."
+  },
+  {
+    "word": "equilibrium",
+    "definition": "State in which all net forces and moments acting on a body vanish."
+  },
+  {
+    "word": "centroid",
+    "definition": "Geometric center of a plane area or solid volume used in moment calculations."
+  },
+  {
+    "word": "resultant",
+    "definition": "Single force or moment equivalent to a system of applied forces."
+  },
+  {
+    "word": "couple",
+    "definition": "Pair of equal parallel forces acting in opposite directions producing pure rotation."
+  },
+  {
+    "word": "truss",
+    "definition": "Framework of straight members connected at joints to carry structural loads."
+  },
+  {
+    "word": "vibration",
+    "definition": "Oscillatory motion of a mechanical system about an equilibrium position."
+  },
+  {
+    "word": "resonance",
+    "definition": "Large-amplitude oscillation occurring when excitation frequency matches natural frequency."
+  },
+  {
+    "word": "damping",
+    "definition": "Dissipation of vibrational energy that reduces oscillation amplitude over time."
+  },
+  {
+    "word": "oscillation",
+    "definition": "Repeated back-and-forth motion of a body or system about an equilibrium position."
+  },
+  {
+    "word": "pendulum",
+    "definition": "Mass suspended from a pivot that swings periodically under gravity."
+  },
+  {
+    "word": "stress",
+    "definition": "Internal force per unit area developed within a material under external loading."
+  },
+  {
+    "word": "strain",
+    "definition": "Relative deformation of a material expressed as change in length per original length."
+  },
+  {
+    "word": "elasticity",
+    "definition": "Property of a material to recover its original shape after removing load."
+  },
+  {
+    "word": "plasticity",
+    "definition": "Property of a material to undergo permanent deformation without rupture."
+  },
+  {
+    "word": "ductility",
+    "definition": "Ability of a material to deform plastically under tensile stress without fracturing."
+  },
+  {
+    "word": "brittleness",
+    "definition": "Tendency of a material to fracture with little or no plastic deformation."
+  },
+  {
+    "word": "toughness",
+    "definition": "Ability of a material to absorb energy before fracturing."
+  },
+  {
+    "word": "hardness",
+    "definition": "Resistance of a material surface to indentation, scratching, or abrasion."
+  },
+  {
+    "word": "fatigue",
+    "definition": "Progressive structural damage caused by repeated cyclic loading below ultimate strength."
+  },
+  {
+    "word": "creep",
+    "definition": "Time-dependent permanent deformation of a material under sustained constant stress."
+  },
+  {
+    "word": "alloy",
+    "definition": "Metallic substance composed of two or more elements combined to improve properties."
+  },
+  {
+    "word": "grain",
+    "definition": "Individual crystallite within a polycrystalline metal or ceramic microstructure."
+  },
+  {
+    "word": "phase",
+    "definition": "Physically and chemically uniform region within a material system."
+  },
+  {
+    "word": "ferrite",
+    "definition": "Iron-rich crystalline phase in steel having a body-centered cubic structure."
+  },
+  {
+    "word": "austenite",
+    "definition": "Face-centered cubic phase of iron or steel stable at elevated temperatures."
+  },
+  {
+    "word": "martensite",
+    "definition": "Hard supersaturated microstructure formed in steel by rapid quenching."
+  },
+  {
+    "word": "tempering",
+    "definition": "Heat treatment reheating quenched steel below critical temperature to reduce brittleness."
+  },
+  {
+    "word": "annealing",
+    "definition": "Heat treatment using heating and slow cooling to soften metal and relieve stress."
+  },
+  {
+    "word": "quenching",
+    "definition": "Rapid cooling of heated metal to lock in a hardened microstructure."
+  },
+  {
+    "word": "sintering",
+    "definition": "Process compacting and heating powdered material below melting point to bond particles."
+  },
+  {
+    "word": "composite",
+    "definition": "Engineered material combining two or more constituents with distinct physical properties."
+  },
+  {
+    "word": "polymer",
+    "definition": "Macromolecule built from repeating structural units linked by covalent bonds."
+  },
+  {
+    "word": "ceramic",
+    "definition": "Inorganic nonmetallic solid typically hard, brittle, and heat-resistant."
+  },
+  {
+    "word": "corrosion",
+    "definition": "Electrochemical or chemical deterioration of a material through environmental reaction."
+  },
+  {
+    "word": "oxidation",
+    "definition": "Chemical reaction combining a material with oxygen, often forming metal oxides."
+  },
+  {
+    "word": "conductivity",
+    "definition": "Material property measuring ability to conduct heat or electric current."
+  },
+  {
+    "word": "diffusivity",
+    "definition": "Transport property describing rate of mass diffusion through a medium."
+  },
+  {
+    "word": "porosity",
+    "definition": "Fraction of void space within a solid material relative to its total volume."
+  },
+  {
+    "word": "isotropy",
+    "definition": "Material property of having identical mechanical characteristics in all directions."
+  },
+  {
+    "word": "anisotropy",
+    "definition": "Material property of having direction-dependent mechanical or physical characteristics."
+  },
+  {
+    "word": "enthalpy",
+    "definition": "Thermodynamic property equal to internal energy plus pressure times volume."
+  },
+  {
+    "word": "entropy",
+    "definition": "Measure of thermodynamic disorder or energy unavailable for useful work."
+  },
+  {
+    "word": "isentropic",
+    "definition": "Describing a thermodynamic process occurring at constant entropy."
+  },
+  {
+    "word": "isothermal",
+    "definition": "Describing a thermodynamic process occurring at constant temperature."
+  },
+  {
+    "word": "adiabatic",
+    "definition": "Describing a thermodynamic process with no heat transfer between system and surroundings."
+  },
+  {
+    "word": "isobaric",
+    "definition": "Describing a thermodynamic process occurring at constant pressure."
+  },
+  {
+    "word": "isochoric",
+    "definition": "Describing a thermodynamic process occurring at constant volume."
+  },
+  {
+    "word": "exothermic",
+    "definition": "Describing a reaction or process that releases heat to its surroundings."
+  },
+  {
+    "word": "endothermic",
+    "definition": "Describing a reaction or process that absorbs heat from its surroundings."
+  },
+  {
+    "word": "calorimeter",
+    "definition": "Instrument used to measure heat absorbed or released during physical or chemical changes."
+  },
+  {
+    "word": "conduction",
+    "definition": "Heat transfer through direct molecular contact without bulk movement of matter."
+  },
+  {
+    "word": "convection",
+    "definition": "Heat transfer driven by bulk motion of a fluid relative to a surface."
+  },
+  {
+    "word": "radiation",
+    "definition": "Transfer of thermal energy through electromagnetic waves without requiring a medium."
+  },
+  {
+    "word": "emissivity",
+    "definition": "Ratio of thermal radiation emitted by a surface to that emitted by a blackbody."
+  },
+  {
+    "word": "boiler",
+    "definition": "Pressurized vessel in which water is heated to generate steam."
+  },
+  {
+    "word": "turbine",
+    "definition": "Rotating machine that converts fluid energy into mechanical shaft work."
+  },
+  {
+    "word": "compressor",
+    "definition": "Mechanical device that increases gas pressure by reducing its volume."
+  },
+  {
+    "word": "condenser",
+    "definition": "Heat exchanger that removes latent heat to convert vapor into liquid."
+  },
+  {
+    "word": "evaporator",
+    "definition": "Heat exchanger component where liquid absorbs heat and changes into vapor."
+  },
+  {
+    "word": "superheat",
+    "definition": "Condition in which vapor is heated above its saturation temperature at a given pressure."
+  },
+  {
+    "word": "viscosity",
+    "definition": "Measure of a fluid's internal resistance to shear or flow."
+  },
+  {
+    "word": "laminar",
+    "definition": "Describing smooth fluid flow in orderly parallel layers with minimal mixing."
+  },
+  {
+    "word": "turbulent",
+    "definition": "Describing fluid flow characterized by chaotic eddies and irregular velocity fluctuations."
+  },
+  {
+    "word": "cavitation",
+    "definition": "Formation and collapse of vapor bubbles in a liquid caused by pressure changes."
+  },
+  {
+    "word": "buoyancy",
+    "definition": "Upward force exerted by a fluid opposing weight of an immersed body."
+  },
+  {
+    "word": "hydrostatic",
+    "definition": "Relating to fluids at rest and pressures they exert."
+  },
+  {
+    "word": "hydrodynamic",
+    "definition": "Relating to forces and motion of fluids in motion."
+  },
+  {
+    "word": "streamline",
+    "definition": "Line everywhere tangent to local fluid velocity at a particular instant in time."
+  },
+  {
+    "word": "manometer",
+    "definition": "Instrument that measures fluid pressure using differences in liquid column height."
+  },
+  {
+    "word": "nozzle",
+    "definition": "Converging duct designed to accelerate fluid flow and direct its jet."
+  },
+  {
+    "word": "hydraulic",
+    "definition": "Relating to power or control transmitted through pressurized liquid."
+  },
+  {
+    "word": "actuator",
+    "definition": "Device converting hydraulic, pneumatic, or electrical energy into mechanical motion."
+  },
+  {
+    "word": "cylinder",
+    "definition": "Hydraulic actuator component housing a piston that converts pressure into linear force."
+  },
+  {
+    "word": "valve",
+    "definition": "Mechanical device controlling flow rate, pressure, or direction of a fluid."
+  },
+  {
+    "word": "impeller",
+    "definition": "Rotating rotor with vanes that imparts kinetic energy to fluid in pumps or compressors."
+  },
+  {
+    "word": "reservoir",
+    "definition": "Storage tank holding hydraulic fluid for a hydraulic power system."
+  },
+  {
+    "word": "accumulator",
+    "definition": "Pressure vessel storing hydraulic energy by compressing gas or a spring."
+  },
+  {
+    "word": "restrictor",
+    "definition": "Flow-control element that limits fluid flow and creates a pressure drop."
+  },
+  {
+    "word": "manifold",
+    "definition": "Block or pipe assembly distributing pressurized fluid between valves and actuators."
+  },
+  {
+    "word": "seepage",
+    "definition": "Slow leakage or percolation of liquid through soil, rock, or small openings."
+  },
+  {
+    "word": "voltage",
+    "definition": "Electric potential difference between two points measured in volts."
+  },
+  {
+    "word": "current",
+    "definition": "Flow of electric charge through a conductor or circuit."
+  },
+  {
+    "word": "resistance",
+    "definition": "Opposition of a material or component to the flow of electric current."
+  },
+  {
+    "word": "impedance",
+    "definition": "Total opposition a circuit presents to alternating current, including resistance and reactance."
+  },
+  {
+    "word": "capacitance",
+    "definition": "Ability of a component or conductor to store electric charge per unit voltage."
+  },
+  {
+    "word": "inductance",
+    "definition": "Property of a conductor by which changing current induces electromotive force."
+  },
+  {
+    "word": "reactance",
+    "definition": "Opposition of capacitance or inductance to alternating current without power dissipation."
+  },
+  {
+    "word": "admittance",
+    "definition": "Measure of how easily alternating current flows through a circuit, reciprocal of impedance."
+  },
+  {
+    "word": "conductance",
+    "definition": "Measure of a component's ability to conduct electric current, reciprocal of resistance."
+  },
+  {
+    "word": "circuit",
+    "definition": "Closed conducting path through which electric current can flow."
+  },
+  {
+    "word": "resistor",
+    "definition": "Passive component that limits current flow by providing specified electrical resistance."
+  },
+  {
+    "word": "capacitor",
+    "definition": "Passive component that stores electrical energy in an electric field between conductors."
+  },
+  {
+    "word": "inductor",
+    "definition": "Passive coil component that stores energy in a magnetic field when current flows."
+  },
+  {
+    "word": "diode",
+    "definition": "Semiconductor device allowing current to flow primarily in one direction."
+  },
+  {
+    "word": "transistor",
+    "definition": "Semiconductor device used to amplify or switch electronic signals and power."
+  },
+  {
+    "word": "thyristor",
+    "definition": "Semiconductor switch that remains conducting after trigger removal until current drops below holding value."
+  },
+  {
+    "word": "amplifier",
+    "definition": "Circuit or device that increases power, voltage, or current of a signal."
+  },
+  {
+    "word": "oscillator",
+    "definition": "Circuit generating a periodic waveform from a direct current supply."
+  },
+  {
+    "word": "rectifier",
+    "definition": "Circuit converting alternating current into unidirectional or direct current."
+  },
+  {
+    "word": "varistor",
+    "definition": "Passive electronic component with nonlinear resistance used to protect circuits against voltage surges."
+  },
+  {
+    "word": "magnetic",
+    "definition": "Relating to magnetic fields or forces exerted by magnets and electric currents."
+  },
+  {
+    "word": "magnetism",
+    "definition": "Physical phenomenon producing magnetic fields and forces between moving charges or magnets."
+  },
+  {
+    "word": "solenoid",
+    "definition": "Helical coil of wire producing a magnetic field when carrying electric current."
+  },
+  {
+    "word": "electromagnet",
+    "definition": "Magnet consisting of a core magnetized by electric current flowing through a coil."
+  },
+  {
+    "word": "reluctance",
+    "definition": "Property of a magnetic circuit opposing the passage of magnetic flux."
+  },
+  {
+    "word": "permeability",
+    "definition": "Measure of how easily a material supports formation of a magnetic field."
+  },
+  {
+    "word": "permittivity",
+    "definition": "Measure of how an electric field affects and is affected by a dielectric medium."
+  },
+  {
+    "word": "induction",
+    "definition": "Generation of electromotive force or current by a changing magnetic field."
+  },
+  {
+    "word": "hysteresis",
+    "definition": "Dependence of magnetization on prior magnetic history, producing a lagging loop response."
+  },
+  {
+    "word": "transformer",
+    "definition": "Device transferring electrical energy between circuits through electromagnetic induction while changing voltage."
+  },
+  {
+    "word": "sampling",
+    "definition": "Process of measuring a continuous signal at discrete time intervals."
+  },
+  {
+    "word": "quantization",
+    "definition": "Process of mapping continuous signal amplitudes to discrete finite levels."
+  },
+  {
+    "word": "aliasing",
+    "definition": "Distortion occurring when sampled signals become indistinguishable because sampling rate is too low."
+  },
+  {
+    "word": "convolution",
+    "definition": "Mathematical operation combining two functions to express how one modifies the other."
+  },
+  {
+    "word": "spectrum",
+    "definition": "Distribution of signal amplitudes or power across frequencies."
+  },
+  {
+    "word": "bandwidth",
+    "definition": "Range of frequencies over which a signal is transmitted or a system operates."
+  },
+  {
+    "word": "modulation",
+    "definition": "Process of varying a carrier signal property to encode information for transmission."
+  },
+  {
+    "word": "demodulation",
+    "definition": "Process of extracting original information from a modulated carrier signal."
+  },
+  {
+    "word": "filtering",
+    "definition": "Process of selectively removing or attenuating unwanted frequency components from a signal."
+  },
+  {
+    "word": "attenuation",
+    "definition": "Reduction in signal amplitude or power as it passes through a medium or component."
+  },
+  {
+    "word": "feedback",
+    "definition": "Return of a portion of system output to influence its input or control action."
+  },
+  {
+    "word": "controller",
+    "definition": "Device or algorithm computing control actions to maintain desired system behavior."
+  },
+  {
+    "word": "transducer",
+    "definition": "Device converting energy from one physical form into another for measurement or control."
+  },
+  {
+    "word": "sensor",
+    "definition": "Device detecting a physical quantity and converting it into a measurable signal."
+  },
+  {
+    "word": "setpoint",
+    "definition": "Desired target value maintained for a controlled process variable."
+  },
+  {
+    "word": "overshoot",
+    "definition": "Extent to which a control system response exceeds its final steady-state value."
+  },
+  {
+    "word": "stability",
+    "definition": "Property of a control system returning to equilibrium after removal of a disturbance."
+  },
+  {
+    "word": "regulator",
+    "definition": "Feedback controller maintaining a process variable at a constant desired value despite disturbances."
+  },
+  {
+    "word": "servo",
+    "definition": "Motor actuator using feedback to precisely control angular or linear position."
+  },
+  {
+    "word": "derivative",
+    "definition": "Control action responding to rate of change of error to anticipate future deviations."
+  },
+  {
+    "word": "girder",
+    "definition": "Large horizontal structural beam supporting concentrated loads in bridges or buildings."
+  },
+  {
+    "word": "column",
+    "definition": "Vertical structural member designed primarily to carry compressive axial loads."
+  },
+  {
+    "word": "joist",
+    "definition": "Horizontal structural member spanning between beams or walls to support floors or ceilings."
+  },
+  {
+    "word": "buttress",
+    "definition": "Masonry or concrete projection supporting or reinforcing a wall against lateral thrust."
+  },
+  {
+    "word": "footing",
+    "definition": "Lower part of a foundation transmitting structural loads into underlying soil or rock."
+  },
+  {
+    "word": "foundation",
+    "definition": "Structural element transferring building or structure loads to the underlying ground."
+  },
+  {
+    "word": "concrete",
+    "definition": "Composite construction material made of aggregate bonded together by hardened cement paste."
+  },
+  {
+    "word": "rebar",
+    "definition": "Steel bar embedded in concrete to provide tensile strength and ductility."
+  },
+  {
+    "word": "masonry",
+    "definition": "Construction of structures from individual units of brick, stone, or block bonded with mortar."
+  },
+  {
+    "word": "mortar",
+    "definition": "Plastic mixture of cement or lime, sand, and water used to bond masonry units."
+  },
+  {
+    "word": "surveying",
+    "definition": "Science and practice of measuring relative positions on Earth's surface for mapping or construction."
+  },
+  {
+    "word": "leveling",
+    "definition": "Surveying procedure determining elevation differences between points on Earth's surface."
+  },
+  {
+    "word": "benchmark",
+    "definition": "Permanent reference point of known elevation used as a datum in surveying."
+  },
+  {
+    "word": "traverse",
+    "definition": "Surveying method establishing positions of points along connected measured lines and angles."
+  },
+  {
+    "word": "azimuth",
+    "definition": "Horizontal angle measured clockwise from north to a survey line or direction."
+  },
+  {
+    "word": "theodolite",
+    "definition": "Precision optical instrument measuring horizontal and vertical angles in surveying."
+  },
+  {
+    "word": "contour",
+    "definition": "Line on a map connecting points of equal elevation above a reference datum."
+  },
+  {
+    "word": "topographic",
+    "definition": "Relating to detailed mapping of surface features and elevation relief of terrain."
+  },
+  {
+    "word": "geodetic",
+    "definition": "Relating to measurements and calculations concerning Earth's shape and precise positions."
+  },
+  {
+    "word": "settlement",
+    "definition": "Downward movement of ground or structure foundation due to soil compression under load."
+  },
+  {
+    "word": "tolerance",
+    "definition": "Permissible limit of variation in a physical dimension or measured quantity."
+  },
+  {
+    "word": "clearance",
+    "definition": "Intentional space or gap between mating parts, especially between hole and shaft."
+  },
+  {
+    "word": "interference",
+    "definition": "Condition in a press or shrink fit where shaft diameter exceeds mating hole diameter."
+  },
+  {
+    "word": "datum",
+    "definition": "Theoretical exact point, axis, or plane used as reference for geometric dimensioning."
+  },
+  {
+    "word": "runout",
+    "definition": "Deviation of a rotating part surface from true circular or axial alignment."
+  },
+  {
+    "word": "flatness",
+    "definition": "Geometric tolerance specifying how closely a surface approximates an ideal plane."
+  },
+  {
+    "word": "concentricity",
+    "definition": "Geometric condition in which two or more cylindrical features share a common axis."
+  },
+  {
+    "word": "cylindricity",
+    "definition": "Geometric tolerance specifying closeness of a cylindrical surface to an ideal cylinder."
+  },
+  {
+    "word": "micrometer",
+    "definition": "Precision measuring instrument using a calibrated screw to gauge small dimensions accurately."
+  },
+  {
+    "word": "caliper",
+    "definition": "Measuring instrument with two adjustable legs used to gauge distances or diameters."
+  },
+  {
+    "word": "casting",
+    "definition": "Manufacturing process pouring molten metal into a mold to solidify into shape."
+  },
+  {
+    "word": "forging",
+    "definition": "Metalworking process shaping metal using localized compressive forces from hammering or pressing."
+  },
+  {
+    "word": "extrusion",
+    "definition": "Manufacturing process forcing material through a shaped die to create continuous cross sections."
+  },
+  {
+    "word": "stamping",
+    "definition": "Manufacturing process pressing flat sheet metal into desired shapes using dies."
+  },
+  {
+    "word": "molding",
+    "definition": "Shaping a pliable or molten material within a rigid frame or cavity."
+  },
+  {
+    "word": "brazing",
+    "definition": "Joining metal parts by flowing molten filler alloy into joints below base metal melting point."
+  },
+  {
+    "word": "grinding",
+    "definition": "Abrasive machining process removing material using a rotating wheel covered with hard particles."
+  },
+  {
+    "word": "polishing",
+    "definition": "Finishing process producing smooth reflective surfaces by abrasive rubbing or chemical action."
+  },
+  {
+    "word": "anodizing",
+    "definition": "Electrochemical process forming a protective oxide layer on the surface of metal parts."
+  },
+  {
+    "word": "galvanizing",
+    "definition": "Coating steel or iron with a layer of zinc to protect against corrosion."
+  },
+  {
+    "word": "turning",
+    "definition": "Lathe machining operation removing material by rotating workpiece against a cutting tool."
+  },
+  {
+    "word": "milling",
+    "definition": "Machining process removing material with a rotating multipoint cutter."
+  },
+  {
+    "word": "drilling",
+    "definition": "Machining process cutting cylindrical holes into solid workpieces using rotating drill bits."
+  },
+  {
+    "word": "boring",
+    "definition": "Machining operation enlarging or finishing an existing hole with a single-point cutting tool."
+  },
+  {
+    "word": "broaching",
+    "definition": "Machining process removing material with a toothed tool pulled or pushed across workpiece."
+  },
+  {
+    "word": "reaming",
+    "definition": "Precision machining operation enlarging and finishing existing holes to accurate diameters."
+  },
+  {
+    "word": "tapping",
+    "definition": "Cutting internal screw threads inside a predrilled hole using a threaded tool."
+  },
+  {
+    "word": "welding",
+    "definition": "Joining materials permanently by melting their interface, often with added filler metal."
+  },
+  {
+    "word": "soldering",
+    "definition": "Joining electrical or metal parts with melted low-temperature filler alloy applied to the joint."
+  },
+  {
+    "word": "riveting",
+    "definition": "Permanent mechanical fastening process joining plates using metal pins with formed heads."
+  },
+  {
+    "word": "gearing",
+    "definition": "Arrangement of meshing gears designed to transmit motion and torque between shafts."
+  },
+  {
+    "word": "pinion",
+    "definition": "Smaller of two meshing gears in a gear pair."
+  },
+  {
+    "word": "sprocket",
+    "definition": "Toothed wheel engaging a roller chain or track to transmit rotary motion."
+  },
+  {
+    "word": "backlash",
+    "definition": "Clearance or play between mating gear teeth measured along pitch circle."
+  },
+  {
+    "word": "module",
+    "definition": "Metric gear tooth sizing parameter equal to pitch diameter divided by number of teeth."
+  },
+  {
+    "word": "pitch",
+    "definition": "Distance along pitch circle from a point on one gear tooth to corresponding point on next."
+  },
+  {
+    "word": "camshaft",
+    "definition": "Shaft fitted with cams that convert rotational motion into timed reciprocating follower motion."
+  },
+  {
+    "word": "follower",
+    "definition": "Machine element constrained to move in response to motion of a cam or linkage."
+  },
+  {
+    "word": "linkage",
+    "definition": "Assembly of rigid bodies connected by joints to transmit motion or force."
+  },
+  {
+    "word": "differential",
+    "definition": "Gear mechanism allowing driven shafts to rotate at different speeds while transmitting torque."
+  }
+]

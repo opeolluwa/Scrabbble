@@ -1,0 +1,802 @@
+[
+  {
+    "word": "sprint",
+    "definition": "Short-distance race run at maximum speed over a brief duration."
+  },
+  {
+    "word": "hurdles",
+    "definition": "Track event in which runners jump over a series of fixed barriers."
+  },
+  {
+    "word": "relay",
+    "definition": "Track race in which team members run successive legs and pass a baton."
+  },
+  {
+    "word": "baton",
+    "definition": "Short cylindrical tube passed between runners during a relay race."
+  },
+  {
+    "word": "decathlon",
+    "definition": "Combined track and field competition of ten events spread over two days."
+  },
+  {
+    "word": "heptathlon",
+    "definition": "Combined athletics competition of seven events for women over two days."
+  },
+  {
+    "word": "pentathlon",
+    "definition": "Combined athletics competition consisting of five different events."
+  },
+  {
+    "word": "steeplechase",
+    "definition": "Long-distance track race that includes barriers and a water jump."
+  },
+  {
+    "word": "marathon",
+    "definition": "Long-distance running race traditionally covering 42.195 kilometers."
+  },
+  {
+    "word": "fartlek",
+    "definition": "Training method combining continuous running with unstructured intervals of faster pace."
+  },
+  {
+    "word": "stride",
+    "definition": "Single complete cycle of leg movement in running, walking, or jumping."
+  },
+  {
+    "word": "turnover",
+    "definition": "Rate of leg cycling or foot turnover maintained in sprinting and distance running."
+  },
+  {
+    "word": "stagger",
+    "definition": "Staggered starting positions assigned to runners in lane races to equalize bend distances."
+  },
+  {
+    "word": "straightaway",
+    "definition": "Final straight section of a running track leading directly to the finish line."
+  },
+  {
+    "word": "approach",
+    "definition": "Run-up phase of a jump or throw leading into takeoff or release."
+  },
+  {
+    "word": "takeoff",
+    "definition": "Moment and action of leaving the ground in a jump or vault."
+  },
+  {
+    "word": "landing",
+    "definition": "Final phase of a jump or vault when the athlete contacts the landing surface."
+  },
+  {
+    "word": "straddle",
+    "definition": "High jump technique in which the jumper crosses the bar face down with legs straddling it."
+  },
+  {
+    "word": "scissors",
+    "definition": "Basic high jump technique in which the jumper clears the bar upright with a scissoring leg action."
+  },
+  {
+    "word": "fosbury",
+    "definition": "Back-first high jump technique involving arching the back over the crossbar."
+  },
+  {
+    "word": "crossbar",
+    "definition": "Horizontal bar that high jumpers and pole vaulters attempt to clear without dislodging."
+  },
+  {
+    "word": "runway",
+    "definition": "Strip along which a jumper, vaulter, or thrower sprints before takeoff or release."
+  },
+  {
+    "word": "discus",
+    "definition": "Heavy circular throwing implement, or the field event in which it is thrown for distance."
+  },
+  {
+    "word": "javelin",
+    "definition": "Light spear-like implement thrown for distance in a track and field event."
+  },
+  {
+    "word": "hammer",
+    "definition": "Athletics throwing event using a heavy metal ball attached to a wire handle swung and released."
+  },
+  {
+    "word": "glide",
+    "definition": "Shot put technique in which the thrower slides backward across the circle before releasing."
+  },
+  {
+    "word": "offside",
+    "definition": "Infringement where an attacking player is nearer the opponents goal line than permitted."
+  },
+  {
+    "word": "dribbling",
+    "definition": "Moving the ball past defenders with repeated close touches while maintaining control."
+  },
+  {
+    "word": "volley",
+    "definition": "Kicking or striking a ball before it touches the ground after bouncing."
+  },
+  {
+    "word": "header",
+    "definition": "Technique of striking a soccer ball with the forehead to pass, shoot, or clear it."
+  },
+  {
+    "word": "tackle",
+    "definition": "Attempt to dispossess an opponent of the ball or bring a ball carrier to the ground."
+  },
+  {
+    "word": "handball",
+    "definition": "Soccer offense of deliberately handling the ball with a hand or arm, punished by a free kick."
+  },
+  {
+    "word": "corner",
+    "definition": "Kick awarded from the corner arc when a soccer ball crosses the goal line off a defender."
+  },
+  {
+    "word": "clearance",
+    "definition": "Kick or defensive action sending the ball away from the immediate danger area of a team."
+  },
+  {
+    "word": "dribble",
+    "definition": "Bouncing a basketball continuously with one hand while moving or standing to maintain possession."
+  },
+  {
+    "word": "layup",
+    "definition": "Close-range basketball shot taken by laying the ball gently off the backboard into the hoop."
+  },
+  {
+    "word": "dunking",
+    "definition": "Scoring a basketball by forcefully thrusting or throwing it downward through the hoop."
+  },
+  {
+    "word": "rebound",
+    "definition": "Gaining possession of a basketball after a missed field goal or free throw."
+  },
+  {
+    "word": "assist",
+    "definition": "Pass to a teammate that directly leads to a made basket."
+  },
+  {
+    "word": "block",
+    "definition": "Defensive deflection of an opposing shot attempt to prevent it from scoring."
+  },
+  {
+    "word": "screen",
+    "definition": "Offensive tactic in which a stationary player blocks the path of a defender to free a teammate."
+  },
+  {
+    "word": "pivot",
+    "definition": "Footwork in basketball of keeping one foot planted while rotating the body and other foot."
+  },
+  {
+    "word": "crossover",
+    "definition": "Dribbling move rapidly switching the ball between hands to evade a basketball defender."
+  },
+  {
+    "word": "palming",
+    "definition": "Illegal basketball dribble in which the hand comes under the ball and momentarily carries it."
+  },
+  {
+    "word": "traveling",
+    "definition": "Basketball violation of moving the feet without dribbling in a manner prohibited by the rules."
+  },
+  {
+    "word": "backcourt",
+    "definition": "Half of a basketball court farthest from the basket a team is attacking."
+  },
+  {
+    "word": "serve",
+    "definition": "Stroke used to put the ball into play at the beginning of each point in tennis or volleyball."
+  },
+  {
+    "word": "fault",
+    "definition": "Tennis serve that lands outside the designated service box or fails to clear the net."
+  },
+  {
+    "word": "topspin",
+    "definition": "Forward rotation imparted to a ball so it dips downward faster after crossing the net."
+  },
+  {
+    "word": "backspin",
+    "definition": "Backward rotation imparted to a ball causing it to bounce lower or slow upon landing."
+  },
+  {
+    "word": "sidespin",
+    "definition": "Rotational spin around a vertical axis that causes a struck ball to curve sideways in flight."
+  },
+  {
+    "word": "groundstroke",
+    "definition": "Tennis stroke played after the ball has bounced once, typically a forehand or backhand."
+  },
+  {
+    "word": "forehand",
+    "definition": "Stroke played on the dominant-hand side of the body with the palm facing forward."
+  },
+  {
+    "word": "backhand",
+    "definition": "Stroke played across the body with the back of the hand facing the direction of the swing."
+  },
+  {
+    "word": "smash",
+    "definition": "Forceful overhead stroke in tennis or badminton used to return a high ball decisively."
+  },
+  {
+    "word": "deuce",
+    "definition": "Score of forty-all in a tennis game, requiring two consecutive points to win the game."
+  },
+  {
+    "word": "tiebreak",
+    "definition": "Special game played to decide a tennis set when the score reaches six games all."
+  },
+  {
+    "word": "baseline",
+    "definition": "Line at each end of a tennis court marking the boundary beyond which a rally ball is out."
+  },
+  {
+    "word": "breakpoint",
+    "definition": "Point in tennis on which the receiver can win a game from the serving player."
+  },
+  {
+    "word": "bowler",
+    "definition": "Cricket player who delivers the ball to the batsman from the opposite end of the pitch."
+  },
+  {
+    "word": "wicket",
+    "definition": "Set of three stumps and two bails defended by the batsman, or the dismissal of a batsman."
+  },
+  {
+    "word": "stumps",
+    "definition": "Three upright wooden posts that form part of a wicket in cricket."
+  },
+  {
+    "word": "bails",
+    "definition": "Pair of small wooden crosspieces resting on top of the stumps in cricket."
+  },
+  {
+    "word": "maiden",
+    "definition": "Cricket over in which the bowler concedes no runs to the batting side."
+  },
+  {
+    "word": "innings",
+    "definition": "Period during which one team or individual batsman bats in cricket."
+  },
+  {
+    "word": "boundary",
+    "definition": "Edge of the cricket field, or four or six runs automatically scored when the ball reaches it."
+  },
+  {
+    "word": "sixer",
+    "definition": "Cricket shot that scores six runs by clearing the boundary rope on the full."
+  },
+  {
+    "word": "googly",
+    "definition": "Off-break cricket delivery bowled with a leg-break wrist action to deceive a batsman."
+  },
+  {
+    "word": "yorker",
+    "definition": "Cricket delivery pitched right at the feet of a batsman or at the base of the stumps."
+  },
+  {
+    "word": "bouncer",
+    "definition": "Short-pitched cricket delivery that rebounds high toward the head or shoulders of a batsman."
+  },
+  {
+    "word": "swing",
+    "definition": "Lateral movement of a cricket ball through the air caused by aerodynamics and seam position."
+  },
+  {
+    "word": "crease",
+    "definition": "Line marked on a cricket pitch defining safe ground for the batsman or position for the bowler."
+  },
+  {
+    "word": "wicketkeeper",
+    "definition": "Fielder positioned directly behind the stumps to catch deliveries missed by the batsman."
+  },
+  {
+    "word": "scrum",
+    "definition": "Formation in rugby where opposing forwards pack together and push to contest possession."
+  },
+  {
+    "word": "lineout",
+    "definition": "Method of restarting play in rugby union in which forwards jump to catch a thrown-in ball."
+  },
+  {
+    "word": "hooker",
+    "definition": "Rugby forward in the middle of the front row of a scrum who hooks the ball back with a foot."
+  },
+  {
+    "word": "flanker",
+    "definition": "Rugby forward positioned on either side of the scrum who breaks away quickly to tackle."
+  },
+  {
+    "word": "conversion",
+    "definition": "Kick at goal awarded after a try in rugby, worth additional points if successful."
+  },
+  {
+    "word": "offload",
+    "definition": "Pass made by a tackled rugby ball carrier to a supporting teammate before going to ground."
+  },
+  {
+    "word": "grubber",
+    "definition": "Rugby kick along the ground that bounces erratically, making it hard for defenders to field."
+  },
+  {
+    "word": "touchdown",
+    "definition": "Score in American football achieved by carrying or catching the ball in the opposing end zone."
+  },
+  {
+    "word": "interception",
+    "definition": "Catching or gaining possession of a pass intended for an opponent."
+  },
+  {
+    "word": "pitcher",
+    "definition": "Baseball player who throws the ball toward home plate to begin each play."
+  },
+  {
+    "word": "catcher",
+    "definition": "Baseball fielder positioned behind home plate who catches pitches and directs defense."
+  },
+  {
+    "word": "infield",
+    "definition": "Part of a baseball diamond enclosed by the four bases, or the players defending it."
+  },
+  {
+    "word": "outfield",
+    "definition": "Area of a baseball field beyond the infield, patrolled by three outfielders."
+  },
+  {
+    "word": "shortstop",
+    "definition": "Baseball infielder positioned between second base and third base."
+  },
+  {
+    "word": "strikeout",
+    "definition": "Retirement of a baseball batter after accumulating three strikes in one plate appearance."
+  },
+  {
+    "word": "single",
+    "definition": "Hit in baseball on which the batter reaches first base safely without a fielding error."
+  },
+  {
+    "word": "double",
+    "definition": "Hit in baseball enabling the batter to reach second base safely without a defensive error."
+  },
+  {
+    "word": "triple",
+    "definition": "Hit in baseball on which the batter reaches third base safely without the benefit of an error."
+  },
+  {
+    "word": "steal",
+    "definition": "Advance of a baseball runner to the next base during a pitch without the aid of a hit."
+  },
+  {
+    "word": "sacrifice",
+    "definition": "Baseball play in which a batter intentionally gives up an out to advance a base runner."
+  },
+  {
+    "word": "bullpen",
+    "definition": "Area of a baseball park where relief pitchers warm up, or the group of relief pitchers on a team."
+  },
+  {
+    "word": "dugout",
+    "definition": "Sheltered bench area alongside a baseball field where team members sit when not playing."
+  },
+  {
+    "word": "spike",
+    "definition": "Forceful overhead attack in volleyball directing the ball sharply downward into the opposing court."
+  },
+  {
+    "word": "setter",
+    "definition": "Volleyball player who coordinates the offense by delivering accurate second contacts to spikers."
+  },
+  {
+    "word": "libero",
+    "definition": "Specialized defensive volleyball player who substitutes freely in back row and cannot attack above net height."
+  },
+  {
+    "word": "digging",
+    "definition": "Defensive volleyball technique of receiving and controlling a spiked ball to keep it in play."
+  },
+  {
+    "word": "blocking",
+    "definition": "Volleyball defensive play of jumping near the net with raised arms to intercept an opposing spike."
+  },
+  {
+    "word": "slapshot",
+    "definition": "Powerful hockey shot generated by swinging the stick back high and striking the ice behind the puck."
+  },
+  {
+    "word": "icing",
+    "definition": "Hockey infraction when a team shoots the puck from its own half across the opposing goal line untouched."
+  },
+  {
+    "word": "crosscheck",
+    "definition": "Hockey penalty committed by hitting an opponent with the stick shaft held with both hands."
+  },
+  {
+    "word": "hooking",
+    "definition": "Hockey penalty for impeding an opponent by using the stick to pull or restrain them."
+  },
+  {
+    "word": "slashing",
+    "definition": "Hockey penalty for swinging the stick at an opponent or striking the stick of an opponent illegally."
+  },
+  {
+    "word": "tripping",
+    "definition": "Penalty in hockey or field sports for using a leg or foot to obstruct an opponent causing a fall."
+  },
+  {
+    "word": "faceoff",
+    "definition": "Method of starting or restarting play in hockey by dropping the puck between two opposing players."
+  },
+  {
+    "word": "freestyle",
+    "definition": "Swimming competition style allowing any stroke, most commonly the front crawl."
+  },
+  {
+    "word": "backstroke",
+    "definition": "Swimming stroke performed on the back with alternating arm pulls and a flutter kick."
+  },
+  {
+    "word": "breaststroke",
+    "definition": "Swimming stroke performed face down with symmetrical arm movements and a frog-like kick."
+  },
+  {
+    "word": "butterfly",
+    "definition": "Swimming stroke performed face down with simultaneous overhead arm recovery and a dolphin kick."
+  },
+  {
+    "word": "medley",
+    "definition": "Swimming race in which each leg or swimmer uses a different stroke in a prescribed order."
+  },
+  {
+    "word": "streamline",
+    "definition": "Underwater swimming position with arms extended overhead and hands together to reduce water resistance."
+  },
+  {
+    "word": "dolphin",
+    "definition": "Swimming kicking motion with legs held together moving simultaneously in a wave-like pattern."
+  },
+  {
+    "word": "diving",
+    "definition": "Aquatic sport of leaping from a platform or springboard and performing acrobatic movements before entering water."
+  },
+  {
+    "word": "pommel",
+    "definition": "Leather-covered gymnastics apparatus with two handles used for leg circles and scissors."
+  },
+  {
+    "word": "rings",
+    "definition": "Gymnastics apparatus of two suspended rings on which strength holds and swings are performed."
+  },
+  {
+    "word": "vault",
+    "definition": "Gymnastics apparatus consisting of a padded table over which gymnasts perform acrobatic twists and somersaults."
+  },
+  {
+    "word": "aerial",
+    "definition": "Acrobatic tumbling move similar to a cartwheel performed without the hands touching the ground."
+  },
+  {
+    "word": "handstand",
+    "definition": "Inverted gymnastics balance position supported entirely on the hands with straight arms and vertical legs."
+  },
+  {
+    "word": "cartwheel",
+    "definition": "Sideways rotary movement in which a person supports weight alternately on each hand while legs swing overhead."
+  },
+  {
+    "word": "somersault",
+    "definition": "Acrobatic movement in which the body rolls forward or backward in a complete turn around its axis."
+  },
+  {
+    "word": "layout",
+    "definition": "Body position in diving and gymnastics with the body straight and legs together during a somersault."
+  },
+  {
+    "word": "twist",
+    "definition": "Rotation of a body around its vertical longitudinal axis while airborne in gymnastics or diving."
+  },
+  {
+    "word": "handspring",
+    "definition": "Gymnastics movement springing from feet to hands and back to feet through an inverted arch."
+  },
+  {
+    "word": "dismount",
+    "definition": "Skill or series of movements by which a gymnast leaves an apparatus and lands on the mat."
+  },
+  {
+    "word": "uppercut",
+    "definition": "Boxing punch thrown upward in a rising arc with the palm facing inward toward the body."
+  },
+  {
+    "word": "parry",
+    "definition": "Defensive movement using a quick block or deflection of an opposing punch or weapon attack."
+  },
+  {
+    "word": "clinch",
+    "definition": "Close-range grappling position in boxing or martial arts in which fighters hold each other to limit striking."
+  },
+  {
+    "word": "feint",
+    "definition": "Deceptive movement intended to draw an opponent out of position or conceal the real target of an attack."
+  },
+  {
+    "word": "takedown",
+    "definition": "Wrestling or martial arts technique of bringing a standing opponent to the mat while maintaining control."
+  },
+  {
+    "word": "submission",
+    "definition": "Combat sports hold or technique that forces an opponent to concede defeat, often by tapping out."
+  },
+  {
+    "word": "chokehold",
+    "definition": "Grappling hold restricting blood flow or airflow by pressure on the neck to force submission."
+  },
+  {
+    "word": "armbar",
+    "definition": "Joint lock in grappling that hyperextends the elbow by isolating the arm of an opponent against the hips."
+  },
+  {
+    "word": "guillotine",
+    "definition": "Grappling choke applied from the front around the neck of an opponent with one or both arms."
+  },
+  {
+    "word": "suplex",
+    "definition": "Wrestling throw that lifts an opponent off the ground and arches backward to bring them down on their back."
+  },
+  {
+    "word": "pinfall",
+    "definition": "Wrestling victory achieved by holding both shoulders of an opponent on the mat simultaneously."
+  },
+  {
+    "word": "knockout",
+    "definition": "Boxing victory resulting from rendering an opponent unconscious or unable to continue within the count."
+  },
+  {
+    "word": "footwork",
+    "definition": "Skillful positioning and movement of the feet used in boxing, fencing, and martial arts."
+  },
+  {
+    "word": "riposte",
+    "definition": "Quick return thrust made in fencing immediately after parrying an opposing attack."
+  },
+  {
+    "word": "sabre",
+    "definition": "Light fencing sword with a cutting edge allowing both cutting and thrusting attacks."
+  },
+  {
+    "word": "lunge",
+    "definition": "Forward movement in fencing extending the front leg to close distance and deliver an attack."
+  },
+  {
+    "word": "peloton",
+    "definition": "Main group of riders clustered closely together in a road bicycle race."
+  },
+  {
+    "word": "breakaway",
+    "definition": "Group of cyclists or a single rider that separates from the main field to ride ahead."
+  },
+  {
+    "word": "drafting",
+    "definition": "Technique of riding closely behind another cyclist or vehicle to reduce wind resistance."
+  },
+  {
+    "word": "echelon",
+    "definition": "Diagonal line of cyclists formed to shelter one another from crosswinds on the road."
+  },
+  {
+    "word": "sculling",
+    "definition": "Rowing discipline in which each rower propels the boat with two oars, one in each hand."
+  },
+  {
+    "word": "coxswain",
+    "definition": "Crew member who steers a rowing shell, sets the rhythm, and coordinates the rowers."
+  },
+  {
+    "word": "recovery",
+    "definition": "Phase of the rowing stroke after blade extraction when the rower moves forward to prepare for the next stroke."
+  },
+  {
+    "word": "ergometer",
+    "definition": "Stationary exercise machine measuring work output, widely used for indoor rowing training."
+  },
+  {
+    "word": "bogey",
+    "definition": "Golf score on a hole equal to one stroke over par."
+  },
+  {
+    "word": "eagle",
+    "definition": "Golf score on a hole equal to two strokes under par."
+  },
+  {
+    "word": "birdie",
+    "definition": "Golf score on a hole equal to one stroke under par."
+  },
+  {
+    "word": "albatross",
+    "definition": "Golf score on a hole equal to three strokes under par."
+  },
+  {
+    "word": "handicap",
+    "definition": "Numerical measure of golfing ability used to equalize competition between players of differing skill."
+  },
+  {
+    "word": "putting",
+    "definition": "Golf technique of rolling the ball along the green toward the hole using a flat-faced club."
+  },
+  {
+    "word": "fairway",
+    "definition": "Closely mown area of a golf hole between the teeing ground and the putting green."
+  },
+  {
+    "word": "bunker",
+    "definition": "Sand-filled hazard depression on a golf course from which special playing rules apply."
+  },
+  {
+    "word": "rough",
+    "definition": "Area of longer, thicker grass bordering the fairway on a golf course that penalizes errant shots."
+  },
+  {
+    "word": "divot",
+    "definition": "Piece of turf gouged out of the ground during a golf swing."
+  },
+  {
+    "word": "slice",
+    "definition": "Golf shot that curves sharply from left to right for a right-handed player, usually unintentionally."
+  },
+  {
+    "word": "referee",
+    "definition": "Official responsible for enforcing the rules and controlling a match, such as in football, boxing, or rugby."
+  },
+  {
+    "word": "umpire",
+    "definition": "Official who makes rulings on plays and enforces rules in sports such as cricket, baseball, and tennis."
+  },
+  {
+    "word": "linesman",
+    "definition": "Assistant official in field sports who signals when the ball leaves play and monitors offsides."
+  },
+  {
+    "word": "infraction",
+    "definition": "Violation of a rule in a sport, resulting in a penalty or loss of possession."
+  },
+  {
+    "word": "booking",
+    "definition": "Issuing of a yellow or red card by a referee in soccer to caution or dismiss a player."
+  },
+  {
+    "word": "ejection",
+    "definition": "Formal removal of a player, coach, or manager from a sporting contest by an official."
+  },
+  {
+    "word": "walkover",
+    "definition": "Victory awarded to a competitor when an opponent withdraws, fails to appear, or is disqualified."
+  },
+  {
+    "word": "forfeit",
+    "definition": "Loss of a match by a team due to rule violations, refusal to play, or fielding ineligible players."
+  },
+  {
+    "word": "overtime",
+    "definition": "Additional playing period added to a tied game to determine a winner."
+  },
+  {
+    "word": "plyometrics",
+    "definition": "Training using explosive jumping and hopping exercises to develop muscular power."
+  },
+  {
+    "word": "isometrics",
+    "definition": "Strength training in which muscle tension is generated without change in muscle length or joint angle."
+  },
+  {
+    "word": "isotonic",
+    "definition": "Describing muscle contraction involving a change in muscle length while moving a load."
+  },
+  {
+    "word": "hypertrophy",
+    "definition": "Increase in muscle fiber size resulting from progressive resistance training and recovery."
+  },
+  {
+    "word": "periodization",
+    "definition": "Systematic planning of athletic training into cycles varying volume and intensity to peak for competition."
+  },
+  {
+    "word": "tapering",
+    "definition": "Gradual reduction of training volume and intensity before competition to promote peak performance."
+  },
+  {
+    "word": "overload",
+    "definition": "Training principle of progressively increasing resistance, volume, or intensity to stimulate adaptation."
+  },
+  {
+    "word": "specificity",
+    "definition": "Training principle that adaptations are specific to the movement pattern and energy system trained."
+  },
+  {
+    "word": "aerobic",
+    "definition": "Relating to energy production that uses oxygen to metabolize fuel during prolonged moderate exercise."
+  },
+  {
+    "word": "anaerobic",
+    "definition": "Relating to energy pathways that generate ATP without oxygen during intense short-duration exercise."
+  },
+  {
+    "word": "lactate",
+    "definition": "Compound produced during anaerobic glycolysis whose blood accumulation reflects exercise intensity."
+  },
+  {
+    "word": "endurance",
+    "definition": "Capacity to sustain prolonged physical exertion by resisting fatigue."
+  },
+  {
+    "word": "agility",
+    "definition": "Ability to change body position or direction quickly and efficiently while maintaining control."
+  },
+  {
+    "word": "flexibility",
+    "definition": "Range of motion available at a joint or series of joints without injury to surrounding tissues."
+  },
+  {
+    "word": "mobility",
+    "definition": "Ability of a joint to move actively through its full functional range of motion."
+  },
+  {
+    "word": "proprioception",
+    "definition": "Ability of the body to sense its position, orientation, and movement in space through internal receptors."
+  },
+  {
+    "word": "kinesthetic",
+    "definition": "Relating to the awareness of body movement, position, and muscular effort."
+  },
+  {
+    "word": "torque",
+    "definition": "Rotational force that causes a body segment or object to turn around an axis of rotation."
+  },
+  {
+    "word": "kinematics",
+    "definition": "Branch of biomechanics describing body motion in terms of position, velocity, and acceleration."
+  },
+  {
+    "word": "kinetics",
+    "definition": "Branch of biomechanics studying the forces and torques that cause or result from body movement."
+  },
+  {
+    "word": "biomechanics",
+    "definition": "Application of mechanical principles to the structure and movement of the human body in sport."
+  },
+  {
+    "word": "inertia",
+    "definition": "Resistance of a body or body segment to any change in its state of rest or motion."
+  },
+  {
+    "word": "leverage",
+    "definition": "Mechanical advantage gained by using bone-and-joint lever systems to produce movement."
+  },
+  {
+    "word": "friction",
+    "definition": "Force resisting sliding between footwear and the playing surface, enabling traction."
+  },
+  {
+    "word": "deceleration",
+    "definition": "Rate at which velocity decreases, requiring eccentric muscle braking during sprinting or landing."
+  },
+  {
+    "word": "eccentric",
+    "definition": "Muscle contraction in which the muscle lengthens under tension while controlling an external load."
+  },
+  {
+    "word": "concentric",
+    "definition": "Muscle contraction in which tension overcomes resistance and shortens the muscle to move a load."
+  },
+  {
+    "word": "ballistic",
+    "definition": "Type of stretching using rapid bouncing movements and momentum to extend the range of a joint."
+  },
+  {
+    "word": "warmup",
+    "definition": "Preparatory physical activity raising body temperature to prepare muscles and joints for intense exercise."
+  },
+  {
+    "word": "cooldown",
+    "definition": "Low-intensity exercise and stretching performed after training to return the body gradually to rest."
+  }
+]
