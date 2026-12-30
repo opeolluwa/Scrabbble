@@ -27,9 +27,12 @@ add_executable(${PROJECT_NAME}
         src/Word.cpp
         src/Dictionary.cpp
         src/Error.cpp
-        src/State.cpp
+        src/GameState.cpp
         src/Database.cpp
         src/Utils.cpp
+        src/GameEngine.cpp
+        src/GameEngine.h
+
 )
 
 target_include_directories(${PROJECT_NAME} PRIVATE

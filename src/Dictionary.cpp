@@ -15,10 +15,10 @@ using nlohmann::json;
 using scrabble::WordExtractError;
 
 namespace scrabble {
-void Dictionary::load_words() const {
-    std::ifstream data_source(DATA_SOURCE);
+void Dictionary::load_words(const std::string_view& src) const {
+    std::ifstream data_source(src.data());
     if (!data_source)
-        throw WordExtractError("Dictionary", "cannot open " DATA_SOURCE);
+        throw WordExtractError("Dictionary", "cannot open data source");
 
     try {
         auto data = json::parse(data_source);

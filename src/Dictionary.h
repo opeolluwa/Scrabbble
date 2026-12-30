@@ -5,6 +5,7 @@
 #ifndef SCRABBLE_DICTIONARY_H
 #define SCRABBLE_DICTIONARY_H
 
+#include "Config.h"
 #include "Error.h"
 #include "Word.h"
 
@@ -20,7 +21,7 @@ class Dictionary {
 public:
     std::optional<Word> fetch_random_word() const;
 
-    void load_words() const;
+    void load_words(const std::string_view& src = DATA_SOURCE) const;
 };
 } // namespace scrabble
 
