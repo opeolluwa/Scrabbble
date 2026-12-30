@@ -20,7 +20,7 @@ public:
     void init() const;
     void preload() const;
     void create();
-    void update() ;
+    void update();
 
     void process_answer(const ScrabbledWord& scrabbled_word);
     void reset_retries();

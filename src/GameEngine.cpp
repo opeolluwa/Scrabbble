@@ -55,9 +55,8 @@ ScrabbledWord GameEngine::load_word() const {
         !word.has_value()) {
         throw std::runtime_error{"Failed to find word in dictionary"};
     } else {
-        auto scrabbled_word = word.value().load_scrambled();
-        std::cout << scrabbled_word.definition << std::endl;
-        std::cout << scrabbled_word.scrambled << std::endl;
+        const auto scrabbled_word = word->load_scrambled();
+        std::cout << scrabbled_word.definition << "\n" << scrabbled_word.scrambled << std::endl;
         return scrabbled_word;
     }
 }
@@ -75,14 +74,12 @@ void GameEngine::process_answer(const ScrabbledWord& scrabbled_word) {
     while (retries > 0) {
         prompt("Enter the real word, you have three attempts");
         std::string answer;
-        if (!std::getline(std::cin, answer)) {
-            throw std::runtime_error{"Failed to read answer"};
-        }
+        std::cin >> answer;
 
         answer = to_lower(trim_whitespace(answer));
         if (answer == scrabbled_word.word) {
             std::cout << "Correct" << std::endl;
-            endgame();
+            return;
         }
 
         decrement_retries();
@@ -111,9 +108,10 @@ void GameEngine::endgame() {
     game_ended = true;
 }
 
-void GameEngine::update(){
-   while (!game_ended) {
-       const ScrabbledWord scrabbled_word = load_word();
-       process_answer(scrabbled_word);
-   }
+void GameEngine::update() {
+    while (!game_ended) {
+        reset_retries();
+        const ScrabbledWord scrabbled_word = load_word();
+        process_answer(scrabbled_word);
+    }
 }
