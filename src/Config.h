@@ -8,6 +8,7 @@
 #define DATABASE_PATH "scrabbble.db"
 #define PLAYERS_TABLE_NAME "players"
 #define APP_REPL_PROMPT ">"
+#define DATA_PATH "data"
 
 #define SCRABBLE_CONFIG_H
 
