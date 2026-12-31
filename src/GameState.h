@@ -15,6 +15,7 @@ class GameState {
     Dictionary dictionary;
     Database database;
     Player player;
+    ScrabbledWord current_word;
 
 public:
     GameState(Dictionary dictionary, Player player, const Database& database);
@@ -28,6 +29,9 @@ public:
 
     Player get_player() const;
     void set_player(Player player);
+
+    ScrabbledWord get_current_word() const;
+    void reset_current_word();
 };
 } // namespace scrabble
 
