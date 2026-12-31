@@ -46,3 +46,11 @@ Player GameState::get_player() const {
 void GameState::set_player(Player player) {
     this->player = std::move(player);
 }
+
+scrabble::ScrabbledWord GameState::get_current_word() const {
+    auto const word = dictionary.fetch_random_word();
+    if (!word.has_value()) {
+        throw std::runtime_error("No random word found");
+    }
+    return word.value().load_scrambled();
+}

@@ -51,14 +51,9 @@ void GameEngine::set_state(GameState state) const {
 }
 
 ScrabbledWord GameEngine::load_word() const {
-    if (const auto word = this->get_state().get_dictionary().fetch_random_word();
-        !word.has_value()) {
-        throw std::runtime_error{"Failed to find word in dictionary"};
-    } else {
-        const auto scrabbled_word = word->load_scrambled();
-        std::cout << scrabbled_word.definition << "\n" << scrabbled_word.scrambled << std::endl;
-        return scrabbled_word;
-    }
+    const auto scrabbled_word = state.get_current_word();
+    std::cout << scrabbled_word.definition << "\n" << scrabbled_word.scrambled << std::endl;
+    return scrabbled_word;
 }
 
 void GameEngine::create() {
