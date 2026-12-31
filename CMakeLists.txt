@@ -20,7 +20,12 @@ FetchContent_Declare(
         GIT_SHALLOW TRUE
 )
 
-FetchContent_MakeAvailable(sqlite_orm nlohmann_json )
+FetchContent_Declare(ftxui
+        GIT_REPOSITORY https://github.com/ArthurSonzogni/FTXUI
+        GIT_TAG v7.0.3
+)
+
+FetchContent_MakeAvailable(sqlite_orm nlohmann_json ftxui )
 
 add_executable(${PROJECT_NAME}
         src/main.cpp
@@ -53,4 +58,5 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
         sqlite_orm::sqlite_orm
         nlohmann_json
         SQLite3::SQLite3
+        ftxui::ftxui
 )

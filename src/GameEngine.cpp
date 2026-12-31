@@ -57,7 +57,12 @@ ScrabbledWord GameEngine::load_word() const {
 }
 
 void GameEngine::create() {
-    // load player score
+    const auto& database = state.get_database();
+    const auto player = state.get_player();
+    const auto player_score = database.get_or_create_score(player.identifier);
+    score = player_score.points;
+    std::cout << std::format("Current score: {}", score) << std::endl;
+
     const ScrabbledWord scrabbled_word = load_word();
     process_answer(scrabbled_word);
 }
@@ -73,7 +78,11 @@ void GameEngine::process_answer(const ScrabbledWord& scrabbled_word) {
 
         answer = to_lower(trim_whitespace(answer));
         if (answer == scrabbled_word.word) {
-            std::cout << "Correct" << std::endl;
+            const auto& database = state.get_database();
+            const auto player = state.get_player();
+            database.add_points(player.identifier, 1);
+            score += 1;
+            std::cout << std::format("Correct! Score: {}", score) << std::endl;
             return;
         }
 
