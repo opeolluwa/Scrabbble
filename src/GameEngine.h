@@ -13,6 +13,7 @@ class GameEngine {
     mutable std::vector<std::string> topics;
     bool game_ended{false};
     short retries{3};
+    int score{0};
 
     ScrabbledWord load_word() const;
 
