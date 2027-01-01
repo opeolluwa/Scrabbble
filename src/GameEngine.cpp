@@ -79,8 +79,8 @@ void GameEngine::process_answer(const ScrabbledWord& scrabbled_word) {
         answer = to_lower(trim_whitespace(answer));
         if (answer == scrabbled_word.word) {
             const auto& database = state.get_database();
-            const auto player = state.get_player();
-            database.add_points(player.identifier, 1);
+            const auto [identifier, name] = state.get_player();
+            database.add_points(identifier, 1);
             score += 1;
             std::cout << std::format("Correct! Score: {}", score) << std::endl;
             return;

@@ -24,9 +24,8 @@ int main() {
 
         std::string player_name;
 
-        scrabble::prompt("Enter player name: ");
-        if (!std::getline(std::cin, player_name))
-            throw std::runtime_error{"Failed to read player name"};
+        prompt("Enter player name: ");
+        std::cin >> player_name;
 
         player_name = scrabble::to_lower(scrabble::trim_whitespace(player_name));
 
