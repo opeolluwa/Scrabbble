@@ -10,23 +10,14 @@
 #include <iostream>
 #include <memory>
 #include <utility>
+#include "ncli.h"
 
 using namespace scrabble;
 
 void GameEngine::init() const {
-    prompt("Choose category");
-    std::string topic;
-    std::cin >> topic;
-
-    topic = to_lower(trim_whitespace(topic));
-    const bool exists = std::ranges::find(topics, topic) != topics.end();
-
-    while (!exists) {
-        std::cin.clear();
-        std::cerr << std::format(R"(invalid topic "{}")", topic) << std::endl;
-    }
-
-    const std::string data_source{std::format("data/{}.json", topic)};
+    std::string selected = NCLI::list("Select an option:", topics);
+    std::cout << "You selected: " << selected << std::endl;
+    const std::string data_source{std::format("data/{}.json", selected)};
     state.load_words(data_source);
 }
 
@@ -35,7 +26,9 @@ void GameEngine::preload() const {
 
     for (const auto iterator{std::filesystem::directory_iterator(data_dir)};
          auto const& entry : iterator) {
-        topics.emplace_back(entry.path().stem().string());
+        if (entry.is_regular_file() && entry.path().extension() == ".json") {
+            topics.emplace_back(entry.path().stem().string());
+        }
     }
 }
 
@@ -74,7 +67,7 @@ void GameEngine::process_answer(const ScrabbledWord& scrabbled_word) {
     while (retries > 0) {
         prompt("Enter the real word, you have three attempts");
         std::string answer;
-        std::cin >> answer;
+        std::getline(std::cin, answer);
 
         answer = to_lower(trim_whitespace(answer));
         if (answer == scrabbled_word.word) {
