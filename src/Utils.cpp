@@ -11,7 +11,7 @@
 #include <iostream>
 #include <ostream>
 #include <string>
-#include <string_view>
+#include <termcolor/termcolor.hpp>
 
 namespace scrabble {
 std::string to_lower(const std::string_view str) {
@@ -23,7 +23,7 @@ std::string to_lower(const std::string_view str) {
 }
 
 void prompt(const std::string_view& msg) {
-    std::cout << APP_REPL_PROMPT << " " << msg << std::endl;
+    std::cout <<termcolor::green << APP_REPL_PROMPT << " " << msg << termcolor::reset<< std::endl;
 }
 
 std::string trim_whitespace(const std::string_view& value) {

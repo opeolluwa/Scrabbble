@@ -20,12 +20,20 @@ FetchContent_Declare(
         GIT_SHALLOW TRUE
 )
 
-FetchContent_Declare(ftxui
-        GIT_REPOSITORY https://github.com/ArthurSonzogni/FTXUI
-        GIT_TAG v7.0.3
+FetchContent_Declare(pace
+        GIT_REPOSITORY https://github.com/Konvt/pace
+        GIT_TAG v1.4.1
+        GIT_SHALLOW TRUE
 )
 
-FetchContent_MakeAvailable(sqlite_orm nlohmann_json ftxui )
+FetchContent_Declare(termcolor
+        GIT_REPOSITORY https://github.com/ikalnytskyi/termcolor
+        GIT_TAG v2.1.0
+)
+
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
+FetchContent_MakeAvailable(sqlite_orm nlohmann_json pace termcolor)
+unset(CMAKE_POLICY_VERSION_MINIMUM)
 
 add_executable(${PROJECT_NAME}
         src/main.cpp
@@ -58,5 +66,6 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
         sqlite_orm::sqlite_orm
         nlohmann_json
         SQLite3::SQLite3
-        ftxui::ftxui
+        pace::pace
+        termcolor::termcolor
 )

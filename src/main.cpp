@@ -15,6 +15,7 @@ using scrabble::Word;
 
 int main() {
 
+
     const Dictionary dictionary{};
     const Database database{"application.db"};
 
@@ -24,11 +25,10 @@ int main() {
 
         std::string player_name;
 
-        scrabble::prompt("Enter player name: ");
-        if (!std::getline(std::cin, player_name))
-            throw std::runtime_error{"Failed to read player name"};
+        prompt("Enter player name: ");
+        std::getline(std::cin, player_name);
 
-        player_name = scrabble::to_lower(scrabble::trim_whitespace(player_name));
+        player_name = to_lower(trim_whitespace(player_name));
 
         if (player_name.empty()) {
             throw std::runtime_error{"Player name cannot be empty"};
