@@ -176,6 +176,8 @@ namespace NCLI
 #ifdef _WIN32
 #include <conio.h>
 #else
+#include <cerrno>
+#include <poll.h>
 #include <termios.h>
 #include <unistd.h>
 #endif
@@ -192,27 +194,148 @@ namespace NCLI
         std::getline(std::cin, input);
         return input;
     }
-    // Platform independent function to capture a single key press
+    namespace detail
+    {
+        class RawModeGuard
+        {
+        public:
+            RawModeGuard()
+            {
+#ifndef _WIN32
+                if (isatty(STDIN_FILENO) && tcgetattr(STDIN_FILENO, &saved_) == 0)
+                {
+                    struct termios raw = saved_;
+                    raw.c_lflag &= ~(ICANON | ECHO | ISIG);
+                    raw.c_cc[VMIN] = 1;
+                    raw.c_cc[VTIME] = 0;
+                    if (tcsetattr(STDIN_FILENO, TCSANOW, &raw) == 0)
+                        active_ = true;
+                }
+#endif
+            }
+
+            ~RawModeGuard()
+            {
+                restore();
+            }
+
+            RawModeGuard(const RawModeGuard &) = delete;
+            RawModeGuard &operator=(const RawModeGuard &) = delete;
+
+            void restore()
+            {
+#ifndef _WIN32
+                if (active_)
+                {
+                    tcsetattr(STDIN_FILENO, TCSANOW, &saved_);
+                    active_ = false;
+                }
+#endif
+            }
+
+        private:
+#ifndef _WIN32
+            struct termios saved_ {};
+            bool active_ = false;
+#endif
+        };
+
+        inline int read_byte(int timeout_ms = -1)
+        {
+#ifdef _WIN32
+            return _getch();
+#else
+            struct pollfd pfd{STDIN_FILENO, POLLIN, 0};
+            int rc;
+            do
+            {
+                rc = poll(&pfd, 1, timeout_ms);
+            } while (rc < 0 && errno == EINTR);
+
+            if (rc <= 0)
+                return rc == 0 ? -2 : -1;
+
+            unsigned char ch = 0;
+            ssize_t n = ::read(STDIN_FILENO, &ch, 1);
+            if (n == 1)
+                return ch;
+            return -1;
+#endif
+        }
+
+        enum class MenuKey
+        {
+            Up,
+            Down,
+            Enter,
+            Space,
+            CtrlC,
+            Other,
+            Eof
+        };
+
+        inline MenuKey read_menu_key()
+        {
+#ifdef _WIN32
+            int c = _getch();
+            if (c == 0 || c == 0xE0)
+            {
+                int c2 = _getch();
+                if (c2 == 72)
+                    return MenuKey::Up;
+                if (c2 == 80)
+                    return MenuKey::Down;
+                return MenuKey::Other;
+            }
+#else
+            int c = read_byte(-1);
+#endif
+            if (c == 3)
+                return MenuKey::CtrlC;
+            if (c == '\n' || c == '\r')
+                return MenuKey::Enter;
+            if (c == ' ')
+                return MenuKey::Space;
+#ifdef _WIN32
+            if (c == 27)
+                return MenuKey::Other;
+            return MenuKey::Other;
+#else
+            if (c < 0)
+                return MenuKey::Eof;
+            if (c != 27)
+                return MenuKey::Other;
+
+            int c2 = read_byte(35);
+            if (c2 == -1)
+                return MenuKey::Eof;
+            if (c2 != '[' && c2 != 'O')
+                return MenuKey::Other;
+
+            for (int i = 0; i < 16; ++i)
+            {
+                int cb = read_byte(35);
+                if (cb == -1)
+                    return MenuKey::Eof;
+                if (cb < 0)
+                    return MenuKey::Other;
+                if (cb == 'A')
+                    return MenuKey::Up;
+                if (cb == 'B')
+                    return MenuKey::Down;
+                if (cb >= 0x40 && cb <= 0x7E)
+                    return MenuKey::Other;
+            }
+            return MenuKey::Other;
+#endif
+        }
+    }
+
     inline static char getch()
     {
-        char ch;
-#ifdef _WIN32
-        ch = _getch()
-#else
-        struct termios old = {0};
-        if (tcgetattr(STDIN_FILENO, &old) < 0)
-            perror("tcsetattr()");
-        old.c_lflag &= ~ICANON; // Disable canonical mode
-        old.c_lflag &= ~ECHO;   // Disable echo
-        old.c_cc[VMIN] = 1;
-        old.c_cc[VTIME] = 0;
-        tcsetattr(STDIN_FILENO, TCSANOW, &old);
-        ch = getchar();
-        old.c_lflag |= ICANON; // Enable canonical mode
-        old.c_lflag |= ECHO;   // Enable echo
-        tcsetattr(STDIN_FILENO, TCSANOW, &old);
-#endif
-            return ch;
+        detail::RawModeGuard guard;
+        int ch = detail::read_byte(-1);
+        return ch < 0 ? 0 : static_cast<char>(ch);
     }
     inline static void hide_cursor(){
         std::cout << "\033[?25l";  // Hide the cursor
@@ -222,101 +345,114 @@ namespace NCLI
     }
     inline static std::string list(const std::string &message, const std::vector<std::string> &options)
     {
+        if (options.empty())
+            return {};
+
+        detail::RawModeGuard guard;
         int selected = 0;
-        char key = 0;
         hide_cursor();
-        cls(); // Clear screen first to prevent ugly jumping
+        cls();
         while (true)
         {
             std::cout << message << "\n";
-            // Display the options with the currently selected highlighted
-            for (int i = 0; i < options.size(); ++i)
+            for (size_t i = 0; i < options.size(); ++i)
             {
-                if (i == selected)
+                if (static_cast<int>(i) == selected)
                 {
-                    std::cout << "\033[1;32m> " << options[i] << " \033[0m\n"; // Green for the selected option
+                    std::cout << "\033[1;32m> " << options[i] << " \033[0m\n";
                 }
                 else
                 {
                     std::cout << "  " << options[i] << "\n";
                 }
             }
-            key = getch();
-            if (key == 27)
-            {            // Escape sequence (arrow key)
-                getch(); // Skip '['
-                key = getch();
-                if (key == 'A')
-                {
-                    // Up arrow
-                    selected = (selected == 0) ? options.size() - 1 : selected - 1;
-                }
-                else if (key == 'B')
-                {
-                    selected = (selected + 1) % options.size();
-                }
-            }
-            else if (key == '\n')
+            std::cout.flush();
+
+            const detail::MenuKey key = detail::read_menu_key();
+            if (key == detail::MenuKey::CtrlC)
             {
                 show_cursor();
+                std::cout.flush();
+                guard.restore();
+                std::exit(130);
+            }
+            if (key == detail::MenuKey::Up)
+            {
+                selected = (selected == 0) ? static_cast<int>(options.size()) - 1 : selected - 1;
+            }
+            else if (key == detail::MenuKey::Down)
+            {
+                selected = (selected + 1) % static_cast<int>(options.size());
+            }
+            else if (key == detail::MenuKey::Enter || key == detail::MenuKey::Eof)
+            {
+                show_cursor();
+                std::cout.flush();
                 return options[selected];
             }
+
             cls();
         }
     }
     inline static std::set<std::string> checkbox(const std::string &message, const std::vector<std::string> &options)
     {
-        hide_cursor();
+        detail::RawModeGuard guard;
         std::set<std::string> selected;
         int selected_index = 0;
-        char key = 0;
-        cls(); // Clear screen first to prevent ugly jumping
+        if (options.empty())
+            return selected;
+
+        hide_cursor();
+        cls();
         while (true)
         {
             std::cout << message << "\n";
-            // Display the options with checkboxes
-            for (int i = 0; i < options.size(); ++i)
+            for (size_t i = 0; i < options.size(); ++i)
             {
-                if(i == selected_index){
-                    // Highlight selected region
-                    std::cout << "\033[1;32m> \033[0m";  // Green for the selected option
+                if (static_cast<int>(i) == selected_index){
+                    std::cout << "\033[1;32m> \033[0m";
                 } else {
-                    std::cout << " "; // no highlighting for other options;
+                    std::cout << " ";
                 }
                 std::cout << (selected.count(options[i]) ? Color::green("[x] " + options[i]) : "[ ] " + options[i]) << "\n";
             }
-            key = getch();
-            if (key == 27)
-            {            // Escape sequence (arrow key)
-                getch(); // Skip '['
-                key = getch();
-                if (key == 'A')
-                { // Up arrow
-                    selected_index = (selected_index == 0) ? options.size() - 1 : selected_index - 1;
-                }
-                else if (key == 'B')
-                { // Down arrow
-                    selected_index = (selected_index + 1) % options.size();
-                }
+            std::cout.flush();
+
+            const detail::MenuKey key = detail::read_menu_key();
+            if (key == detail::MenuKey::CtrlC)
+            {
+                show_cursor();
+                std::cout.flush();
+                guard.restore();
+                std::exit(130);
             }
-            else if (key == ' ')
-            { // Space to toggle checkbox
+            if (key == detail::MenuKey::Up)
+            {
+                selected_index = (selected_index == 0) ? static_cast<int>(options.size()) - 1 : selected_index - 1;
+            }
+            else if (key == detail::MenuKey::Down)
+            {
+                selected_index = (selected_index + 1) % static_cast<int>(options.size());
+            }
+            else if (key == detail::MenuKey::Space)
+            {
                 if (selected.count(options[selected_index]))
                 {
-                    selected.erase(options[selected_index]); // Deselect
+                    selected.erase(options[selected_index]);
                 }
                 else
                 {
-                    selected.insert(options[selected_index]); // Select
+                    selected.insert(options[selected_index]);
                 }
             }
-            else if (key == '\n')
-            { // Enter to finalize selection
+            else if (key == detail::MenuKey::Enter || key == detail::MenuKey::Eof)
+            {
                 break;
             }
-            std::cout << "\033[H\033[J"; // Clear the screen (optional)
+            cls();
         }
         show_cursor();
+        std::cout.flush();
         return selected;
     }
 } // namespace NCLI
